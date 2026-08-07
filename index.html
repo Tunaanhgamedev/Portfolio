@@ -201,6 +201,15 @@
           <h2 class="section-title">Dự Án Nổi Bật</h2>
         </div>
         
+        <!-- Category Filters -->
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">Tất Cả</button>
+          <button class="filter-btn" data-filter="game"><i class="fas fa-gamepad"></i> Game Unity / JS</button>
+          <button class="filter-btn" data-filter="web"><i class="fas fa-globe"></i> Web App</button>
+          <button class="filter-btn" data-filter="app"><i class="fas fa-mobile-alt"></i> Mobile App</button>
+          <button class="filter-btn" data-filter="tool"><i class="fas fa-tools"></i> Utility / Tools</button>
+        </div>
+
         <!-- Featured Projects Showcase -->
         <div class="projects-grid" id="featured-projects-grid">
           <!-- Curated projects dynamically rendered from app.js -->
@@ -506,6 +515,16 @@
   <a href="#home" id="scroll-top" class="scroll-top-btn" aria-label="Cuộn lên đầu trang">
     <i class="fas fa-chevron-up"></i>
   </a>
+
+  <!-- Project Detail Modal Popup -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">&times;</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Filled dynamically by app.js -->
+      </div>
+    </div>
+  </div>
 
   <!-- Scripts -->
   <script src="app.js" defer></script>
