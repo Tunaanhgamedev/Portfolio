@@ -92,6 +92,204 @@ const FALLBACK_REPOS = [
   }
 ];
 
+// --- INTERNATIONALIZATION (i18n) TRANSLATIONS DICTIONARY ---
+let currentLang = localStorage.getItem("portfolio_lang") || "en";
+
+const TRANSLATIONS = {
+  en: {
+    nav_home: "Home",
+    nav_about: "About",
+    nav_skills: "Skills",
+    nav_projects: "Projects",
+    nav_resume: "Resume",
+    nav_stats: "Stats",
+    nav_contact: "Contact",
+
+    hero_system: "SYSTEM INITIALIZED",
+    hero_greeting: "Hello, I'm",
+    hero_name: "Tuan Anh",
+    hero_desc: "I am a Computer Science student with a strong passion for Game Development and Gameplay Programming. I love crafting engaging game mechanics, smooth interactive experiences, and practical web applications.",
+    hero_btn_projects: "View Projects",
+    hero_btn_resume: "View Resume",
+    hero_btn_contact: "Contact Me",
+
+    about_subtitle: "System Information",
+    about_title: "About Me",
+    about_p1: "I am currently a 3rd-year <strong>Computer Science & Software Engineering</strong> student with a deep enthusiasm for <strong>Game Development</strong> & <strong>Gameplay Programming</strong>. My goal is to combine robust software engineering principles—clean code, design patterns, and efficient algorithms—into building high-performance games and interactive applications.",
+    about_p2: "Equipped with strong C# / Unity foundations, web technologies (React/TS/Node.js), and mobile development experience, I enjoy solving complex logical puzzles and turning creative gameplay concepts into fluid user experiences.",
+    about_role: "Specialization",
+    about_role_val: "Game Dev / Fullstack",
+    about_exp: "Experience Level",
+    about_exp_val: "Junior / Student",
+    about_edu: "Education",
+    about_edu_val: "Computer Science",
+    about_lang: "Languages",
+    about_lang_val: "Vietnamese, English",
+    stat_repos: "Public Repositories",
+    stat_focus: "Primary Engine / Stack",
+
+    skills_subtitle: "Tech Stack Arsenal",
+    skills_title: "Technical Skills",
+    tab_gamedev: "Game Dev",
+    tab_languages: "Languages",
+    tab_frameworks: "Web & Frameworks",
+    tab_tools: "Tools & Databases",
+
+    projects_subtitle: "Real World Work",
+    projects_title: "Featured Projects",
+    filter_all: "All Projects",
+    filter_game: "Game Unity / JS",
+    filter_web: "Web App",
+    filter_app: "Mobile App",
+    filter_tool: "Utility / Tools",
+    github_repos_subtitle: "Full Project Hub",
+    github_repos_title: "Other Repositories on GitHub",
+    btn_details: "Details",
+    btn_live_demo: "Live Demo",
+    btn_github: "GitHub",
+    load_more: "Load More Repos",
+
+    resume_subtitle: "Background & Timeline",
+    resume_title: "Personal Resume",
+    res_summary_title: "Professional Summary",
+    res_summary_text: "Computer Science student passionate about <strong>Game Development & Gameplay Programming</strong>. Aspiring Game Programmer focused on gameplay loops, Unity C# scripting, performance optimization, and clean object-oriented architecture (OOP & Design Patterns).",
+    res_edu_title: "Education & Training",
+    res_edu_degree: "Bachelor of Computer Science",
+    res_edu_school: "Software Engineering & Game Development Major",
+    res_edu_date: "2023 - Present (Expected Graduation: 2027)",
+    res_edu_l1: "Solid foundation in Object-Oriented Programming (OOP), Data Structures & Algorithms.",
+    res_edu_l2: "Self-driven development of 2D/3D cross-platform games using Unity Engine & C#.",
+    res_edu_l3: "Memory optimization, event-driven game loops, and responsive user interaction.",
+    res_comp_title: "Technical Competencies",
+    res_exp_title: "Project Experience",
+    res_pdf_desc: "Want to save or print a PDF version of my CV?",
+    res_pdf_btn: "Download PDF Resume",
+
+    stats_subtitle: "Live Metrics",
+    stats_title: "GitHub Stats",
+
+    contact_subtitle: "Get In Touch",
+    contact_title: "Contact Me",
+    contact_card_title: "Contact Info",
+    contact_desc: "Direct Email",
+    contact_location: "Location",
+    contact_location_val: "Da Nang City, Vietnam",
+    contact_form_title: "Send a Message",
+    form_name_label: "Your Name",
+    form_name_ph: "Enter your name...",
+    form_email_label: "Email Address",
+    form_email_ph: "Enter your email...",
+    form_subject_label: "Subject",
+    form_subject_ph: "Subject of message...",
+    form_msg_label: "Message Content",
+    form_msg_ph: "Type your message here...",
+    form_btn_send: "Send Message",
+
+    footer_rights: "All rights reserved.",
+    modal_features_title: "Key Features",
+    modal_tech_title: "Tech Stack Used",
+    modal_btn_live: "Live Web Experience",
+    modal_btn_source: "View Source Code",
+    modal_btn_close: "Close Window"
+  },
+  vi: {
+    nav_home: "Trang Chủ",
+    nav_about: "Giới Thiệu",
+    nav_skills: "Kỹ Năng",
+    nav_projects: "Dự Án",
+    nav_resume: "Hồ Sơ (CV)",
+    nav_stats: "Thống Kê",
+    nav_contact: "Liên Hệ",
+
+    hero_system: "HỆ THỐNG ĐÃ KHỞI TẠO",
+    hero_greeting: "Xin chào, tôi là",
+    hero_name: "Tuấn Anh",
+    hero_desc: "Tôi là một sinh viên Công nghệ Thông tin đam mê phát triển trò chơi điện tử và lập trình gameplay. Tôi thích kiến tạo các cơ chế game hấp dẫn, trải nghiệm tương tác mượt mà và các ứng dụng thực tiễn hữu ích.",
+    hero_btn_projects: "Xem Dự Án",
+    hero_btn_resume: "Xem CV / Hồ Sơ",
+    hero_btn_contact: "Liên Hệ",
+
+    about_subtitle: "Thông tin hệ thống",
+    about_title: "Giới Thiệu Bản Thân",
+    about_p1: "Hiện tại tôi là sinh viên năm 3 chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Mục tiêu của tôi là kết hợp các nguyên lý kỹ thuật phần mềm vững chắc—code sạch, design patterns, giải thuật tối ưu—vào việc phát triển game và ứng dụng hiệu năng cao.",
+    about_p2: "Sở hữu nền tảng C# / Unity vững vàng, công nghệ Web (React/TS/Node.js) và kinh nghiệm lập trình di động, tôi thích giải quyết các bài toán logic phức tạp và biến ý tưởng game thành trải nghiệm thực tế mượt mà.",
+    about_role: "Chuyên môn",
+    about_role_val: "Game Dev / Fullstack",
+    about_exp: "Trình độ",
+    about_exp_val: "Sinh viên / Junior",
+    about_edu: "Học vấn",
+    about_edu_val: "Công nghệ Thông tin",
+    about_lang: "Ngôn ngữ",
+    about_lang_val: "Tiếng Việt, Tiếng Anh",
+    stat_repos: "Kho chứa công khai",
+    stat_focus: "Engine / Stack chính",
+
+    skills_subtitle: "Kho vũ khí công nghệ",
+    skills_title: "Kỹ Năng Kỹ Thuật",
+    tab_gamedev: "Lập Trình Game",
+    tab_languages: "Ngôn Ngữ",
+    tab_frameworks: "Công Nghệ & Web",
+    tab_tools: "Công Cụ & CSDL",
+
+    projects_subtitle: "Sản phẩm thực tế",
+    projects_title: "Dự Án Nổi Bật",
+    filter_all: "Tất Cả",
+    filter_game: "Game Unity / JS",
+    filter_web: "Web App",
+    filter_app: "Mobile App",
+    filter_tool: "Công Cụ (Tools)",
+    github_repos_subtitle: "Kho dự án đầy đủ",
+    github_repos_title: "Dự Án Khác Trên GitHub",
+    btn_details: "Chi Tiết",
+    btn_live_demo: "Demo Web",
+    btn_github: "GitHub",
+    load_more: "Tải Thêm Dự Án",
+
+    resume_subtitle: "Lý Lịch & Kinh Nghiệm",
+    resume_title: "Hồ Sơ Cá Nhân (Resume)",
+    res_summary_title: "Tóm Tắt Chuyên Môn",
+    res_summary_text: "Sinh viên chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Định hướng phát triển thành Game Programmer chuyên nghiệp, tập trung xây dựng cơ chế game (Gameplay loop), lập trình Unity C#, tối ưu hiệu năng và kiến trúc hướng đối tượng (OOP & Design Patterns).",
+    res_edu_title: "Học Vấn & Đào Tạo",
+    res_edu_degree: "Cử nhân Công nghệ Thông tin",
+    res_edu_school: "Chuyên ngành Công nghệ Phần mềm & Game Dev",
+    res_edu_date: "2023 - Hiện tại (Dự kiến 2027)",
+    res_edu_l1: "Nền tảng Cấu trúc dữ liệu & Giải thuật, Lập trình hướng đối tượng (OOP).",
+    res_edu_l2: "Tự học & phát triển dự án Game 2D/3D cross-platform với Unity Engine.",
+    res_edu_l3: "Tối ưu hóa vòng lặp Game loop, quản lý bộ nhớ và trải nghiệm tương tác mượt mà.",
+    res_comp_title: "Năng Lực Kỹ Thuật (Competencies)",
+    res_exp_title: "Kinh Nghiệm & Dự Án Thực Tế",
+    res_pdf_desc: "Bạn muốn lưu trữ bản CV PDF về máy?",
+    res_pdf_btn: "Tải CV Bản PDF",
+
+    stats_subtitle: "Chỉ số hoạt động",
+    stats_title: "Thống Kê GitHub",
+
+    contact_subtitle: "Kết nối với tôi",
+    contact_title: "Liên Hệ",
+    contact_card_title: "Thông Tin Kết Nối",
+    contact_desc: "Email trực tiếp",
+    contact_location: "Vị trí",
+    contact_location_val: "TP. Đà Nẵng, Việt Nam",
+    contact_form_title: "Gửi Tin Nhắn Direct",
+    form_name_label: "Họ và Tên",
+    form_name_ph: "Nhập họ và tên của bạn...",
+    form_email_label: "Địa chỉ Email",
+    form_email_ph: "Nhập email của bạn...",
+    form_subject_label: "Chủ Đề",
+    form_subject_ph: "Nhập chủ đề tin nhắn...",
+    form_msg_label: "Nội Dung Tin Nhắn",
+    form_msg_ph: "Nhập nội dung lời nhắn tại đây...",
+    form_btn_send: "Truyền Tin Nhắn",
+
+    footer_rights: "Tất cả các quyền được bảo lưu.",
+    modal_features_title: "Tính Năng Nổi Bật",
+    modal_tech_title: "Công Nghệ Sử Dụng",
+    modal_btn_live: "Trải Nghiệm Web Trực Tuyến",
+    modal_btn_source: "Xem Mã Nguồn GitHub",
+    modal_btn_close: "Đóng Cửa Sổ"
+  }
+};
+
 // --- FEATURED PROJECTS LIST (Curated details for visually stunning cards) ---
 const FEATURED_PROJECTS = [
   {
@@ -100,17 +298,34 @@ const FEATURED_PROJECTS = [
     repoName: "AV_EngApp",
     image: "project_av_engapp.jpg",
     liveUrl: "https://va-eng-tunamoi.vercel.app/",
-    description: "Nền tảng học tiếng Anh tích hợp Trí tuệ Nhân tạo (EngBot - AI English Mentor). Cung cấp Speaking AI, Writing Journal, Pronunciation Lab, 5 Tenses AI, TOEIC/IELTS Center và Spaced Repetition.",
-    longDescription: "AVEngApp (EngBot) là một hệ sinh thái học tiếng Anh thông minh toàn diện được xây dựng với Next.js, React và TypeScript. Tích hợp các mô hình AI tiên tiến trợ giúp người học rèn luyện 4 kỹ năng (Nghe, Nói, Đọc, Viết), phân tích ngữ pháp thời gian thực, học từ vựng Flashcard theo thuật toán Spaced Repetition, cùng các trung tâm luyện thi TOEIC / IELTS và Music Hub sinh động.",
-    features: [
-      "EngBot - Trợ lý AI Mentor tương tác và hướng dẫn học tiếng Anh 24/7.",
-      "Luyện Speaking AI & Viết nhật ký Writing Journal với phản hồi sửa lỗi tức thì.",
-      "Phòng lab luyện phát âm Pronunciation & Phân tích ngữ điệu âm thanh.",
-      "AI Translator & 5 Tenses AI giải thích thời thì và ngữ pháp theo ngữ cảnh.",
-      "Flashcards từ vựng, Spaced Repetition Review System & Sổ tay My Notebook.",
-      "Trung tâm luyện thi TOEIC Center & IELTS Center chuẩn hóa.",
-      "Quiz & Games tương tác, Bảng xếp hạng Leaderboard & Music Hub bài hát."
-    ],
+    description: {
+      en: "AI-Powered English Learning platform (EngBot AI Mentor). Features Speaking AI, Writing Journal, Pronunciation Lab, 5 Tenses AI, TOEIC/IELTS Center & Spaced Repetition.",
+      vi: "Nền tảng học tiếng Anh tích hợp Trí tuệ Nhân tạo (EngBot - AI English Mentor). Cung cấp Speaking AI, Writing Journal, Pronunciation Lab, 5 Tenses AI, TOEIC/IELTS Center và Spaced Repetition."
+    },
+    longDescription: {
+      en: "AVEngApp (EngBot) is a comprehensive AI-powered English learning ecosystem built with Next.js, React, and TypeScript. Integrated with state-of-the-art AI models to help learners master 4 core skills (Listening, Speaking, Reading, Writing), real-time grammar feedback, Spaced Repetition flashcards, TOEIC/IELTS exam centers, and an interactive Music Hub.",
+      vi: "AVEngApp (EngBot) là một hệ sinh thái học tiếng Anh thông minh toàn diện được xây dựng với Next.js, React và TypeScript. Tích hợp các mô hình AI tiên tiến trợ giúp người học rèn luyện 4 kỹ năng (Nghe, Nói, Đọc, Viết), phân tích ngữ pháp thời gian thực, học từ vựng Flashcard theo thuật toán Spaced Repetition, cùng các trung tâm luyện thi TOEIC / IELTS và Music Hub sinh động."
+    },
+    features: {
+      en: [
+        "EngBot - 24/7 Interactive AI English Mentor & Tutor.",
+        "Speaking AI & Writing Journal with instant error correction feedback.",
+        "Pronunciation Lab & Audio pitch/intonation analysis.",
+        "AI Translator & 5 Tenses AI for contextual grammar explanations.",
+        "Vocabulary Flashcards, Spaced Repetition Review System & My Notebook.",
+        "Standardized TOEIC Center & IELTS Practice Modules.",
+        "Interactive Quiz & Games, Global Leaderboard & Music Hub."
+      ],
+      vi: [
+        "EngBot - Trợ lý AI Mentor tương tác và hướng dẫn học tiếng Anh 24/7.",
+        "Luyện Speaking AI & Viết nhật ký Writing Journal với phản hồi sửa lỗi tức thì.",
+        "Phòng lab luyện phát âm Pronunciation & Phân tích ngữ điệu âm thanh.",
+        "AI Translator & 5 Tenses AI giải thích thời thì và ngữ pháp theo ngữ cảnh.",
+        "Flashcards từ vựng, Spaced Repetition Review System & Sổ tay My Notebook.",
+        "Trung tâm luyện thi TOEIC Center & IELTS Center chuẩn hóa.",
+        "Quiz & Games tương tác, Bảng xếp hạng Leaderboard & Music Hub bài hát."
+      ]
+    },
     language: "TypeScript",
     category: "web",
     stars: 1,
@@ -122,14 +337,28 @@ const FEATURED_PROJECTS = [
     name: "Stick War Legacy Clone",
     repoName: "StickWarLegacy",
     image: "project_stickwar.jpg",
-    description: "Trò chơi chiến thuật cổ điển dựng lại bằng JavaScript thuần trên HTML5 Canvas. Triển khai AI điều khiển quân lính, cơ chế dàn trận và khai thác tài nguyên.",
-    longDescription: "Dự án tái hiện tựa game chiến thuật nổi tiếng Stick War Legacy bằng JavaScript thuần trên trình duyệt. Game tập trung vào thuật toán trí tuệ nhân tạo (AI) điều khiển hành vi dàn trận, di chuyển và tấn công của quân lính.",
-    features: [
-      "Hệ thống AI quân lính tự động tìm đường và chọn mục tiêu kẻ thù.",
-      "Cơ chế khai thác tài nguyên Vàng & Nâng cấp chỉ số quân đội.",
-      "Vẽ đồ họa trực tiếp trên HTML5 Canvas tối ưu 60 FPS mượt mà.",
-      "Hệ thống điều khiển kéo thả & phím tắt cho trận chiến thời gian thực."
-    ],
+    description: {
+      en: "Classic strategy game recreated with pure Vanilla JavaScript on HTML5 Canvas. Implements troop AI control, squad formation, and resource mining loops.",
+      vi: "Trò chơi chiến thuật cổ điển dựng lại bằng JavaScript thuần trên HTML5 Canvas. Triển khai AI điều khiển quân lính, cơ chế dàn trận và khai thác tài nguyên."
+    },
+    longDescription: {
+      en: "Recreation of the popular strategy game Stick War Legacy using pure JavaScript on browser canvas. The project focuses on AI state machines controlling army movement, targeting, and battle tactics in real-time.",
+      vi: "Dự án tái hiện tựa game chiến thuật nổi tiếng Stick War Legacy bằng JavaScript thuần trên trình duyệt. Game tập trung vào thuật toán trí tuệ nhân tạo (AI) điều khiển hành vi dàn trận, di chuyển và tấn công của quân lính."
+    },
+    features: {
+      en: [
+        "Squad AI pathfinding and automatic enemy target selection.",
+        "Gold resource mining & army stat upgrade mechanics.",
+        "Direct rendering on HTML5 Canvas optimized for smooth 60 FPS.",
+        "Drag-and-drop & keyboard shortcut controls for real-time strategy."
+      ],
+      vi: [
+        "Hệ thống AI quân lính tự động tìm đường và chọn mục tiêu kẻ thù.",
+        "Cơ chế khai thác tài nguyên Vàng & Nâng cấp chỉ số quân đội.",
+        "Vẽ đồ họa trực tiếp trên HTML5 Canvas tối ưu 60 FPS mượt mà.",
+        "Hệ thống điều khiển kéo thả & phím tắt cho trận chiến thời gian thực."
+      ]
+    },
     language: "JavaScript",
     category: "game",
     stars: 0,
@@ -141,14 +370,28 @@ const FEATURED_PROJECTS = [
     name: "2D TopDown RPG Engine",
     repoName: "2D_TopDown",
     image: "project_rpg.jpg",
-    description: "Game nhập vai góc nhìn từ trên xuống trong Unity C#. Triển khai hệ thống di chuyển 8 hướng, Inventory, Combat và AI Behavior Tree cho quái vật.",
-    longDescription: "Một game engine 2D Top-Down phát triển trên Unity và C#. Dự án chú trọng vào kiến trúc mã nguồn sạch, tách biệt logic game bằng ScriptableObjects và quản lý trạng thái phức tạp với Finite State Machine (FSM).",
-    features: [
-      "Điều khiển di chuyển 8 hướng mượt mà với xử lý va chạm chính xác.",
-      "Hệ thống Inventory & Trang bị vật phẩm động bằng ScriptableObjects.",
-      "AI kẻ địch ứng dụng Finite State Machine (FSM) và Behavior Tree.",
-      "Hiệu ứng chiến đấu, thanh máu, sát thương nhảy số và drop item."
-    ],
+    description: {
+      en: "Top-down RPG game engine built with Unity & C#. Features 8-directional movement, Inventory, Combat, and Enemy AI Behavior Trees.",
+      vi: "Game nhập vai góc nhìn từ trên xuống trong Unity C#. Triển khai hệ thống di chuyển 8 hướng, Inventory, Combat và AI Behavior Tree cho quái vật."
+    },
+    longDescription: {
+      en: "A complete 2D top-down RPG framework developed with Unity and C#. Emphasizes clean architecture using ScriptableObjects for item management and Finite State Machines (FSM) for character and monster behavior.",
+      vi: "Một game engine 2D Top-Down phát triển trên Unity và C#. Dự án chú trọng vào kiến trúc mã nguồn sạch, tách biệt logic game bằng ScriptableObjects và quản lý trạng thái phức tạp với Finite State Machine (FSM)."
+    },
+    features: {
+      en: [
+        "Smooth 8-way directional controller with precise hitboxes.",
+        "Modular Inventory & Item equipping powered by ScriptableObjects.",
+        "Monster AI using Finite State Machines (FSM) & Behavior Trees.",
+        "Combat particle effects, floating damage numbers & item drop systems."
+      ],
+      vi: [
+        "Điều khiển di chuyển 8 hướng mượt mà với xử lý va chạm chính xác.",
+        "Hệ thống Inventory & Trang bị vật phẩm động bằng ScriptableObjects.",
+        "AI kẻ địch ứng dụng Finite State Machine (FSM) và Behavior Tree.",
+        "Hiệu ứng chiến đấu, thanh máu, sát thương nhảy số và drop item."
+      ]
+    },
     language: "C#",
     category: "game",
     stars: 0,
@@ -160,14 +403,28 @@ const FEATURED_PROJECTS = [
     name: "Secure Chat Messenger",
     repoName: "Secure_Chat",
     image: "project_chat.jpg",
-    description: "Ứng dụng nhắn tin bảo mật phát triển bằng Kotlin trên Android. Mã hóa đầu cuối (E2EE), xác thực an toàn và đồng bộ thời gian thực qua Firebase.",
-    longDescription: "Ứng dụng nhắn tin di động Android được thiết kế ưu tiên tính riêng tư và bảo mật. Nhờ cơ chế mã hóa E2EE, chỉ người gửi và người nhận mới có thể đọc được nội dung tin nhắn.",
-    features: [
-      "Thuật toán mã hóa tin nhắn đầu cuối (E2EE) bảo mật tuyệt đối.",
-      "Đồng bộ tin nhắn & trạng thái online/offline thời gian thực qua Firebase.",
-      "Xác thực người dùng an toàn với Firebase Auth.",
-      "Giao diện Android Native chuẩn Material Design với Kotlin."
-    ],
+    description: {
+      en: "Privacy-first mobile chat application built with Kotlin on Android. End-to-End Encryption (E2EE), secure auth, and real-time Firebase sync.",
+      vi: "Ứng dụng nhắn tin bảo mật phát triển bằng Kotlin trên Android. Mã hóa đầu cuối (E2EE), xác thực an toàn và đồng bộ thời gian thực qua Firebase."
+    },
+    longDescription: {
+      en: "Android native mobile messaging app engineered with privacy as top priority. Thanks to End-to-End Encryption (E2EE), only the sender and recipient can read sent chat contents.",
+      vi: "Ứng dụng nhắn tin di động Android được thiết kế ưu tiên tính riêng tư và bảo mật. Nhờ cơ chế mã hóa E2EE, chỉ người gửi và người nhận mới có thể đọc được nội dung tin nhắn."
+    },
+    features: {
+      en: [
+        "End-to-End Encryption (E2EE) cryptographic algorithm.",
+        "Real-time message & online status synchronization via Firebase.",
+        "Secure user authentication with Firebase Auth.",
+        "Android Native Material Design UI built with Kotlin."
+      ],
+      vi: [
+        "Thuật toán mã hóa tin nhắn đầu cuối (E2EE) bảo mật tuyệt đối.",
+        "Đồng bộ tin nhắn & trạng thái online/offline thời gian thực qua Firebase.",
+        "Xác thực người dùng an toàn với Firebase Auth.",
+        "Giao diện Android Native chuẩn Material Design với Kotlin."
+      ]
+    },
     language: "Kotlin",
     category: "app",
     stars: 0,
@@ -179,14 +436,28 @@ const FEATURED_PROJECTS = [
     name: "UI SQL Database Manager",
     repoName: "UI_SQL",
     image: null,
-    description: "Công cụ quản lý cơ sở dữ liệu trên máy tính bằng C#. Giao diện trực quan kết nối, chạy câu lệnh SQL tự do và hiển thị kết quả dạng bảng.",
-    longDescription: "Công cụ desktop hữu ích hỗ trợ các nhà phát triển thao tác với cơ sở dữ liệu SQL nhanh chóng mà không cần mở các phần mềm cồng kềnh. Giao diện trực quan tối ưu hóa tốc độ thực thi truy vấn.",
-    features: [
-      "Quản lý & lưu trữ thông tin kết nối nhiều cơ sở dữ liệu.",
-      "Trình soạn thảo SQL có tô màu cú pháp (Syntax Highlighting).",
-      "Hiển thị kết quả truy vấn dạng bảng dữ liệu tương tác nhanh.",
-      "Xuất dữ liệu kết quả ra file CSV / JSON dễ dàng."
-    ],
+    description: {
+      en: "Desktop database management GUI written in C#. Features intuitive connection handling, custom SQL query execution, and dynamic data tables.",
+      vi: "Công cụ quản lý cơ sở dữ liệu trên máy tính bằng C#. Giao diện trực quan kết nối, chạy câu lệnh SQL tự do và hiển thị kết quả dạng bảng."
+    },
+    longDescription: {
+      en: "A handy desktop client allowing developers to query SQL databases quickly without launching bulky enterprise tools. Offers syntax highlighting and responsive query execution.",
+      vi: "Công cụ desktop hữu ích hỗ trợ các nhà phát triển thao tác với cơ sở dữ liệu SQL nhanh chóng mà không cần mở các phần mềm cồng kềnh. Giao diện trực quan tối ưu hóa tốc độ thực thi truy vấn."
+    },
+    features: {
+      en: [
+        "Manage and save multiple database connection profiles.",
+        "SQL Query editor with syntax highlighting.",
+        "Interactive grid view displaying query result sets.",
+        "Export results quickly to CSV / JSON files."
+      ],
+      vi: [
+        "Quản lý & lưu trữ thông tin kết nối nhiều cơ sở dữ liệu.",
+        "Trình soạn thảo SQL có tô màu cú pháp (Syntax Highlighting).",
+        "Hiển thị kết quả truy vấn dạng bảng dữ liệu tương tác nhanh.",
+        "Xuất dữ liệu kết quả ra file CSV / JSON dễ dàng."
+      ]
+    },
     language: "C#",
     category: "tool",
     stars: 0,
@@ -198,14 +469,28 @@ const FEATURED_PROJECTS = [
     name: "Offline TTS Engine",
     repoName: "TTS_offlineVoice",
     image: null,
-    description: "Công cụ chuyển đổi văn bản thành giọng nói ngoại tuyến bằng TypeScript. Hỗ trợ nhiều gói ngôn ngữ cục bộ mà không cần kết nối mạng.",
-    longDescription: "Ứng dụng tổng hợp giọng nói ngoại tuyến (Offline Text-to-Speech) giúp đọc văn bản tự động trực tiếp trên thiết bị mà không cần truyền dữ liệu lên máy chủ đám mây.",
-    features: [
-      "Tổng hợp giọng nói trực tiếp offline với độ trễ cực thấp.",
-      "Tùy chỉnh tốc độ đọc, cao độ (Pitch) và âm lượng voice.",
-      "Hỗ trợ đọc văn bản dài và phân đoạn câu thông minh.",
-      "Tích hợp Web Speech API và thư viện âm thanh TypeScript."
-    ],
+    description: {
+      en: "Offline Text-to-Speech audio engine written in TypeScript. Supports local language voice packs without requiring an active internet connection.",
+      vi: "Công cụ chuyển đổi văn bản thành giọng nói ngoại tuyến bằng TypeScript. Hỗ trợ nhiều gói ngôn ngữ cục bộ mà không cần kết nối mạng."
+    },
+    longDescription: {
+      en: "Offline Text-to-Speech synthesis tool that converts long text to natural voice directly on client devices without sending data to external cloud servers.",
+      vi: "Ứng dụng tổng hợp giọng nói ngoại tuyến (Offline Text-to-Speech) giúp đọc văn bản tự động trực tiếp trên thiết bị mà không cần truyền dữ liệu lên máy chủ đám mây."
+    },
+    features: {
+      en: [
+        "Real-time offline speech synthesis with near-zero latency.",
+        "Customizable reading speed, pitch, and voice volume.",
+        "Long text processing & intelligent sentence boundary detection.",
+        "Integrated Web Speech API & TypeScript audio engine."
+      ],
+      vi: [
+        "Tổng hợp giọng nói trực tiếp offline với độ trễ cực thấp.",
+        "Tùy chỉnh tốc độ đọc, cao độ (Pitch) và âm lượng voice.",
+        "Hỗ trợ đọc văn bản dài và phân đoạn câu thông minh.",
+        "Tích hợp Web Speech API và thư viện âm thanh TypeScript."
+      ]
+    },
     language: "TypeScript",
     category: "tool",
     stars: 0,
@@ -261,6 +546,7 @@ const TECH_DATA = {
 document.addEventListener("DOMContentLoaded", () => {
   initPreloader();
   initNavbar();
+  initLanguageToggle();
   initParticleCanvas();
   initTypingEffect();
   initScrollReveals();
@@ -272,6 +558,63 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactForm();
   initScrollTopBtn();
 });
+
+// --- LANGUAGE TOGGLE ENGINE (i18n) ---
+function initLanguageToggle() {
+  const toggleBtn = document.getElementById("lang-toggle");
+  if (!toggleBtn) return;
+
+  toggleBtn.addEventListener("click", () => {
+    currentLang = currentLang === "en" ? "vi" : "en";
+    localStorage.setItem("portfolio_lang", currentLang);
+    applyLanguage(currentLang);
+  });
+
+  applyLanguage(currentLang);
+}
+
+function applyLanguage(lang) {
+  const langCodeSpan = document.getElementById("lang-code");
+  if (langCodeSpan) {
+    langCodeSpan.innerText = lang.toUpperCase();
+  }
+
+  const dict = TRANSLATIONS[lang] || TRANSLATIONS["en"];
+
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    if (dict[key]) {
+      if (dict[key].includes("<")) {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key];
+      }
+    }
+  });
+
+  // Update input placeholders
+  if (dict.form_name_ph) {
+    const el = document.getElementById("name");
+    if (el) el.placeholder = dict.form_name_ph;
+  }
+  if (dict.form_email_ph) {
+    const el = document.getElementById("email");
+    if (el) el.placeholder = dict.form_email_ph;
+  }
+  if (dict.form_subject_ph) {
+    const el = document.getElementById("subject");
+    if (el) el.placeholder = dict.form_subject_ph;
+  }
+  if (dict.form_msg_ph) {
+    const el = document.getElementById("message");
+    if (el) el.placeholder = dict.form_msg_ph;
+  }
+
+  // Re-render featured projects for current language
+  const activeFilterBtn = document.querySelector(".projects-filter .filter-btn.active");
+  const filter = activeFilterBtn ? activeFilterBtn.dataset.filter : "all";
+  renderFeaturedProjects(filter);
+}
 
 // --- PRELOADER FADE OUT ---
 function initPreloader() {
@@ -643,11 +986,15 @@ function renderFeaturedProjects(filterCategory = "all") {
     : FEATURED_PROJECTS.filter(p => p.category === filterCategory);
 
   if (filteredProjects.length === 0) {
+    const noProjMsg = currentLang === "vi" ? "Không có dự án nào thuộc danh mục này." : "No projects found in this category.";
     container.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 3rem 0; font-family: var(--font-hud);">
-      Không có dự án nào thuộc danh mục này.
+      ${noProjMsg}
     </div>`;
     return;
   }
+
+  const detailsText = currentLang === "vi" ? "Chi Tiết" : "Details";
+  const demoText = currentLang === "vi" ? "Demo Web" : "Live Demo";
 
   filteredProjects.forEach(project => {
     const card = document.createElement("div");
@@ -675,16 +1022,20 @@ function renderFeaturedProjects(filterCategory = "all") {
     if (project.liveUrl) {
       liveLinkHtml = `
         <a href="${project.liveUrl}" target="_blank" class="project-live-link">
-          <span>Demo Web</span> <i class="fas fa-external-link-alt"></i>
+          <span>${demoText}</span> <i class="fas fa-external-link-alt"></i>
         </a>
       `;
     }
+
+    const desc = typeof project.description === "object"
+      ? (project.description[currentLang] || project.description.en)
+      : project.description;
 
     card.innerHTML = `
       <div class="project-media clickable-media" data-id="${project.id}">
         ${mediaContent}
         <div class="project-media-hover-overlay">
-          <span class="btn-hover-view"><i class="fas fa-search-plus"></i> Xem Chi Tiết</span>
+          <span class="btn-hover-view"><i class="fas fa-search-plus"></i> ${detailsText}</span>
         </div>
         <div class="project-badge-overlay">
           <span class="badge ${badgeClass}">${categoryLabel}</span>
@@ -695,13 +1046,13 @@ function renderFeaturedProjects(filterCategory = "all") {
       </div>
       <div class="project-content">
         <h3 class="project-name clickable-title" data-id="${project.id}">${project.name}</h3>
-        <p class="project-desc">${project.description}</p>
+        <p class="project-desc">${desc}</p>
         <div class="project-tags">
           ${tagsHtml}
         </div>
         <div class="project-footer">
           <button class="btn-detail-trigger" data-id="${project.id}">
-            <span>Chi Tiết</span> <i class="fas fa-arrow-right"></i>
+            <span>${detailsText}</span> <i class="fas fa-arrow-right"></i>
           </button>
           <div style="display:flex; gap:0.75rem; align-items:center;">
             ${liveLinkHtml}
@@ -753,6 +1104,8 @@ function openProjectModal(id) {
   const project = FEATURED_PROJECTS.find(p => p.id === id);
   if (!project) return;
 
+  const dict = TRANSLATIONS[currentLang] || TRANSLATIONS["en"];
+
   const categoryLabel = project.category === "game" ? "Game Dev" : (project.category === "web" ? "Web App" : (project.category === "tool" ? "Utility" : "Mobile App"));
   const badgeClass = project.category === "game" ? "badge-purple" : "badge-cyan";
 
@@ -760,9 +1113,17 @@ function openProjectModal(id) {
     .map(tag => `<span class="tag">${tag}</span>`)
     .join("");
 
-  const featuresHtml = (project.features || [])
+  const rawFeatures = typeof project.features === "object" && !Array.isArray(project.features)
+    ? (project.features[currentLang] || project.features.en)
+    : (project.features || []);
+
+  const featuresHtml = rawFeatures
     .map(feat => `<li><i class="fas fa-check-circle cyan-glow-text"></i> ${feat}</li>`)
     .join("");
+
+  const longDesc = typeof project.longDescription === "object"
+    ? (project.longDescription[currentLang] || project.longDescription.en)
+    : (project.longDescription || project.description);
 
   let imageHeader = "";
   if (project.image) {
@@ -777,7 +1138,7 @@ function openProjectModal(id) {
   if (project.liveUrl) {
     liveDemoButton = `
       <a href="${project.liveUrl}" target="_blank" class="btn btn-primary" style="background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%); color: #000; font-weight: 700;">
-        <span>Trải Nghiệm Web Trực Tuyến</span>
+        <span>${dict.modal_btn_live || "Live Web Experience"}</span>
         <i class="fas fa-external-link-alt"></i>
       </a>
     `;
@@ -793,14 +1154,14 @@ function openProjectModal(id) {
       <h2 class="modal-project-title">${project.name}</h2>
     </div>
 
-    <p class="modal-project-desc">${project.longDescription || project.description}</p>
+    <p class="modal-project-desc">${longDesc}</p>
 
-    <div class="modal-section-title"><i class="fas fa-star icon-cyan"></i> Tính Năng Nổi Bật</div>
+    <div class="modal-section-title"><i class="fas fa-star icon-cyan"></i> ${dict.modal_features_title || "Key Features"}</div>
     <ul class="modal-features-list">
       ${featuresHtml}
     </ul>
 
-    <div class="modal-section-title"><i class="fas fa-layer-group icon-purple"></i> Công Nghệ Sử Dụng</div>
+    <div class="modal-section-title"><i class="fas fa-layer-group icon-purple"></i> ${dict.modal_tech_title || "Tech Stack Used"}</div>
     <div class="project-tags" style="margin-bottom: 1.5rem;">
       ${tagsHtml}
     </div>
@@ -808,11 +1169,11 @@ function openProjectModal(id) {
     <div class="modal-actions">
       ${liveDemoButton}
       <a href="${project.githubUrl}" target="_blank" class="btn btn-secondary">
-        <span>Xem Mã Nguồn GitHub</span>
+        <span>${dict.modal_btn_source || "View Source Code"}</span>
         <i class="fab fa-github"></i>
       </a>
       <button class="btn btn-secondary" onclick="closeProjectModal()">
-        <span>Đóng Cửa Sổ</span>
+        <span>${dict.modal_btn_close || "Close Window"}</span>
         <i class="fas fa-times"></i>
       </button>
     </div>
@@ -860,7 +1221,7 @@ async function fetchAndRenderGithubRepos() {
       .filter(repo => repo.name !== "Tunaanhgamedev" && !repo.fork)
       .map(repo => ({
         name: repo.name,
-        description: repo.description || "Dự án nguồn mở trên GitHub của tôi.",
+        description: repo.description || (currentLang === "vi" ? "Dự án nguồn mở trên GitHub của tôi." : "My open-source project on GitHub."),
         html_url: repo.html_url,
         language: repo.language || "Markdown",
         stargazers_count: repo.stargazers_count,
@@ -879,7 +1240,8 @@ async function fetchAndRenderGithubRepos() {
   const remainingRepos = repos.filter(r => !featuredNames.includes(r.name));
 
   if (remainingRepos.length === 0) {
-    container.innerHTML = `<div style="grid-column:1/-1; text-align:center; color:var(--text-muted)">Không tìm thấy dự án phụ nào khác.</div>`;
+    const emptyMsg = currentLang === "vi" ? "Không tìm thấy dự án phụ nào khác." : "No additional secondary repositories found.";
+    container.innerHTML = `<div style="grid-column:1/-1; text-align:center; color:var(--text-muted)">${emptyMsg}</div>`;
     return;
   }
 
@@ -889,9 +1251,11 @@ async function fetchAndRenderGithubRepos() {
   if (remainingRepos.length > 8) {
     const footer = document.querySelector(".repos-hub-footer");
     if (footer) {
+      const loadBtnText = currentLang === "vi" ? `Xem Toàn Bộ (${remainingRepos.length} Kho Lưu Trữ)` : `View All (${remainingRepos.length} Repositories)`;
+      const loadedMsg = currentLang === "vi" ? "Đã tải toàn bộ kho lưu trữ GitHub thành công" : "Successfully loaded all GitHub repositories";
       footer.innerHTML = `
         <button class="btn btn-secondary" id="btn-load-all-repos">
-          <span>Xem Toàn Bộ (${remainingRepos.length} Kho Lưu Trữ)</span>
+          <span>${loadBtnText}</span>
           <i class="fas fa-chevron-down"></i>
         </button>
       `;
@@ -902,7 +1266,7 @@ async function fetchAndRenderGithubRepos() {
         renderRepoGrid(remainingRepos, container);
         footer.innerHTML = `
           <div style="font-family: var(--font-hud); font-size: 0.85rem; color: var(--accent-cyan)">
-            Đã tải toàn bộ kho lưu trữ GitHub thành công
+            ${loadedMsg}
           </div>
         `;
       });
@@ -911,13 +1275,17 @@ async function fetchAndRenderGithubRepos() {
 }
 
 function renderRepoGrid(list, targetElement) {
+  const dateLocale = currentLang === "vi" ? "vi-VN" : "en-US";
+  const updatedPrefix = currentLang === "vi" ? "CN:" : "Upd:";
+  const sourceText = currentLang === "vi" ? "Mã Nguồn" : "Source Code";
+
   list.forEach(repo => {
     const card = document.createElement("div");
     card.className = "project-card glass-card reveal active";
     card.style.height = "auto";
     card.style.minHeight = "230px";
     
-    const formattedDate = new Date(repo.updated_at).toLocaleDateString("vi-VN", {
+    const formattedDate = new Date(repo.updated_at).toLocaleDateString(dateLocale, {
       year: "numeric",
       month: "short"
     });
@@ -931,7 +1299,7 @@ function renderRepoGrid(list, targetElement) {
             <div style="display:flex; align-items:center; gap: 0.5rem;">
               <span class="badge badge-cyan" style="font-size: 0.6rem; padding: 0.15rem 0.4rem;">${repo.language}</span>
             </div>
-            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-hud)">CN: ${formattedDate}</span>
+            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-hud)">${updatedPrefix} ${formattedDate}</span>
           </div>
           <h4 class="project-name" style="font-size: 1.1rem; margin-bottom: 0.5rem;">${repo.name}</h4>
           <p class="project-desc" style="font-size: 0.85rem; line-height: 1.4; color: var(--text-secondary); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;">
@@ -940,7 +1308,7 @@ function renderRepoGrid(list, targetElement) {
         </div>
         <div class="project-footer" style="padding-top: 0.75rem; margin-top: 0.25rem;">
           <a href="${repo.html_url}" target="_blank" class="project-link" style="font-size: 0.8rem">
-            <span>Mã Nguồn</span> <i class="fab fa-github"></i>
+            <span>${sourceText}</span> <i class="fab fa-github"></i>
           </a>
           <span class="project-stars ${repo.stargazers_count > 0 ? 'has-stars' : ''}" style="font-size: 0.8rem">
             <i class="fas fa-star"></i> <span>${repo.stargazers_count}</span>

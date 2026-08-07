@@ -48,15 +48,19 @@
       </button>
       <nav id="main-navigation">
         <ul>
-          <li><a href="#home" class="active">Trang Chủ</a></li>
-          <li><a href="#about">Giới Thiệu</a></li>
-          <li><a href="#skills">Kỹ Năng</a></li>
-          <li><a href="#projects">Dự Án</a></li>
-          <li><a href="#resume">Hồ Sơ (CV)</a></li>
-          <li><a href="#stats">Thống Kê</a></li>
-          <li><a href="#contact">Liên Hệ</a></li>
+          <li><a href="#home" class="active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+          <li><a href="#resume" data-i18n="nav_resume">Resume</a></li>
+          <li><a href="#stats" data-i18n="nav_stats">Stats</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
         </ul>
       </nav>
+      <button id="lang-toggle" class="lang-toggle-btn" aria-label="Switch Language" title="Switch English / Tiếng Việt">
+        <i class="fas fa-globe"></i>
+        <span id="lang-code">EN</span>
+      </button>
     </div>
   </header>
 
@@ -68,27 +72,27 @@
         <div class="hero-content">
           <div class="hero-tag">
             <i class="fas fa-terminal"></i>
-            <span>SYSTEM INITIALIZED</span>
+            <span data-i18n="hero_system">SYSTEM INITIALIZED</span>
           </div>
           <h1 class="hero-title">
-            Xin chào, tôi là<br>
-            <span class="gradient-text">Tuấn Anh</span>
+            <span data-i18n="hero_greeting">Hello, I'm</span><br>
+            <span class="gradient-text" data-i18n="hero_name">Tuan Anh</span>
           </h1>
           <div class="hero-typed">Game Developer //</div>
-          <p class="hero-desc">
-            Tôi là một sinh viên Công nghệ Thông tin đam mê phát triển trò chơi điện tử và lập trình gameplay. Tôi thích kiến tạo các cơ chế game hấp dẫn, trải nghiệm tương tác mượt mà và các ứng dụng thực tiễn hữu ích.
+          <p class="hero-desc" data-i18n="hero_desc">
+            I am a Computer Science student with a strong passion for Game Development and Gameplay Programming. I love crafting engaging game mechanics, smooth interactive experiences, and practical web applications.
           </p>
           <div class="hero-btns">
             <a href="#projects" class="btn btn-primary">
-              <span>Xem Dự Án</span>
+              <span data-i18n="hero_btn_projects">View Projects</span>
               <i class="fas fa-arrow-right"></i>
             </a>
             <a href="#resume" class="btn btn-secondary">
-              <span>Xem CV / Hồ Sơ</span>
+              <span data-i18n="hero_btn_resume">View Resume</span>
               <i class="fas fa-file-alt"></i>
             </a>
             <a href="#contact" class="btn btn-cv">
-              <span>Liên Hệ</span>
+              <span data-i18n="hero_btn_contact">Contact Me</span>
               <i class="fas fa-envelope"></i>
             </a>
           </div>
@@ -96,17 +100,17 @@
         
         <div class="hero-visual">
           <div class="avatar-wrapper">
-            <img src="avatar.jpg" alt="Tuấn Anh Cyberpunk Avatar">
+            <img src="avatar.jpg" alt="Tuan Anh Cyberpunk Avatar">
             
             <!-- HUD Panels for Game Developer Vibe -->
             <div class="hud-panel hud-panel-1">
-              <span class="hud-label">VỊ TRÍ</span>
+              <span class="hud-label">ROLE</span>
               <span class="hud-value cyan-glow-text">GAMEPLAY PROG</span>
             </div>
             
             <div class="hud-panel hud-panel-2">
-              <span class="hud-label">TRẠNG THÁI</span>
-              <span class="hud-value purple-glow-text">SẴN SÀNG LÀM VIỆC</span>
+              <span class="hud-label">STATUS</span>
+              <span class="hud-value purple-glow-text">READY TO WORK</span>
             </div>
           </div>
         </div>
@@ -117,17 +121,17 @@
     <section id="about" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Hồ sơ cá nhân</span>
-          <h2 class="section-title">Về Bản Thân</h2>
+          <span class="section-subtitle" data-i18n="about_subtitle">System Information</span>
+          <h2 class="section-title" data-i18n="about_title">About Me</h2>
         </div>
         
         <div class="about-grid">
           <div class="about-details">
-            <p class="about-p">
-              Tôi hiện đang theo học chuyên ngành <strong>Công nghệ Thông tin</strong>. Từ những ngày đầu tiếp cận với lập trình, tôi đã bị thu hút bởi thế giới phát triển game, nơi giao thoa giữa mã nguồn logic, đồ họa nghệ thuật và trải nghiệm người dùng sống động.
+            <p class="about-p" data-i18n="about_p1">
+              I am currently a 3rd-year <strong>Computer Science & Software Engineering</strong> student with a deep enthusiasm for <strong>Game Development</strong> & <strong>Gameplay Programming</strong>. My goal is to combine robust software engineering principles—clean code, design patterns, and efficient algorithms—into building high-performance games and interactive applications.
             </p>
-            <p class="about-p">
-              Mục tiêu chính của tôi là trở thành một <strong>Gameplay Programmer chuyên nghiệp</strong>, tập trung tối ưu hóa các cơ chế tương tác, trí tuệ nhân tạo (AI) trong game và xây dựng trải nghiệm game mượt mà nhất bằng công cụ Unity. Bên cạnh đó, tôi cũng mở rộng kỹ năng sang mảng phát triển web hiện đại để xây dựng hệ thống toàn diện.
+            <p class="about-p" data-i18n="about_p2">
+              Equipped with strong C# / Unity foundations, web technologies (React/TS/Node.js), and mobile development experience, I enjoy solving complex logical puzzles and turning creative gameplay concepts into fluid user experiences.
             </p>
             
             <div class="about-info-grid">
@@ -140,12 +144,12 @@
                 <span class="info-val"><a href="https://github.com/Tunaanhgamedev" target="_blank" class="cyan-glow-text">@Tunaanhgamedev</a></span>
               </div>
               <div class="info-item">
-                <span class="info-label">Vai Trò</span>
-                <span class="info-val">IT Student & Game Dev</span>
+                <span class="info-label" data-i18n="about_role">Specialization</span>
+                <span class="info-val" data-i18n="about_role_val">Game Dev / Fullstack</span>
               </div>
               <div class="info-item">
-                <span class="info-label">Công Cụ Chính</span>
-                <span class="info-val">Unity, C#, JS/TS</span>
+                <span class="info-label" data-i18n="about_exp">Experience Level</span>
+                <span class="info-val" data-i18n="about_exp_val">Junior / Student</span>
               </div>
             </div>
           </div>
@@ -153,19 +157,19 @@
           <div class="about-stats">
             <div class="stat-box glass-card">
               <span class="stat-num cyan-glow-text">28</span>
-              <span class="stat-lbl">Kho Lưu Trữ GitHub</span>
+              <span class="stat-lbl" data-i18n="stat_repos">Public Repositories</span>
             </div>
             <div class="stat-box glass-card">
               <span class="stat-num purple-glow-text">10+</span>
-              <span class="stat-lbl">Ngôn Ngữ & Công Nghệ</span>
+              <span class="stat-lbl">Languages & Tech</span>
             </div>
             <div class="stat-box glass-card">
               <span class="stat-num purple-glow-text">100%</span>
-              <span class="stat-lbl">Đam mê & Tự Học</span>
+              <span class="stat-lbl">Self-Driven Passion</span>
             </div>
             <div class="stat-box glass-card">
               <span class="stat-num cyan-glow-text">24/7</span>
-              <span class="stat-lbl">Liên Tục Cải Tiến</span>
+              <span class="stat-lbl">Continuous Growth</span>
             </div>
           </div>
         </div>
@@ -176,15 +180,15 @@
     <section id="skills" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Kho vũ khí công nghệ</span>
-          <h2 class="section-title">Kỹ Năng Kỹ Thuật</h2>
+          <span class="section-subtitle" data-i18n="skills_subtitle">Tech Stack Arsenal</span>
+          <h2 class="section-title" data-i18n="skills_title">Technical Skills</h2>
         </div>
         
         <div class="tech-tabs">
-          <button class="tab-btn active" data-tab="gamedev">Lập Trình Game</button>
-          <button class="tab-btn" data-tab="languages">Ngôn Ngữ</button>
-          <button class="tab-btn" data-tab="frameworks">Công Nghệ & Web</button>
-          <button class="tab-btn" data-tab="tools">Công Cụ & CSDL</button>
+          <button class="tab-btn active" data-tab="gamedev" data-i18n="tab_gamedev">Game Dev</button>
+          <button class="tab-btn" data-tab="languages" data-i18n="tab_languages">Languages</button>
+          <button class="tab-btn" data-tab="frameworks" data-i18n="tab_frameworks">Web & Frameworks</button>
+          <button class="tab-btn" data-tab="tools" data-i18n="tab_tools">Tools & Databases</button>
         </div>
         
         <div class="tech-grid">
@@ -197,17 +201,17 @@
     <section id="projects" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Sản phẩm thực tế</span>
-          <h2 class="section-title">Dự Án Nổi Bật</h2>
+          <span class="section-subtitle" data-i18n="projects_subtitle">Real World Work</span>
+          <h2 class="section-title" data-i18n="projects_title">Featured Projects</h2>
         </div>
         
         <!-- Category Filters -->
         <div class="projects-filter">
-          <button class="filter-btn active" data-filter="all">Tất Cả</button>
-          <button class="filter-btn" data-filter="game"><i class="fas fa-gamepad"></i> Game Unity / JS</button>
-          <button class="filter-btn" data-filter="web"><i class="fas fa-globe"></i> Web App</button>
-          <button class="filter-btn" data-filter="app"><i class="fas fa-mobile-alt"></i> Mobile App</button>
-          <button class="filter-btn" data-filter="tool"><i class="fas fa-tools"></i> Utility / Tools</button>
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+          <button class="filter-btn" data-filter="game" data-i18n="filter_game"><i class="fas fa-gamepad"></i> Game Unity / JS</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filter_web"><i class="fas fa-globe"></i> Web App</button>
+          <button class="filter-btn" data-filter="app" data-i18n="filter_app"><i class="fas fa-mobile-alt"></i> Mobile App</button>
+          <button class="filter-btn" data-filter="tool" data-i18n="filter_tool"><i class="fas fa-tools"></i> Utility / Tools</button>
         </div>
 
         <!-- Featured Projects Showcase -->
@@ -216,8 +220,8 @@
         </div>
 
         <div class="section-header" style="margin-top: 5rem; margin-bottom: 2.5rem;">
-          <span class="section-subtitle">Kho dự án đầy đủ</span>
-          <h3 class="section-title" style="font-size: 1.8rem;">Dự Án Khác Trên GitHub</h3>
+          <span class="section-subtitle" data-i18n="github_repos_subtitle">Full Project Hub</span>
+          <h3 class="section-title" style="font-size: 1.8rem;" data-i18n="github_repos_title">Other Repositories on GitHub</h3>
         </div>
 
         <!-- Full list of GitHub repos (Dynamically loaded) -->
@@ -235,8 +239,8 @@
     <section id="stats" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Hiệu suất mã nguồn</span>
-          <h2 class="section-title">Chỉ Số GitHub</h2>
+          <span class="section-subtitle" data-i18n="stats_subtitle">Live Metrics</span>
+          <h2 class="section-title" data-i18n="stats_title">GitHub Stats</h2>
         </div>
         
         <div class="stats-wrapper">
@@ -259,8 +263,8 @@
     <section id="resume" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Lý Lịch & Kinh Nghiệm</span>
-          <h2 class="section-title">Hồ Sơ Cá Nhân (Resume)</h2>
+          <span class="section-subtitle" data-i18n="resume_subtitle">Background & Timeline</span>
+          <h2 class="section-title" data-i18n="resume_title">Personal Resume</h2>
         </div>
 
         <div class="resume-grid">
@@ -269,26 +273,26 @@
             <div class="resume-card glass-card">
               <div class="resume-card-header">
                 <i class="fas fa-user-astronaut icon-cyan"></i>
-                <h3>Tóm Tắt Chuyên Môn</h3>
+                <h3 data-i18n="res_summary_title">Professional Summary</h3>
               </div>
-              <p class="resume-text">
-                Sinh viên chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Định hướng phát triển thành Game Programmer chuyên nghiệp, tập trung xây dựng cơ chế game (Gameplay loop), lập trình Unity C#, tối ưu hiệu năng và kiến trúc hướng đối tượng (OOP & Design Patterns).
+              <p class="resume-text" data-i18n="res_summary_text">
+                Computer Science student passionate about <strong>Game Development & Gameplay Programming</strong>. Aspiring Game Programmer focused on gameplay loops, Unity C# scripting, performance optimization, and clean object-oriented architecture (OOP & Design Patterns).
               </p>
             </div>
 
             <div class="resume-card glass-card">
               <div class="resume-card-header">
                 <i class="fas fa-graduation-cap icon-purple"></i>
-                <h3>Học Vấn & Đào Tạo</h3>
+                <h3 data-i18n="res_edu_title">Education & Training</h3>
               </div>
               <div class="resume-item">
-                <div class="resume-item-title">Cử nhân Công nghệ Thông tin</div>
-                <div class="resume-item-sub"><i class="fas fa-university"></i> Chuyên ngành Công nghệ Phần mềm & Game Dev</div>
-                <div class="resume-item-date"><i class="far fa-calendar-alt"></i> 2023 - Hiện tại (Dự kiến 2027)</div>
+                <div class="resume-item-title" data-i18n="res_edu_degree">Bachelor of Computer Science</div>
+                <div class="resume-item-sub"><i class="fas fa-university"></i> <span data-i18n="res_edu_school">Software Engineering & Game Development Major</span></div>
+                <div class="resume-item-date"><i class="far fa-calendar-alt"></i> <span data-i18n="res_edu_date">2023 - Present (Expected Graduation: 2027)</span></div>
                 <ul class="resume-list">
-                  <li>Nền tảng Cấu trúc dữ liệu & Giải thuật, Lập trình hướng đối tượng (OOP).</li>
-                  <li>Tự học & phát triển dự án Game 2D/3D cross-platform với Unity Engine.</li>
-                  <li>Tối ưu hóa vòng lặp Game loop, quản lý bộ nhớ và trải nghiệm tương tác mượt mà.</li>
+                  <li data-i18n="res_edu_l1">Solid foundation in Object-Oriented Programming (OOP), Data Structures & Algorithms.</li>
+                  <li data-i18n="res_edu_l2">Self-driven development of 2D/3D cross-platform games using Unity Engine & C#.</li>
+                  <li data-i18n="res_edu_l3">Memory optimization, event-driven game loops, and responsive user interaction.</li>
                 </ul>
               </div>
             </div>
@@ -296,7 +300,7 @@
             <div class="resume-card glass-card">
               <div class="resume-card-header">
                 <i class="fas fa-chart-line icon-cyan"></i>
-                <h3>Năng Lực Kỹ Thuật (Competencies)</h3>
+                <h3 data-i18n="res_comp_title">Technical Competencies</h3>
               </div>
               
               <div class="skill-progress-group">
@@ -312,7 +316,7 @@
 
                 <div class="skill-progress-item">
                   <div class="skill-info">
-                    <span>OOP, Cấu trúc dữ liệu & Giải thuật</span>
+                    <span>OOP, Data Structures & Algorithms</span>
                     <span class="skill-percent">88%</span>
                   </div>
                   <div class="progress-bar-bg">
@@ -332,7 +336,7 @@
 
                 <div class="skill-progress-item">
                   <div class="skill-info">
-                    <span>Kiến trúc Game (FSM, Design Patterns)</span>
+                    <span>Game Architecture (FSM, Design Patterns)</span>
                     <span class="skill-percent">82%</span>
                   </div>
                   <div class="progress-bar-bg">
@@ -348,7 +352,7 @@
             <div class="resume-card glass-card">
               <div class="resume-card-header">
                 <i class="fas fa-briefcase icon-purple"></i>
-                <h3>Kinh Nghiệm & Dự Án Thực Tế</h3>
+                <h3 data-i18n="res_exp_title">Project Experience</h3>
               </div>
 
               <div class="timeline">
@@ -356,14 +360,13 @@
                   <div class="timeline-dot"></div>
                   <div class="timeline-content">
                     <div class="timeline-header">
-                      <h4 class="timeline-title">AV English Learning App</h4>
-                      <span class="timeline-date">TypeScript / React</span>
+                      <h4 class="timeline-title">AV English App (EngBot AI)</h4>
+                      <span class="timeline-date">Next.js / TypeScript</span>
                     </div>
-                    <p class="timeline-role"><i class="fas fa-code"></i> Lead Developer</p>
+                    <p class="timeline-role"><i class="fas fa-code"></i> Fullstack Lead Developer</p>
                     <ul class="timeline-desc">
-                      <li>Phát triển ứng dụng học tiếng Anh toàn diện với giao diện Dark mode mượt mà.</li>
-                      <li>Ứng dụng hệ thống Flashcards tương tác và thuật toán Spaced Repetition tối ưu ghi nhớ từ vựng.</li>
-                      <li>Quản lý state, lưu trữ tiến trình học tập cục bộ và xây dựng các bài kiểm tra trắc nghiệm.</li>
+                      <li>Engineered AI-powered English learning platform with EngBot AI mentor, Speaking AI & Writing Journal.</li>
+                      <li>Implemented Spaced Repetition flashcards, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.</li>
                     </ul>
                   </div>
                 </div>
@@ -377,9 +380,8 @@
                     </div>
                     <p class="timeline-role"><i class="fas fa-gamepad"></i> Game Developer</p>
                     <ul class="timeline-desc">
-                      <li>Tái hiện game chiến thuật thời gian thực bằng Vanilla JavaScript trên HTML5 Canvas.</li>
-                      <li>Lập trình AI điều khiển quân lính, tìm đường, chọn mục tiêu và quản lý tài nguyên.</li>
-                      <li>Tối ưu hóa render loop đảm bảo tốc độ 60 FPS trên mọi trình duyệt.</li>
+                      <li>Recreated classic strategy game using Vanilla JS on HTML5 Canvas.</li>
+                      <li>Programmed AI army movement, pathfinding, target selection & resource mining loop.</li>
                     </ul>
                   </div>
                 </div>
@@ -393,9 +395,8 @@
                     </div>
                     <p class="timeline-role"><i class="fab fa-unity"></i> Gameplay Programmer</p>
                     <ul class="timeline-desc">
-                      <li>Thiết kế cơ chế di chuyển 8 hướng, hệ thống Inventory, Combat và xử lý va chạm.</li>
-                      <li>Áp dụng Finite State Machine (FSM) quản lý trạng thái nhân vật và AI kẻ địch.</li>
-                      <li>Tối ưu hóa quản lý dữ liệu vật phẩm và chỉ số nhân vật với ScriptableObjects.</li>
+                      <li>Architected 8-way movement, Inventory system, Combat collision & FSM Enemy AI.</li>
+                      <li>Utilized ScriptableObjects for modular item data and character stats balancing.</li>
                     </ul>
                   </div>
                 </div>
@@ -409,17 +410,17 @@
                     </div>
                     <p class="timeline-role"><i class="fab fa-android"></i> Android Developer</p>
                     <ul class="timeline-desc">
-                      <li>Xây dựng ứng dụng nhắn tin bảo mật thời gian thực trên hệ điều hành Android.</li>
-                      <li>Tích hợp mã hóa tin nhắn E2EE và đồng bộ dữ liệu người dùng qua Firebase Cloud.</li>
+                      <li>Built real-time Android chat application with End-to-End Encryption (E2EE).</li>
+                      <li>Integrated Firebase Auth & Realtime Database for message synchronization.</li>
                     </ul>
                   </div>
                 </div>
               </div>
 
               <div class="resume-download-box">
-                <p>Bạn muốn lưu trữ bản CV PDF về máy?</p>
+                <p data-i18n="res_pdf_desc">Want to save or print a PDF version of my CV?</p>
                 <a href="cv.pdf" target="_blank" class="btn btn-primary" download>
-                  <i class="fas fa-file-pdf"></i> Tải CV Bản PDF
+                  <i class="fas fa-file-pdf"></i> <span data-i18n="res_pdf_btn">Download PDF Resume</span>
                 </a>
               </div>
             </div>
@@ -432,20 +433,27 @@
     <section id="contact" class="reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-subtitle">Kết nối với tôi</span>
-          <h2 class="section-title">Liên Hệ</h2>
+          <span class="section-subtitle" data-i18n="contact_subtitle">Get In Touch</span>
+          <h2 class="section-title" data-i18n="contact_title">Contact Me</h2>
         </div>
         
         <div class="contact-grid">
           <div class="contact-info">
             <div class="contact-card glass-card">
-              <h3 class="contact-card-title cyan-glow-text">Thông Tin Kết Nối</h3>
+              <h3 class="contact-card-title cyan-glow-text" data-i18n="contact_card_title">Contact Info</h3>
               <ul class="contact-list">
                 <li class="contact-list-item">
                   <div class="contact-list-icon"><i class="fas fa-envelope"></i></div>
                   <div class="contact-list-details">
-                    <span class="contact-list-label">Email trực tiếp</span>
+                    <span class="contact-list-label" data-i18n="contact_desc">Direct Email</span>
                     <span class="contact-list-val">anh2005qpqb@gmail.com</span>
+                  </div>
+                </li>
+                <li class="contact-list-item">
+                  <div class="contact-list-icon"><i class="fas fa-map-marker-alt"></i></div>
+                  <div class="contact-list-details">
+                    <span class="contact-list-label" data-i18n="contact_location">Location</span>
+                    <span class="contact-list-val" data-i18n="contact_location_val">Da Nang City, Vietnam</span>
                   </div>
                 </li>
                 <li class="contact-list-item">
@@ -465,31 +473,31 @@
           </div>
           
           <form class="contact-form glass-card" id="contact-form">
-            <h3 class="contact-card-title purple-glow-text" style="border:none; padding:0;">Gửi Lời Nhắn</h3>
+            <h3 class="contact-card-title purple-glow-text" style="border:none; padding:0;" data-i18n="contact_form_title">Send a Message</h3>
             
             <div class="form-group-row">
               <div class="form-group">
-                <label for="name" class="form-label">Tên của bạn</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="Nhập tên..." required>
+                <label for="name" class="form-label" data-i18n="form_name_label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name..." required>
               </div>
               <div class="form-group">
-                <label for="email" class="form-label">Email liên hệ</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="Nhập email..." required>
+                <label for="email" class="form-label" data-i18n="form_email_label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email..." required>
               </div>
             </div>
             
             <div class="form-group">
-              <label for="subject" class="form-label">Tiêu đề</label>
-              <input type="text" id="subject" name="subject" class="form-input" placeholder="Tiêu đề tin nhắn..." required>
+              <label for="subject" class="form-label" data-i18n="form_subject_label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject of message..." required>
             </div>
             
             <div class="form-group">
-              <label for="message" class="form-label">Lời nhắn</label>
-              <textarea id="message" name="message" class="form-textarea" placeholder="Nhập nội dung lời nhắn tại đây..." required></textarea>
+              <label for="message" class="form-label" data-i18n="form_msg_label">Message Content</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Type your message here..." required></textarea>
             </div>
             
             <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
-              <span>Truyền Tin Nhắn</span>
+              <span data-i18n="form_btn_send">Send Message</span>
               <i class="fas fa-paper-plane"></i>
             </button>
           </form>
@@ -503,7 +511,7 @@
   <footer>
     <div class="container footer-wrapper">
       <div class="footer-text">
-        &copy; 2026 <span>Tuấn Anh (Tunaanhgamedev)</span>. Tất cả các quyền được bảo lưu.
+        &copy; 2026 <span>Tuan Anh (Tunaanhgamedev)</span>. <span data-i18n="footer_rights">All rights reserved.</span>
       </div>
       <div class="footer-text" style="font-family: var(--font-hud)">
         BUILD WITH PASSION & CODING
