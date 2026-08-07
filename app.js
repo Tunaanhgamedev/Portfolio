@@ -654,7 +654,7 @@ async function fetchAndRenderGithubRepos() {
         renderRepoGrid(remainingRepos, container);
         footer.innerHTML = `
           <div style="font-family: var(--font-hud); font-size: 0.85rem; color: var(--accent-cyan)">
-            // Đã tải toàn bộ kho lưu trữ GitHub thành công
+            Đã tải toàn bộ kho lưu trữ GitHub thành công
           </div>
         `;
       });

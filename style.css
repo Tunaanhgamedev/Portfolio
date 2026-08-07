@@ -462,9 +462,7 @@ section {
   align-items: center;
   gap: 0.5rem;
 }
-.section-subtitle::before {
-  content: '//';
-}
+
 
 .section-title {
   font-size: clamp(2rem, 3.5vw, 2.8rem);
