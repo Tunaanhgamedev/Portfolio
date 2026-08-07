@@ -411,10 +411,10 @@ function initTypingEffect() {
   if (!target) return;
 
   const words = [
-    "Game Developer //",
-    "Gameplay Programmer //",
-    "IT Student //",
-    "Software Creator //"
+    "Game Developer",
+    "Gameplay Programmer",
+    "IT Student",
+    "Software Creator"
   ];
   let wordIndex = 0;
   let charIndex = 0;
