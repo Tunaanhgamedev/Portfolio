@@ -1580,6 +1580,27 @@ footer {
   box-shadow: 0 0 10px rgba(0, 242, 254, 0.2);
 }
 
+.project-live-link {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-family: var(--font-hud);
+  font-weight: 700;
+  color: var(--accent-cyan);
+  background: rgba(0, 242, 254, 0.08);
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 242, 254, 0.25);
+  transition: var(--transition-normal);
+}
+.project-live-link:hover {
+  background: var(--accent-cyan);
+  color: #000;
+  box-shadow: 0 0 12px rgba(0, 242, 254, 0.4);
+  transform: translateY(-2px);
+}
+
 /* --- PROJECT DETAIL MODAL OVERLAY --- */
 .modal-overlay {
   position: fixed;

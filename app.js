@@ -95,39 +95,79 @@ const FALLBACK_REPOS = [
 // --- FEATURED PROJECTS LIST (Curated details for visually stunning cards) ---
 const FEATURED_PROJECTS = [
   {
-    name: "AV English App",
+    id: "av-engapp",
+    name: "AV English App (EngBot AI)",
     repoName: "AV_EngApp",
-    description: "Dự án tâm huyết - Ứng dụng học tiếng Anh đa năng viết bằng TypeScript & React. Tích hợp hệ thống Flashcards tương tác, thuật toán lặp lại ngắt quãng (Spaced Repetition) để tối ưu ghi nhớ từ vựng, các bài kiểm tra đánh giá năng lực và thống kê tiến trình học tập trực quan.",
+    image: "project_av_engapp.jpg",
+    liveUrl: "https://va-eng-tunamoi.vercel.app/",
+    description: "Nền tảng học tiếng Anh tích hợp Trí tuệ Nhân tạo (EngBot - AI English Mentor). Cung cấp Speaking AI, Writing Journal, Pronunciation Lab, 5 Tenses AI, TOEIC/IELTS Center và Spaced Repetition.",
+    longDescription: "AVEngApp (EngBot) là một hệ sinh thái học tiếng Anh thông minh toàn diện được xây dựng với Next.js, React và TypeScript. Tích hợp các mô hình AI tiên tiến trợ giúp người học rèn luyện 4 kỹ năng (Nghe, Nói, Đọc, Viết), phân tích ngữ pháp thời gian thực, học từ vựng Flashcard theo thuật toán Spaced Repetition, cùng các trung tâm luyện thi TOEIC / IELTS và Music Hub sinh động.",
+    features: [
+      "EngBot - Trợ lý AI Mentor tương tác và hướng dẫn học tiếng Anh 24/7.",
+      "Luyện Speaking AI & Viết nhật ký Writing Journal với phản hồi sửa lỗi tức thì.",
+      "Phòng lab luyện phát âm Pronunciation & Phân tích ngữ điệu âm thanh.",
+      "AI Translator & 5 Tenses AI giải thích thời thì và ngữ pháp theo ngữ cảnh.",
+      "Flashcards từ vựng, Spaced Repetition Review System & Sổ tay My Notebook.",
+      "Trung tâm luyện thi TOEIC Center & IELTS Center chuẩn hóa.",
+      "Quiz & Games tương tác, Bảng xếp hạng Leaderboard & Music Hub bài hát."
+    ],
     language: "TypeScript",
     category: "web",
     stars: 1,
     githubUrl: "https://github.com/Tunaanhgamedev/AV_EngApp",
-    customTags: ["TypeScript", "React", "Spaced Repetition", "UI/UX Design"]
+    customTags: ["Next.js", "React", "TypeScript", "AI Mentor", "Spaced Repetition", "TailwindCSS"]
   },
   {
+    id: "stick-war",
     name: "Stick War Legacy Clone",
     repoName: "StickWarLegacy",
-    description: "Một bản sao trò chơi chiến thuật cổ điển được dựng lại bằng JavaScript thuần. Tập trung vào hệ thống điều khiển AI binh lính, cơ chế kéo thả đội hình, và hệ thống khai thác tài nguyên mượt mà.",
+    image: "project_stickwar.jpg",
+    description: "Trò chơi chiến thuật cổ điển dựng lại bằng JavaScript thuần trên HTML5 Canvas. Triển khai AI điều khiển quân lính, cơ chế dàn trận và khai thác tài nguyên.",
+    longDescription: "Dự án tái hiện tựa game chiến thuật nổi tiếng Stick War Legacy bằng JavaScript thuần trên trình duyệt. Game tập trung vào thuật toán trí tuệ nhân tạo (AI) điều khiển hành vi dàn trận, di chuyển và tấn công của quân lính.",
+    features: [
+      "Hệ thống AI quân lính tự động tìm đường và chọn mục tiêu kẻ thù.",
+      "Cơ chế khai thác tài nguyên Vàng & Nâng cấp chỉ số quân đội.",
+      "Vẽ đồ họa trực tiếp trên HTML5 Canvas tối ưu 60 FPS mượt mà.",
+      "Hệ thống điều khiển kéo thả & phím tắt cho trận chiến thời gian thực."
+    ],
     language: "JavaScript",
     category: "game",
     stars: 0,
     githubUrl: "https://github.com/Tunaanhgamedev/StickWarLegacy",
-    customTags: ["AI Control", "Game Loop", "Raw JS Canvas"]
+    customTags: ["AI Control", "Game Loop", "Raw JS Canvas", "60 FPS"]
   },
   {
+    id: "rpg-topdown",
     name: "2D TopDown RPG Engine",
     repoName: "2D_TopDown",
-    description: "Dự án phát triển game nhập vai góc nhìn từ trên xuống trong Unity sử dụng C#. Triển khai hệ thống di chuyển nâng cao, quản lý vật phẩm (Inventory), cơ chế chiến đấu và trí tuệ nhân tạo (AI) cho quái vật.",
+    image: "project_rpg.jpg",
+    description: "Game nhập vai góc nhìn từ trên xuống trong Unity C#. Triển khai hệ thống di chuyển 8 hướng, Inventory, Combat và AI Behavior Tree cho quái vật.",
+    longDescription: "Một game engine 2D Top-Down phát triển trên Unity và C#. Dự án chú trọng vào kiến trúc mã nguồn sạch, tách biệt logic game bằng ScriptableObjects và quản lý trạng thái phức tạp với Finite State Machine (FSM).",
+    features: [
+      "Điều khiển di chuyển 8 hướng mượt mà với xử lý va chạm chính xác.",
+      "Hệ thống Inventory & Trang bị vật phẩm động bằng ScriptableObjects.",
+      "AI kẻ địch ứng dụng Finite State Machine (FSM) và Behavior Tree.",
+      "Hiệu ứng chiến đấu, thanh máu, sát thương nhảy số và drop item."
+    ],
     language: "C#",
     category: "game",
     stars: 0,
     githubUrl: "https://github.com/Tunaanhgamedev/2D_TopDown",
-    customTags: ["Unity 2D", "C# Gameplay", "AI Behavior Tree"]
+    customTags: ["Unity 2D", "C# Gameplay", "AI Behavior Tree", "FSM"]
   },
   {
+    id: "secure-chat",
     name: "Secure Chat Messenger",
     repoName: "Secure_Chat",
-    description: "Ứng dụng chat bảo mật phát triển bằng Kotlin trên hệ điều hành Android. Tích hợp hệ thống mã hóa đầu cuối (E2EE), xác thực người dùng bảo mật, và đồng bộ tin nhắn thời gian thực qua Firebase.",
+    image: "project_chat.jpg",
+    description: "Ứng dụng nhắn tin bảo mật phát triển bằng Kotlin trên Android. Mã hóa đầu cuối (E2EE), xác thực an toàn và đồng bộ thời gian thực qua Firebase.",
+    longDescription: "Ứng dụng nhắn tin di động Android được thiết kế ưu tiên tính riêng tư và bảo mật. Nhờ cơ chế mã hóa E2EE, chỉ người gửi và người nhận mới có thể đọc được nội dung tin nhắn.",
+    features: [
+      "Thuật toán mã hóa tin nhắn đầu cuối (E2EE) bảo mật tuyệt đối.",
+      "Đồng bộ tin nhắn & trạng thái online/offline thời gian thực qua Firebase.",
+      "Xác thực người dùng an toàn với Firebase Auth.",
+      "Giao diện Android Native chuẩn Material Design với Kotlin."
+    ],
     language: "Kotlin",
     category: "app",
     stars: 0,
@@ -135,9 +175,18 @@ const FEATURED_PROJECTS = [
     customTags: ["Android SDK", "E2EE", "Firebase", "Realtime Sync"]
   },
   {
+    id: "ui-sql",
     name: "UI SQL Database Manager",
     repoName: "UI_SQL",
-    description: "Một công cụ quản lý cơ sở dữ liệu trên máy tính được viết bằng C#. Cung cấp giao diện trực quan để kết nối, chạy các câu lệnh SQL tự do và hiển thị kết quả truy vấn dưới dạng bảng biểu.",
+    image: null,
+    description: "Công cụ quản lý cơ sở dữ liệu trên máy tính bằng C#. Giao diện trực quan kết nối, chạy câu lệnh SQL tự do và hiển thị kết quả dạng bảng.",
+    longDescription: "Công cụ desktop hữu ích hỗ trợ các nhà phát triển thao tác với cơ sở dữ liệu SQL nhanh chóng mà không cần mở các phần mềm cồng kềnh. Giao diện trực quan tối ưu hóa tốc độ thực thi truy vấn.",
+    features: [
+      "Quản lý & lưu trữ thông tin kết nối nhiều cơ sở dữ liệu.",
+      "Trình soạn thảo SQL có tô màu cú pháp (Syntax Highlighting).",
+      "Hiển thị kết quả truy vấn dạng bảng dữ liệu tương tác nhanh.",
+      "Xuất dữ liệu kết quả ra file CSV / JSON dễ dàng."
+    ],
     language: "C#",
     category: "tool",
     stars: 0,
@@ -145,9 +194,18 @@ const FEATURED_PROJECTS = [
     customTags: ["C# Desktop", ".NET Windows Form", "Database Client"]
   },
   {
+    id: "tts-offline",
     name: "Offline TTS Engine",
     repoName: "TTS_offlineVoice",
-    description: "Công cụ chuyển đổi văn bản thành giọng nói ngoại tuyến viết bằng TypeScript. Hỗ trợ nhiều gói ngôn ngữ cục bộ mà không cần kết nối mạng internet, tối ưu hóa độ trễ phản hồi âm thanh.",
+    image: null,
+    description: "Công cụ chuyển đổi văn bản thành giọng nói ngoại tuyến bằng TypeScript. Hỗ trợ nhiều gói ngôn ngữ cục bộ mà không cần kết nối mạng.",
+    longDescription: "Ứng dụng tổng hợp giọng nói ngoại tuyến (Offline Text-to-Speech) giúp đọc văn bản tự động trực tiếp trên thiết bị mà không cần truyền dữ liệu lên máy chủ đám mây.",
+    features: [
+      "Tổng hợp giọng nói trực tiếp offline với độ trễ cực thấp.",
+      "Tùy chỉnh tốc độ đọc, cao độ (Pitch) và âm lượng voice.",
+      "Hỗ trợ đọc văn bản dài và phân đoạn câu thông minh.",
+      "Tích hợp Web Speech API và thư viện âm thanh TypeScript."
+    ],
     language: "TypeScript",
     category: "tool",
     stars: 0,
@@ -208,6 +266,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollReveals();
   initTechTabs();
   renderFeaturedProjects();
+  initProjectsFilter();
+  initProjectModal();
   fetchAndRenderGithubRepos();
   initContactForm();
   initScrollTopBtn();
@@ -556,25 +616,52 @@ function initTechTabs() {
   renderCategory("gamedev");
 }
 
-// --- RENDER FEATURED PROJECTS (GLOWING CARDS) ---
-function renderFeaturedProjects() {
+// --- PROJECTS CATEGORY FILTERING ---
+function initProjectsFilter() {
+  const filterBtns = document.querySelectorAll(".projects-filter .filter-btn");
+  if (!filterBtns.length) return;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      filterBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const filter = btn.dataset.filter || "all";
+      renderFeaturedProjects(filter);
+    });
+  });
+}
+
+// --- RENDER FEATURED PROJECTS (GLOWING CARDS WITH THUMBNAILS & MODAL TRIGGER) ---
+function renderFeaturedProjects(filterCategory = "all") {
   const container = document.getElementById("featured-projects-grid");
   if (!container) return;
 
   container.innerHTML = "";
   
-  FEATURED_PROJECTS.forEach(project => {
+  const filteredProjects = filterCategory === "all"
+    ? FEATURED_PROJECTS
+    : FEATURED_PROJECTS.filter(p => p.category === filterCategory);
+
+  if (filteredProjects.length === 0) {
+    container.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); padding: 3rem 0; font-family: var(--font-hud);">
+      Không có dự án nào thuộc danh mục này.
+    </div>`;
+    return;
+  }
+
+  filteredProjects.forEach(project => {
     const card = document.createElement("div");
-    card.className = "project-card glass-card reveal";
+    card.className = "project-card glass-card reveal active";
     
-    // Generate ASCII/HTML visual code graphics depending on language
-    let codeGraphic = "";
-    if (project.language === "C#") {
-      codeGraphic = `using UnityEngine;\npublic class ${project.repoName} : MonoBehaviour {\n    void Update() {\n        Move(Speed * Time.deltaTime);\n    }\n}`;
-    } else if (project.language === "TypeScript" || project.language === "JavaScript") {
-      codeGraphic = `import { Game } from './engine';\nconst app = new Game({\n    canvas: '#stage',\n    debug: true\n});\napp.start();`;
+    let mediaContent = "";
+    if (project.image) {
+      mediaContent = `<img src="${project.image}" alt="${project.name}" class="project-thumb-img" />`;
     } else {
-      codeGraphic = `package main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("${project.name}")\n}`;
+      let codeGraphic = `using UnityEngine;\npublic class ${project.repoName} : MonoBehaviour {\n    void Update() { Move(); }\n}`;
+      if (project.language === "TypeScript" || project.language === "JavaScript") {
+        codeGraphic = `import { Game } from './engine';\nconst app = new Game({ stage: '#main' });\napp.start();`;
+      }
+      mediaContent = `<div class="project-code-art">${codeGraphic}</div>`;
     }
 
     const tagsHtml = project.customTags
@@ -584,9 +671,21 @@ function renderFeaturedProjects() {
     const categoryLabel = project.category === "game" ? "Game Dev" : (project.category === "web" ? "Web App" : (project.category === "tool" ? "Utility" : "Mobile App"));
     const badgeClass = project.category === "game" ? "badge-purple" : "badge-cyan";
 
+    let liveLinkHtml = "";
+    if (project.liveUrl) {
+      liveLinkHtml = `
+        <a href="${project.liveUrl}" target="_blank" class="project-live-link">
+          <span>Demo Web</span> <i class="fas fa-external-link-alt"></i>
+        </a>
+      `;
+    }
+
     card.innerHTML = `
-      <div class="project-media">
-        <div class="project-code-art">${codeGraphic}</div>
+      <div class="project-media clickable-media" data-id="${project.id}">
+        ${mediaContent}
+        <div class="project-media-hover-overlay">
+          <span class="btn-hover-view"><i class="fas fa-search-plus"></i> Xem Chi Tiết</span>
+        </div>
         <div class="project-badge-overlay">
           <span class="badge ${badgeClass}">${categoryLabel}</span>
         </div>
@@ -595,24 +694,140 @@ function renderFeaturedProjects() {
         </div>
       </div>
       <div class="project-content">
-        <h3 class="project-name">${project.name}</h3>
+        <h3 class="project-name clickable-title" data-id="${project.id}">${project.name}</h3>
         <p class="project-desc">${project.description}</p>
         <div class="project-tags">
           ${tagsHtml}
         </div>
         <div class="project-footer">
-          <a href="${project.githubUrl}" target="_blank" class="project-link">
-            <span>Chi tiết GitHub</span> <i class="fab fa-github"></i>
-          </a>
-          <span class="project-stars ${project.stars > 0 ? 'has-stars' : ''}">
-            <i class="fas fa-star"></i> <span>${project.stars}</span>
-          </span>
+          <button class="btn-detail-trigger" data-id="${project.id}">
+            <span>Chi Tiết</span> <i class="fas fa-arrow-right"></i>
+          </button>
+          <div style="display:flex; gap:0.75rem; align-items:center;">
+            ${liveLinkHtml}
+            <a href="${project.githubUrl}" target="_blank" class="project-link">
+              <span>GitHub</span> <i class="fab fa-github"></i>
+            </a>
+          </div>
         </div>
       </div>
     `;
     
     container.appendChild(card);
   });
+
+  // Attach modal trigger click handlers
+  document.querySelectorAll(".clickable-media, .clickable-title, .btn-detail-trigger").forEach(el => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const id = el.dataset.id;
+      if (id) openProjectModal(id);
+    });
+  });
+}
+
+// --- PROJECT DETAIL MODAL SYSTEM ---
+function initProjectModal() {
+  const modal = document.getElementById("project-modal");
+  const closeBtn = document.getElementById("modal-close");
+  if (!modal || !closeBtn) return;
+
+  closeBtn.addEventListener("click", closeProjectModal);
+  
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeProjectModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("active")) {
+      closeProjectModal();
+    }
+  });
+}
+
+function openProjectModal(id) {
+  const modal = document.getElementById("project-modal");
+  const modalContent = document.getElementById("modal-body-content");
+  if (!modal || !modalContent) return;
+
+  const project = FEATURED_PROJECTS.find(p => p.id === id);
+  if (!project) return;
+
+  const categoryLabel = project.category === "game" ? "Game Dev" : (project.category === "web" ? "Web App" : (project.category === "tool" ? "Utility" : "Mobile App"));
+  const badgeClass = project.category === "game" ? "badge-purple" : "badge-cyan";
+
+  const tagsHtml = project.customTags
+    .map(tag => `<span class="tag">${tag}</span>`)
+    .join("");
+
+  const featuresHtml = (project.features || [])
+    .map(feat => `<li><i class="fas fa-check-circle cyan-glow-text"></i> ${feat}</li>`)
+    .join("");
+
+  let imageHeader = "";
+  if (project.image) {
+    imageHeader = `
+      <div class="modal-img-container">
+        <img src="${project.image}" alt="${project.name}" class="modal-banner-img" />
+      </div>
+    `;
+  }
+
+  let liveDemoButton = "";
+  if (project.liveUrl) {
+    liveDemoButton = `
+      <a href="${project.liveUrl}" target="_blank" class="btn btn-primary" style="background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%); color: #000; font-weight: 700;">
+        <span>Trải Nghiệm Web Trực Tuyến</span>
+        <i class="fas fa-external-link-alt"></i>
+      </a>
+    `;
+  }
+
+  modalContent.innerHTML = `
+    ${imageHeader}
+    <div class="modal-project-header">
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <span class="badge ${badgeClass}">${categoryLabel}</span>
+        <span class="badge badge-cyan">${project.language}</span>
+      </div>
+      <h2 class="modal-project-title">${project.name}</h2>
+    </div>
+
+    <p class="modal-project-desc">${project.longDescription || project.description}</p>
+
+    <div class="modal-section-title"><i class="fas fa-star icon-cyan"></i> Tính Năng Nổi Bật</div>
+    <ul class="modal-features-list">
+      ${featuresHtml}
+    </ul>
+
+    <div class="modal-section-title"><i class="fas fa-layer-group icon-purple"></i> Công Nghệ Sử Dụng</div>
+    <div class="project-tags" style="margin-bottom: 1.5rem;">
+      ${tagsHtml}
+    </div>
+
+    <div class="modal-actions">
+      ${liveDemoButton}
+      <a href="${project.githubUrl}" target="_blank" class="btn btn-secondary">
+        <span>Xem Mã Nguồn GitHub</span>
+        <i class="fab fa-github"></i>
+      </a>
+      <button class="btn btn-secondary" onclick="closeProjectModal()">
+        <span>Đóng Cửa Sổ</span>
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+  `;
+
+  modal.classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+function closeProjectModal() {
+  const modal = document.getElementById("project-modal");
+  if (modal) {
+    modal.classList.remove("active");
+    document.body.style.overflow = "";
+  }
 }
 
 function getProjectCategoryIcon(cat) {
