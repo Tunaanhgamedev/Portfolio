@@ -1002,6 +1002,17 @@ section {
   font-weight: 500;
   font-size: 0.95rem;
 }
+.contact-list-val a {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: var(--transition-normal);
+  display: inline-flex;
+  align-items: center;
+}
+.contact-list-val a:hover {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 10px rgba(0, 242, 254, 0.4);
+}
 
 .social-links {
   display: flex;
