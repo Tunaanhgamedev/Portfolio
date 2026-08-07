@@ -2,10 +2,6 @@
 
 > **High-Tech Cyberpunk Personal Portfolio & Showcase for Game Development & Software Engineering**
 
-🌐 **Live Web Experience:** [https://tunaanhgamedev.github.io/Portfolio/](https://tunaanhgamedev.github.io/Portfolio/)
-
-![Portfolio Preview](project_av_engapp.jpg)
-
 ---
 
 ## 🚀 About Me
