@@ -28,6 +28,12 @@
 </head>
 <body>
 
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">INITIALIZING PORTFOLIO...</div>
+  </div>
+
   <!-- Particle Background -->
   <canvas id="particle-canvas"></canvas>
 
@@ -46,6 +52,7 @@
           <li><a href="#about">Giới Thiệu</a></li>
           <li><a href="#skills">Kỹ Năng</a></li>
           <li><a href="#projects">Dự Án</a></li>
+          <li><a href="#resume">Hồ Sơ (CV)</a></li>
           <li><a href="#stats">Thống Kê</a></li>
           <li><a href="#contact">Liên Hệ</a></li>
         </ul>
@@ -67,7 +74,7 @@
             Xin chào, tôi là<br>
             <span class="gradient-text">Tuấn Anh</span>
           </h1>
-          <div class="hero-typed">Game Developer</div>
+          <div class="hero-typed">Game Developer //</div>
           <p class="hero-desc">
             Tôi là một sinh viên Công nghệ Thông tin đam mê phát triển trò chơi điện tử và lập trình gameplay. Tôi thích kiến tạo các cơ chế game hấp dẫn, trải nghiệm tương tác mượt mà và các ứng dụng thực tiễn hữu ích.
           </p>
@@ -76,7 +83,11 @@
               <span>Xem Dự Án</span>
               <i class="fas fa-arrow-right"></i>
             </a>
-            <a href="#contact" class="btn btn-secondary">
+            <a href="#resume" class="btn btn-secondary">
+              <span>Xem CV / Hồ Sơ</span>
+              <i class="fas fa-file-alt"></i>
+            </a>
+            <a href="#contact" class="btn btn-cv">
               <span>Liên Hệ</span>
               <i class="fas fa-envelope"></i>
             </a>
@@ -235,6 +246,179 @@
       </div>
     </section>
 
+    <!-- Resume / CV Section -->
+    <section id="resume" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Lý Lịch & Kinh Nghiệm</span>
+          <h2 class="section-title">Hồ Sơ Cá Nhân (Resume)</h2>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Left Column: Summary, Education & Key Competencies -->
+          <div class="resume-col">
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-user-astronaut icon-cyan"></i>
+                <h3>Tóm Tắt Chuyên Môn</h3>
+              </div>
+              <p class="resume-text">
+                Sinh viên chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Định hướng phát triển thành Game Programmer chuyên nghiệp, tập trung xây dựng cơ chế game (Gameplay loop), lập trình Unity C#, tối ưu hiệu năng và kiến trúc hướng đối tượng (OOP & Design Patterns).
+              </p>
+            </div>
+
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-graduation-cap icon-purple"></i>
+                <h3>Học Vấn & Đào Tạo</h3>
+              </div>
+              <div class="resume-item">
+                <div class="resume-item-title">Cử nhân Công nghệ Thông tin</div>
+                <div class="resume-item-sub"><i class="fas fa-university"></i> Chuyên ngành Công nghệ Phần mềm & Game Dev</div>
+                <div class="resume-item-date"><i class="far fa-calendar-alt"></i> 2023 - Hiện tại (Dự kiến 2027)</div>
+                <ul class="resume-list">
+                  <li>Nền tảng Cấu trúc dữ liệu & Giải thuật, Lập trình hướng đối tượng (OOP).</li>
+                  <li>Tự học & phát triển dự án Game 2D/3D cross-platform với Unity Engine.</li>
+                  <li>Tối ưu hóa vòng lặp Game loop, quản lý bộ nhớ và trải nghiệm tương tác mượt mà.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-chart-line icon-cyan"></i>
+                <h3>Năng Lực Kỹ Thuật (Competencies)</h3>
+              </div>
+              
+              <div class="skill-progress-group">
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Unity Engine & C# Gameplay</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 90%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>OOP, Cấu trúc dữ liệu & Giải thuật</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 88%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Web Development (TS, React, Node.js)</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 85%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Kiến trúc Game (FSM, Design Patterns)</span>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 82%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Project Experience Timeline -->
+          <div class="resume-col">
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-briefcase icon-purple"></i>
+                <h3>Kinh Nghiệm & Dự Án Thực Tế</h3>
+              </div>
+
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">AV English Learning App</h4>
+                      <span class="timeline-date">TypeScript / React</span>
+                    </div>
+                    <p class="timeline-role"><i class="fas fa-code"></i> Lead Developer</p>
+                    <ul class="timeline-desc">
+                      <li>Phát triển ứng dụng học tiếng Anh toàn diện với giao diện Dark mode mượt mà.</li>
+                      <li>Ứng dụng hệ thống Flashcards tương tác và thuật toán Spaced Repetition tối ưu ghi nhớ từ vựng.</li>
+                      <li>Quản lý state, lưu trữ tiến trình học tập cục bộ và xây dựng các bài kiểm tra trắc nghiệm.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Stick War Legacy Game Clone</h4>
+                      <span class="timeline-date">JavaScript / Canvas</span>
+                    </div>
+                    <p class="timeline-role"><i class="fas fa-gamepad"></i> Game Developer</p>
+                    <ul class="timeline-desc">
+                      <li>Tái hiện game chiến thuật thời gian thực bằng Vanilla JavaScript trên HTML5 Canvas.</li>
+                      <li>Lập trình AI điều khiển quân lính, tìm đường, chọn mục tiêu và quản lý tài nguyên.</li>
+                      <li>Tối ưu hóa render loop đảm bảo tốc độ 60 FPS trên mọi trình duyệt.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">2D TopDown RPG Engine</h4>
+                      <span class="timeline-date">Unity / C#</span>
+                    </div>
+                    <p class="timeline-role"><i class="fab fa-unity"></i> Gameplay Programmer</p>
+                    <ul class="timeline-desc">
+                      <li>Thiết kế cơ chế di chuyển 8 hướng, hệ thống Inventory, Combat và xử lý va chạm.</li>
+                      <li>Áp dụng Finite State Machine (FSM) quản lý trạng thái nhân vật và AI kẻ địch.</li>
+                      <li>Tối ưu hóa quản lý dữ liệu vật phẩm và chỉ số nhân vật với ScriptableObjects.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Secure Chat Messenger</h4>
+                      <span class="timeline-date">Kotlin / Android</span>
+                    </div>
+                    <p class="timeline-role"><i class="fab fa-android"></i> Android Developer</p>
+                    <ul class="timeline-desc">
+                      <li>Xây dựng ứng dụng nhắn tin bảo mật thời gian thực trên hệ điều hành Android.</li>
+                      <li>Tích hợp mã hóa tin nhắn E2EE và đồng bộ dữ liệu người dùng qua Firebase Cloud.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-download-box">
+                <p>Bạn muốn lưu trữ bản CV PDF về máy?</p>
+                <a href="cv.pdf" target="_blank" class="btn btn-primary" download>
+                  <i class="fas fa-file-pdf"></i> Tải CV Bản PDF
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="reveal">
       <div class="container">
@@ -317,6 +501,11 @@
       </div>
     </div>
   </footer>
+
+  <!-- Scroll Top Button -->
+  <a href="#home" id="scroll-top" class="scroll-top-btn" aria-label="Cuộn lên đầu trang">
+    <i class="fas fa-chevron-up"></i>
+  </a>
 
   <!-- Scripts -->
   <script src="app.js" defer></script>

@@ -201,6 +201,7 @@ const TECH_DATA = {
 
 // --- APP INITIALIZATION ---
 document.addEventListener("DOMContentLoaded", () => {
+  initPreloader();
   initNavbar();
   initParticleCanvas();
   initTypingEffect();
@@ -209,7 +210,39 @@ document.addEventListener("DOMContentLoaded", () => {
   renderFeaturedProjects();
   fetchAndRenderGithubRepos();
   initContactForm();
+  initScrollTopBtn();
 });
+
+// --- PRELOADER FADE OUT ---
+function initPreloader() {
+  const preloader = document.getElementById("preloader");
+  if (!preloader) return;
+  
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      preloader.classList.add("loaded");
+    }, 400);
+  });
+
+  // Fallback in case load event already fired
+  setTimeout(() => {
+    preloader.classList.add("loaded");
+  }, 1500);
+}
+
+// --- SCROLL TO TOP BUTTON ---
+function initScrollTopBtn() {
+  const scrollTopBtn = document.getElementById("scroll-top");
+  if (!scrollTopBtn) return;
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+      scrollTopBtn.classList.add("visible");
+    } else {
+      scrollTopBtn.classList.remove("visible");
+    }
+  });
+}
 
 // --- NAVBAR SCROLL & MOBILE MENU ---
 function initNavbar() {
