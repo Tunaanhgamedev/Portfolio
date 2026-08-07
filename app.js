@@ -162,6 +162,22 @@ const TRANSLATIONS = {
     res_edu_l3: "Memory optimization, event-driven game loops, and responsive user interaction.",
     res_comp_title: "Technical Competencies",
     res_exp_title: "Project Experience",
+    res_t1_title: "AV English App (EngBot AI)",
+    res_t1_role: "Fullstack Lead Developer",
+    res_t1_l1: "Engineered AI-powered English learning platform with EngBot AI mentor, Speaking AI & Writing Journal.",
+    res_t1_l2: "Implemented Spaced Repetition flashcards, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.",
+    res_t2_title: "Stick War Legacy Game Clone",
+    res_t2_role: "Game Developer",
+    res_t2_l1: "Recreated classic strategy game using Vanilla JS on HTML5 Canvas.",
+    res_t2_l2: "Programmed AI army movement, pathfinding, target selection & resource mining loop.",
+    res_t3_title: "2D TopDown RPG Engine",
+    res_t3_role: "Gameplay Programmer",
+    res_t3_l1: "Architected 8-way movement, Inventory system, Combat collision & FSM Enemy AI.",
+    res_t3_l2: "Utilized ScriptableObjects for modular item data and character stats balancing.",
+    res_t4_title: "Block Puzzle Web Game",
+    res_t4_role: "Game Developer",
+    res_t4_l1: "Developed classic block puzzle game using HTML5 Canvas & JavaScript with intuitive drag-and-drop mechanics.",
+    res_t4_l2: "Implemented grid collision detection, line clearing animations, score combo system & online web deployment.",
     res_pdf_desc: "Want to save or print a PDF version of my CV?",
     res_pdf_btn: "Download PDF Resume",
 
@@ -258,6 +274,22 @@ const TRANSLATIONS = {
     res_edu_l3: "Tối ưu hóa vòng lặp Game loop, quản lý bộ nhớ và trải nghiệm tương tác mượt mà.",
     res_comp_title: "Năng Lực Kỹ Thuật",
     res_exp_title: "Kinh Nghiệm & Dự Án Thực Tế",
+    res_t1_title: "AV English App (EngBot AI)",
+    res_t1_role: "Trưởng nhóm Phát triển (Lead Dev)",
+    res_t1_l1: "Xây dựng hệ sinh thái học tiếng Anh AI thông minh với EngBot AI Mentor, Speaking AI & Writing Journal.",
+    res_t1_l2: "Tích hợp Flashcard Spaced Repetition, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.",
+    res_t2_title: "Stick War Legacy Game Clone",
+    res_t2_role: "Lập trình viên Game (Game Dev)",
+    res_t2_l1: "Tái hiện tựa game chiến thuật cổ điển bằng Vanilla JS trên HTML5 Canvas.",
+    res_t2_l2: "Lập trình AI quân lính di chuyển, tìm đường, chọn mục tiêu & vòng lặp khai thác tài nguyên.",
+    res_t3_title: "2D TopDown RPG Engine",
+    res_t3_role: "Gameplay Programmer",
+    res_t3_l1: "Thiết kế cơ chế di chuyển 8 hướng, hệ thống Inventory, Combat & FSM AI kẻ địch.",
+    res_t3_l2: "Tối ưu quản lý dữ liệu vật phẩm và chỉ số nhân vật với ScriptableObjects.",
+    res_t4_title: "Block Puzzle Web Game",
+    res_t4_role: "Lập trình viên Game (Game Dev)",
+    res_t4_l1: "Phát triển trò chơi xếp hình Block Puzzle bằng HTML5 Canvas & JavaScript với cơ chế kéo thả khối gạch mượt mà.",
+    res_t4_l2: "Xử lý va chạm ma trận ô lưới, hiệu ứng ăn hàng nổ điểm, combo điểm số & phát hành chơi trực tuyến trên Web.",
     res_pdf_desc: "Bạn muốn lưu trữ bản CV PDF về máy?",
     res_pdf_btn: "Tải CV Bản PDF",
 
@@ -331,6 +363,42 @@ const FEATURED_PROJECTS = [
     stars: 1,
     githubUrl: "https://github.com/Tunaanhgamedev/AV_EngApp",
     customTags: ["Next.js", "React", "TypeScript", "AI Mentor", "Spaced Repetition", "TailwindCSS"]
+  },
+  {
+    id: "block-puzzle",
+    name: "Block Puzzle Web Game",
+    repoName: "Block_Puzzle",
+    image: "project_blockpuzzle.jpg",
+    liveUrl: "https://tunaanhgamedev.github.io/Block_Puzzle/",
+    description: {
+      en: "Classic block puzzle browser game built with JavaScript & HTML5 Canvas. Features intuitive drag-and-drop, grid collision, line clearing, and combo scoring.",
+      vi: "Game xếp hình Block Puzzle cổ điển chạy trực tiếp trên trình duyệt bằng JavaScript & HTML5 Canvas. Tính năng kéo thả khối gạch, tính điểm combo nổ hàng và xử lý va chạm ma trận."
+    },
+    longDescription: {
+      en: "Block Puzzle is an addictive 2D browser puzzle game created with Vanilla JavaScript on HTML5 Canvas. Players drag diverse polyomino block shapes onto an 8x8 grid matrix to complete full horizontal or vertical lines. The project features clean state management, smooth animation loops, collision detection, and combo score multipliers.",
+      vi: "Block Puzzle là trò chơi xếp hình 2D hấp dẫn được phát triển bằng Vanilla JavaScript và đồ họa HTML5 Canvas. Người chơi kéo thả các khối gạch đa dạng hình thù vào ma trận ô lưới 8x8 để lấp đầy các hàng ngang hoặc cột dọc. Dự án chú trọng vào thuật toán xử lý ma trận va chạm, animation nổ điểm mượt mà và hệ thống nhân điểm combo."
+    },
+    features: {
+      en: [
+        "Smooth block drag-and-drop controls optimized for desktop & touch screens.",
+        "8x8 Grid matrix logic with dynamic line-clearing & combo multiplier mechanics.",
+        "Game over condition detection & high score persistence via LocalStorage.",
+        "Lightweight Vanilla JS rendering running at 60 FPS directly on web browsers.",
+        "Live web deployment available at GitHub Pages."
+      ],
+      vi: [
+        "Cơ chế kéo thả khối gạch mượt mà tối ưu cho cả chuột máy tính & màn hình cảm ứng.",
+        "Thuật toán ma trận ô lưới 8x8 xử lý ăn hàng ngang/dọc và tính điểm combo nhân bù.",
+        "Tự động kiểm tra điều kiện thua (Game Over) & Lưu kỷ lục điểm cao vào LocalStorage.",
+        "Đồ họa Vanilla JS siêu nhẹ chạy mượt 60 FPS trực tiếp trên mọi trình duyệt.",
+        "Trải nghiệm chơi trực tuyến tức thì qua GitHub Pages."
+      ]
+    },
+    language: "JavaScript",
+    category: "game",
+    stars: 0,
+    githubUrl: "https://github.com/Tunaanhgamedev/Block_Puzzle",
+    customTags: ["HTML5 Canvas", "Game Logic", "Grid Matrix", "Web Game", "Drag & Drop"]
   },
   {
     id: "stick-war",
