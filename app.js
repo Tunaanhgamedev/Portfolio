@@ -325,6 +325,43 @@ const TRANSLATIONS = {
 // --- FEATURED PROJECTS LIST (Curated details for visually stunning cards) ---
 const FEATURED_PROJECTS = [
   {
+    id: "tuna-maga-recap",
+    name: "TunaMagaRecap - Manga Studio AI Native OS",
+    repoName: "TunaMagaRecap",
+    image: "project_tunamagarecap.jpg",
+    description: {
+      en: "Automated Manga/Manhwa recap video generator from chapter URLs in 1-Click. Features OCR panel speech bubble detection, AI scripting, Vietnamese TTS voiceover, and CapCut project export.",
+      vi: "Hệ thống AI tự động tạo video recap truyện tranh (Manga/Manhwa) từ link chapter với 1-Click. Cào ảnh chapter, nhận diện bóng thoại OCR, biên soạn kịch bản AI, lồng tiếng Voice TTS tiếng Việt và xuất CapCut."
+    },
+    longDescription: {
+      en: "TunaMagaRecap is an advanced AI Native OS Studio for automated comic and manga recap video production. Built with React 19, TypeScript, and Node.js, it automates the full pipeline: scraping 65+ HD chapter pages via anti-CORS image proxy, detecting comic panels and speech bubbles via OCR, synthesizing multi-role AI scripts, generating natural Vietnamese voiceovers with Web Speech / TTS, and exporting ready-to-render CapCut draft projects (.json/XML) with 5-track NLE timelines and Ken Burns motion effects.",
+      vi: "TunaMagaRecap là Manga Studio AI Native OS tự động hóa quy trình sản xuất video recap truyện tranh (Manga/Manhwa/Manhua) chỉ với 1-Click. Được xây dựng với React 19, TypeScript và Node.js, hệ thống tích hợp đầy đủ: Cào 65+ trang ảnh chapter độ phân giải cao vượt tường lửa CDN, nhận diện khung tranh (Panels) & bóng thoại OCR, biên soạn kịch bản AI đa phong cách, lồng tiếng Voice TTS tiếng Việt, sinh phụ đề tự động và xuất dự án CapCut (.json/XML) với timeline 5-track NLE và hiệu ứng chuyển động Ken Burns."
+    },
+    features: {
+      en: [
+        "1-Click Full Automation Pipeline: From chapter URL to complete recap video.",
+        "Smart Anti-CORS CDN Image Proxy bypassing hotlink & 403 Forbidden protection.",
+        "Speech Bubble OCR & Panel Split bounding box detection.",
+        "AI Script Director with 8 custom narrative and analytical review styles.",
+        "Vietnamese Natural Voice TTS Studio & customizable TikTok/Anime subtitle generator.",
+        "5-Track NLE Video Timeline with Ken Burns motion & 1-Click CapCut Draft (.json) export."
+      ],
+      vi: [
+        "Quy trình tự động hóa toàn diện 1-Click: Từ link chapter truyện đến video hoàn chỉnh.",
+        "Proxy hình ảnh vượt tường lửa CDN chống hotlink và lỗi 403 Forbidden.",
+        "Nhận diện bóng thoại OCR & Tách khung tranh Panels tự động với Bounding Box.",
+        "AI Script Director biên soạn kịch bản recap phân tích chi tiết với 8 chế độ.",
+        "Lồng tiếng Voice TTS tiếng Việt truyền cảm & Sinh phụ đề tự động chuẩn TikTok/Anime.",
+        "Dựng sẵn 5-track NLE Video Timeline hiệu ứng Ken Burns & Xuất file dự án CapCut (.json) 1-Click."
+      ]
+    },
+    language: "TypeScript",
+    category: "web",
+    stars: 0,
+    githubUrl: "https://github.com/Tunaanhgamedev/TunaMagaRecap",
+    customTags: ["React 19", "TypeScript", "TailwindCSS", "AI Studio", "OCR Panel", "CapCut Export", "Voice TTS", "Vite"]
+  },
+  {
     id: "av-engapp",
     name: "AV English App (EngBot AI)",
     repoName: "AV_EngApp",

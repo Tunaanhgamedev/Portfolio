@@ -40,7 +40,14 @@ I am a Computer Science student with a passionate focus on **Game Development** 
 
 ## 🏆 Featured Projects
 
-### 1. 🤖 [AV English App (EngBot AI)](https://va-eng-tunamoi.vercel.app/)
+### 1. 🎬 [TunaMagaRecap - Manga Studio AI Native OS](https://github.com/Tunaanhgamedev/TunaMagaRecap)
+- **Tech Stack:** React 19, TypeScript, TailwindCSS, Vite, Node.js, Web Speech TTS, OCR Panel Detection, CapCut JSON Specification
+- **GitHub:** [Tunaanhgamedev/TunaMagaRecap](https://github.com/Tunaanhgamedev/TunaMagaRecap)
+- **Description:** Automated Manga/Manhwa/Manhua recap video generator from chapter URLs in 1-Click. Features chapter scraping via anti-CORS image proxy, comic panel and speech bubble OCR detection, multi-style AI scripting, Vietnamese voiceover synthesis, TikTok/Anime caption generator, and direct CapCut project export (.json/XML) with 5-track NLE timeline.
+
+---
+
+### 2. 🤖 [AV English App (EngBot AI)](https://va-eng-tunamoi.vercel.app/)
 - **Tech Stack:** Next.js, React, TypeScript, AI Mentor, Spaced Repetition Flashcards, TailwindCSS
 - **Live Demo:** [https://va-eng-tunamoi.vercel.app/](https://va-eng-tunamoi.vercel.app/)
 - **GitHub:** [Tunaanhgamedev/AV_EngApp](https://github.com/Tunaanhgamedev/AV_EngApp)
@@ -48,7 +55,7 @@ I am a Computer Science student with a passionate focus on **Game Development** 
 
 ---
 
-### 2. 🧩 [Block Puzzle Web Game](https://tunaanhgamedev.github.io/Block_Puzzle/)
+### 3. 🧩 [Block Puzzle Web Game](https://tunaanhgamedev.github.io/Block_Puzzle/)
 - **Tech Stack:** JavaScript, HTML5 Canvas, Grid Matrix Engine, Game Loop, LocalStorage
 - **Live Play:** [https://tunaanhgamedev.github.io/Block_Puzzle/](https://tunaanhgamedev.github.io/Block_Puzzle/)
 - **GitHub:** [Tunaanhgamedev/Block_Puzzle](https://github.com/Tunaanhgamedev/Block_Puzzle)
@@ -56,14 +63,14 @@ I am a Computer Science student with a passionate focus on **Game Development** 
 
 ---
 
-### 3. ⚔️ [Stick War Legacy Game Clone](https://github.com/Tunaanhgamedev/StickWarLegacy)
+### 4. ⚔️ [Stick War Legacy Game Clone](https://github.com/Tunaanhgamedev/StickWarLegacy)
 - **Tech Stack:** Vanilla JavaScript, HTML5 Canvas, Squad AI State Machine, 60 FPS Engine
 - **GitHub:** [Tunaanhgamedev/StickWarLegacy](https://github.com/Tunaanhgamedev/StickWarLegacy)
 - **Description:** Classic real-time strategy game recreation on HTML5 Canvas. Implements squad AI pathfinding, resource mining loops, and real-time battle tactics at smooth 60 FPS.
 
 ---
 
-### 4. 🗡️ [2D TopDown RPG Engine](https://github.com/Tunaanhgamedev/2D_TopDown)
+### 5. 🗡️ [2D TopDown RPG Engine](https://github.com/Tunaanhgamedev/2D_TopDown)
 - **Tech Stack:** Unity 2D, C# Gameplay Scripting, ScriptableObjects, FSM AI, Hitbox System
 - **GitHub:** [Tunaanhgamedev/2D_TopDown](https://github.com/Tunaanhgamedev/2D_TopDown)
 - **Description:** Top-down RPG engine built in Unity C#. Implements 8-directional movement, ScriptableObject item inventory systems, combat particle effects, and Enemy Behavior Tree AI.
