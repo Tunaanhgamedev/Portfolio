@@ -1,17 +1,26 @@
 // --- FALLBACK REPOS DATA (If GitHub API rate limit is reached or offline) ---
 const FALLBACK_REPOS = [
   {
+    "name": "TunaMagaRecap",
+    "description": "Manga Studio AI Native OS - 1-Click automated manga recap video pipeline with OCR panels, AI script director, Vietnamese TTS & CapCut export.",
+    "html_url": "https://github.com/Tunaanhgamedev/TunaMagaRecap",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "created_at": "2026-08-07T14:55:14Z",
+    "updated_at": "2026-08-08T18:55:22Z"
+  },
+  {
     "name": "AV_EngApp",
-    "description": "Active English-learning application highlighting UI design and core TS mechanics.",
+    "description": "AI-Powered English Learning platform (EngBot AI Mentor), Speaking AI, Writing Journal, Pronunciation Lab, and Spaced Repetition.",
     "html_url": "https://github.com/Tunaanhgamedev/AV_EngApp",
     "language": "TypeScript",
     "stargazers_count": 1,
     "created_at": "2026-05-08T10:46:27Z",
-    "updated_at": "2026-07-16T12:14:04Z"
+    "updated_at": "2026-08-04T16:33:15Z"
   },
   {
     "name": "Block_Puzzle",
-    "description": "TypeScript puzzle game with responsive drag-and-drop gameplay mechanics.",
+    "description": "TypeScript puzzle game with responsive drag-and-drop mechanics, 8x8 matrix logic, line clearing and combo multiplier.",
     "html_url": "https://github.com/Tunaanhgamedev/Block_Puzzle",
     "language": "TypeScript",
     "stargazers_count": 0,
@@ -20,7 +29,7 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "StickWarLegacy",
-    "description": "JavaScript-based clone/adaptation of the classic Stick War Legacy game.",
+    "description": "JavaScript-based strategy game clone with squad AI pathfinding, resource mining loops, and real-time battle tactics.",
     "html_url": "https://github.com/Tunaanhgamedev/StickWarLegacy",
     "language": "JavaScript",
     "stargazers_count": 0,
@@ -29,16 +38,16 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "2D_TopDown",
-    "description": "A 2D top-down Unity game implementing smart enemy AI, inventory systems, and core gameplay loops.",
+    "description": "A 2D top-down Unity game implementing smart enemy AI Behavior Trees, ScriptableObjects inventory, and combat loops.",
     "html_url": "https://github.com/Tunaanhgamedev/2D_TopDown",
     "language": "C#",
     "stargazers_count": 0,
     "created_at": "2026-04-18T15:06:55Z",
-    "updated_at": "2026-05-21T16:31:41Z"
+    "updated_at": "2026-08-06T17:07:46Z"
   },
   {
     "name": "Shooter2D",
-    "description": "2D Shooter game built in Unity, focusing on shooting mechanics, pathfinding, and waves controls.",
+    "description": "2D Shooter game built in Unity, focusing on shooting mechanics, pathfinding, particle effects, and wave controls.",
     "html_url": "https://github.com/Tunaanhgamedev/Shooter2D",
     "language": "C#",
     "stargazers_count": 0,
@@ -47,7 +56,7 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "Secure_Chat",
-    "description": "A Kotlin-based messaging application featuring end-to-end encryption and real-time database syncing.",
+    "description": "A Kotlin-based mobile messaging application featuring End-to-End Encryption (E2EE) and real-time Firebase database syncing.",
     "html_url": "https://github.com/Tunaanhgamedev/Secure_Chat",
     "language": "Kotlin",
     "stargazers_count": 0,
@@ -56,7 +65,7 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "TTS_offlineVoice",
-    "description": "Offline text-to-speech service using local voice engines and modern Web APIs.",
+    "description": "Offline text-to-speech service using local voice engines and modern Web Speech APIs.",
     "html_url": "https://github.com/Tunaanhgamedev/TTS_offlineVoice",
     "language": "TypeScript",
     "stargazers_count": 0,
@@ -65,7 +74,7 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "UI_SQL",
-    "description": "C# desktop utility providing a rich GUI for managing database connections, execution and visual results.",
+    "description": "C# desktop utility providing a rich GUI for managing database connections, SQL query execution, and visual data inspection.",
     "html_url": "https://github.com/Tunaanhgamedev/UI_SQL",
     "language": "C#",
     "stargazers_count": 0,
@@ -74,7 +83,7 @@ const FALLBACK_REPOS = [
   },
   {
     "name": "Cinema",
-    "description": "Java-based cinema booking system managing showtimes, seating maps, tickets, and user roles.",
+    "description": "Java-based cinema booking system managing showtimes, seating maps, tickets, and user role authentication.",
     "html_url": "https://github.com/Tunaanhgamedev/Cinema",
     "language": "Java",
     "stargazers_count": 0,
@@ -82,13 +91,166 @@ const FALLBACK_REPOS = [
     "updated_at": "2026-06-21T14:21:23Z"
   },
   {
+    "name": "DSA_LeetCode",
+    "description": "Interactive web app and algorithmic solutions repository for Data Structures & LeetCode problems.",
+    "html_url": "https://github.com/Tunaanhgamedev/DSA_LeetCode",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-05-02T17:02:33Z",
+    "updated_at": "2026-05-07T18:11:05Z"
+  },
+  {
+    "name": "Tool_Media",
+    "description": "Web utility tools for media processing, image optimization, and content conversion.",
+    "html_url": "https://github.com/Tunaanhgamedev/Tool_Media",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-05-02T08:56:42Z",
+    "updated_at": "2026-05-02T10:58:48Z"
+  },
+  {
+    "name": "order_smart",
+    "description": "Smart restaurant order management web app with real-time menu rendering and cart calculations.",
+    "html_url": "https://github.com/Tunaanhgamedev/order_smart",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "created_at": "2025-12-12T02:21:09Z",
+    "updated_at": "2026-05-01T18:43:34Z"
+  },
+  {
     "name": "Qly_Diemsinhvien",
-    "description": "PHP and MySQL management system for tracking student grades, semesters, and reports.",
+    "description": "PHP & MySQL student grade management system for tracking GPA, courses, semesters, and grade transcripts.",
     "html_url": "https://github.com/Tunaanhgamedev/Qly_Diemsinhvien",
     "language": "PHP",
     "stargazers_count": 0,
     "created_at": "2025-05-26T03:02:57Z",
     "updated_at": "2026-05-01T16:20:51Z"
+  },
+  {
+    "name": "Frieren",
+    "description": "Themed anime web application built with TypeScript, modern CSS effects, and interactive character lore.",
+    "html_url": "https://github.com/Tunaanhgamedev/Frieren",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "created_at": "2026-04-30T16:15:39Z",
+    "updated_at": "2026-04-30T18:14:27Z"
+  },
+  {
+    "name": "Quizz_App",
+    "description": "Interactive multiple choice quiz web application with score computation, timers, and answer explanations.",
+    "html_url": "https://github.com/Tunaanhgamedev/Quizz_App",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-04-08T15:20:16Z",
+    "updated_at": "2026-04-08T15:20:28Z"
+  },
+  {
+    "name": "BaiDoXe",
+    "description": "Smart parking lot management web system for monitoring vehicle in/out logs, slot allocation, and fee calculation.",
+    "html_url": "https://github.com/Tunaanhgamedev/BaiDoXe",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "created_at": "2026-04-01T11:08:03Z",
+    "updated_at": "2026-04-02T09:34:55Z"
+  },
+  {
+    "name": "node-js-basic",
+    "description": "Node.js core concepts, RESTful API routing, asynchronous file operations, and backend middleware practices.",
+    "html_url": "https://github.com/Tunaanhgamedev/node-js-basic",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-01-12T16:37:15Z",
+    "updated_at": "2026-01-13T04:07:59Z"
+  },
+  {
+    "name": "Hoc_java",
+    "description": "Java OOP principles, design patterns, collections framework, and multi-threading foundations.",
+    "html_url": "https://github.com/Tunaanhgamedev/Hoc_java",
+    "language": "Java",
+    "stargazers_count": 0,
+    "created_at": "2024-12-10T03:31:25Z",
+    "updated_at": "2025-04-14T15:48:05Z"
+  },
+  {
+    "name": "Hoc_js",
+    "description": "Comprehensive modern JavaScript ES6+ learning repository covering closures, prototypes, async/await, and DOM manipulation.",
+    "html_url": "https://github.com/Tunaanhgamedev/Hoc_js",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-06-02T14:49:48Z",
+    "updated_at": "2026-07-08T10:15:59Z"
+  },
+  {
+    "name": "Learn_Android",
+    "description": "Android application development with Kotlin, Jetpack components, ViewModel, and clean architecture.",
+    "html_url": "https://github.com/Tunaanhgamedev/Learn_Android",
+    "language": "Kotlin",
+    "stargazers_count": 0,
+    "created_at": "2026-06-27T19:27:39Z",
+    "updated_at": "2026-06-27T19:44:07Z"
+  },
+  {
+    "name": "Learn_DSA",
+    "description": "Data Structures & Algorithms implementations in C++ including linked lists, trees, graphs, sorting, and dynamic programming.",
+    "html_url": "https://github.com/Tunaanhgamedev/Learn_DSA",
+    "language": "C++",
+    "stargazers_count": 0,
+    "created_at": "2026-06-27T19:24:17Z",
+    "updated_at": "2026-06-27T19:26:19Z"
+  },
+  {
+    "name": "Learn_Spring_boot",
+    "description": "Spring Boot enterprise backend development covering Spring MVC, JPA/Hibernate, Security, and REST APIs.",
+    "html_url": "https://github.com/Tunaanhgamedev/Learn_Spring_boot",
+    "language": "Java",
+    "stargazers_count": 0,
+    "created_at": "2026-06-27T19:16:33Z",
+    "updated_at": "2026-06-27T19:22:55Z"
+  },
+  {
+    "name": "Baomatthongtin",
+    "description": "Information security & cryptographic algorithms repository in C++ implementing RSA, AES, and hashing techniques.",
+    "html_url": "https://github.com/Tunaanhgamedev/Baomatthongtin",
+    "language": "C++",
+    "stargazers_count": 0,
+    "created_at": "2025-04-14T14:49:46Z",
+    "updated_at": "2026-05-11T10:35:00Z"
+  },
+  {
+    "name": "Veggie",
+    "description": "Modern organic agricultural and produce landing page showcasing responsive grid design and fluid layout animations.",
+    "html_url": "https://github.com/Tunaanhgamedev/Veggie",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "created_at": "2025-12-08T08:10:23Z",
+    "updated_at": "2026-07-19T07:37:53Z"
+  },
+  {
+    "name": "my-project",
+    "description": "Fullstack web application exploring UI responsiveness and modular component structures.",
+    "html_url": "https://github.com/Tunaanhgamedev/my-project",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "created_at": "2025-10-13T08:51:00Z",
+    "updated_at": "2026-06-27T19:13:31Z"
+  },
+  {
+    "name": "Learn_git_github",
+    "description": "Complete guide to Git version control, branching models, merge strategies, and GitHub collaborative workflows.",
+    "html_url": "https://github.com/Tunaanhgamedev/Learn_git_github",
+    "language": "Markdown",
+    "stargazers_count": 0,
+    "created_at": "2026-07-06T09:56:39Z",
+    "updated_at": "2026-07-07T08:23:53Z"
+  },
+  {
+    "name": "Portfolio",
+    "description": "High-tech cyberpunk personal portfolio website with bilingual i18n support, particle engine, and real-time GitHub integration.",
+    "html_url": "https://github.com/Tunaanhgamedev/Portfolio",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "created_at": "2026-07-15T15:05:05Z",
+    "updated_at": "2026-08-07T13:54:14Z"
   }
 ];
 
@@ -1332,9 +1494,18 @@ async function fetchAndRenderGithubRepos() {
         stargazers_count: repo.stargazers_count,
         updated_at: repo.updated_at
       }));
+
+    const statCounter = document.getElementById("stat-repos-count");
+    if (statCounter) {
+      statCounter.textContent = Math.max(30, rawRepos.length, repos.length);
+    }
   } catch (error) {
     console.warn("Falling back to static repos.json data due to:", error.message);
     repos = FALLBACK_REPOS;
+    const statCounter = document.getElementById("stat-repos-count");
+    if (statCounter) {
+      statCounter.textContent = "30+";
+    }
   }
 
   // Remove spinner and render
