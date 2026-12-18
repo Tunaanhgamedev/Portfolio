@@ -1,258 +1,68 @@
-// --- FALLBACK REPOS DATA (If GitHub API rate limit is reached or offline) ---
+// Public project snapshot, ordered by last push.
 const FALLBACK_REPOS = [
-  {
-    "name": "TunaMagaRecap",
-    "description": "Manga Studio AI Native OS - 1-Click automated manga recap video pipeline with OCR panels, AI script director, Vietnamese TTS & CapCut export.",
-    "html_url": "https://github.com/Tunaanhgamedev/TunaMagaRecap",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "created_at": "2026-08-07T14:55:14Z",
-    "updated_at": "2026-08-08T18:55:22Z"
-  },
-  {
-    "name": "AV_EngApp",
-    "description": "AI-Powered English Learning platform (EngBot AI Mentor), Speaking AI, Writing Journal, Pronunciation Lab, and Spaced Repetition.",
-    "html_url": "https://github.com/Tunaanhgamedev/AV_EngApp",
-    "language": "TypeScript",
-    "stargazers_count": 1,
-    "created_at": "2026-05-08T10:46:27Z",
-    "updated_at": "2026-08-04T16:33:15Z"
-  },
-  {
-    "name": "Block_Puzzle",
-    "description": "TypeScript puzzle game with responsive drag-and-drop mechanics, 8x8 matrix logic, line clearing and combo multiplier.",
-    "html_url": "https://github.com/Tunaanhgamedev/Block_Puzzle",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "created_at": "2026-05-30T10:36:52Z",
-    "updated_at": "2026-06-01T14:04:30Z"
-  },
-  {
-    "name": "StickWarLegacy",
-    "description": "JavaScript-based strategy game clone with squad AI pathfinding, resource mining loops, and real-time battle tactics.",
-    "html_url": "https://github.com/Tunaanhgamedev/StickWarLegacy",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-06-01T14:07:48Z",
-    "updated_at": "2026-06-01T15:19:46Z"
-  },
-  {
-    "name": "2D_TopDown",
-    "description": "A 2D top-down Unity game implementing smart enemy AI Behavior Trees, ScriptableObjects inventory, and combat loops.",
-    "html_url": "https://github.com/Tunaanhgamedev/2D_TopDown",
-    "language": "C#",
-    "stargazers_count": 0,
-    "created_at": "2026-04-18T15:06:55Z",
-    "updated_at": "2026-08-06T17:07:46Z"
-  },
-  {
-    "name": "Shooter2D",
-    "description": "2D Shooter game built in Unity, focusing on shooting mechanics, pathfinding, particle effects, and wave controls.",
-    "html_url": "https://github.com/Tunaanhgamedev/Shooter2D",
-    "language": "C#",
-    "stargazers_count": 0,
-    "created_at": "2026-05-15T16:21:04Z",
-    "updated_at": "2026-05-16T10:26:47Z"
-  },
-  {
-    "name": "Secure_Chat",
-    "description": "A Kotlin-based mobile messaging application featuring End-to-End Encryption (E2EE) and real-time Firebase database syncing.",
-    "html_url": "https://github.com/Tunaanhgamedev/Secure_Chat",
-    "language": "Kotlin",
-    "stargazers_count": 0,
-    "created_at": "2026-03-21T06:16:58Z",
-    "updated_at": "2026-06-27T20:00:37Z"
-  },
-  {
-    "name": "TTS_offlineVoice",
-    "description": "Offline text-to-speech service using local voice engines and modern Web Speech APIs.",
-    "html_url": "https://github.com/Tunaanhgamedev/TTS_offlineVoice",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "created_at": "2026-05-11T17:29:23Z",
-    "updated_at": "2026-05-13T19:44:30Z"
-  },
-  {
-    "name": "UI_SQL",
-    "description": "C# desktop utility providing a rich GUI for managing database connections, SQL query execution, and visual data inspection.",
-    "html_url": "https://github.com/Tunaanhgamedev/UI_SQL",
-    "language": "C#",
-    "stargazers_count": 0,
-    "created_at": "2025-04-21T06:04:24Z",
-    "updated_at": "2026-07-01T18:36:16Z"
-  },
-  {
-    "name": "Cinema",
-    "description": "Java-based cinema booking system managing showtimes, seating maps, tickets, and user role authentication.",
-    "html_url": "https://github.com/Tunaanhgamedev/Cinema",
-    "language": "Java",
-    "stargazers_count": 0,
-    "created_at": "2026-04-29T16:30:50Z",
-    "updated_at": "2026-06-21T14:21:23Z"
-  },
-  {
-    "name": "DSA_LeetCode",
-    "description": "Interactive web app and algorithmic solutions repository for Data Structures & LeetCode problems.",
-    "html_url": "https://github.com/Tunaanhgamedev/DSA_LeetCode",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-05-02T17:02:33Z",
-    "updated_at": "2026-05-07T18:11:05Z"
-  },
-  {
-    "name": "Tool_Media",
-    "description": "Web utility tools for media processing, image optimization, and content conversion.",
-    "html_url": "https://github.com/Tunaanhgamedev/Tool_Media",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-05-02T08:56:42Z",
-    "updated_at": "2026-05-02T10:58:48Z"
-  },
-  {
-    "name": "order_smart",
-    "description": "Smart restaurant order management web app with real-time menu rendering and cart calculations.",
-    "html_url": "https://github.com/Tunaanhgamedev/order_smart",
-    "language": "HTML",
-    "stargazers_count": 0,
-    "created_at": "2025-12-12T02:21:09Z",
-    "updated_at": "2026-05-01T18:43:34Z"
-  },
-  {
-    "name": "Qly_Diemsinhvien",
-    "description": "PHP & MySQL student grade management system for tracking GPA, courses, semesters, and grade transcripts.",
-    "html_url": "https://github.com/Tunaanhgamedev/Qly_Diemsinhvien",
-    "language": "PHP",
-    "stargazers_count": 0,
-    "created_at": "2025-05-26T03:02:57Z",
-    "updated_at": "2026-05-01T16:20:51Z"
-  },
-  {
-    "name": "Frieren",
-    "description": "Themed anime web application built with TypeScript, modern CSS effects, and interactive character lore.",
-    "html_url": "https://github.com/Tunaanhgamedev/Frieren",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "created_at": "2026-04-30T16:15:39Z",
-    "updated_at": "2026-04-30T18:14:27Z"
-  },
-  {
-    "name": "Quizz_App",
-    "description": "Interactive multiple choice quiz web application with score computation, timers, and answer explanations.",
-    "html_url": "https://github.com/Tunaanhgamedev/Quizz_App",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-04-08T15:20:16Z",
-    "updated_at": "2026-04-08T15:20:28Z"
-  },
-  {
-    "name": "BaiDoXe",
-    "description": "Smart parking lot management web system for monitoring vehicle in/out logs, slot allocation, and fee calculation.",
-    "html_url": "https://github.com/Tunaanhgamedev/BaiDoXe",
-    "language": "HTML",
-    "stargazers_count": 0,
-    "created_at": "2026-04-01T11:08:03Z",
-    "updated_at": "2026-04-02T09:34:55Z"
-  },
-  {
-    "name": "node-js-basic",
-    "description": "Node.js core concepts, RESTful API routing, asynchronous file operations, and backend middleware practices.",
-    "html_url": "https://github.com/Tunaanhgamedev/node-js-basic",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-01-12T16:37:15Z",
-    "updated_at": "2026-01-13T04:07:59Z"
-  },
-  {
-    "name": "Hoc_java",
-    "description": "Java OOP principles, design patterns, collections framework, and multi-threading foundations.",
-    "html_url": "https://github.com/Tunaanhgamedev/Hoc_java",
-    "language": "Java",
-    "stargazers_count": 0,
-    "created_at": "2024-12-10T03:31:25Z",
-    "updated_at": "2025-04-14T15:48:05Z"
-  },
-  {
-    "name": "Hoc_js",
-    "description": "Comprehensive modern JavaScript ES6+ learning repository covering closures, prototypes, async/await, and DOM manipulation.",
-    "html_url": "https://github.com/Tunaanhgamedev/Hoc_js",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-06-02T14:49:48Z",
-    "updated_at": "2026-07-08T10:15:59Z"
-  },
-  {
-    "name": "Learn_Android",
-    "description": "Android application development with Kotlin, Jetpack components, ViewModel, and clean architecture.",
-    "html_url": "https://github.com/Tunaanhgamedev/Learn_Android",
-    "language": "Kotlin",
-    "stargazers_count": 0,
-    "created_at": "2026-06-27T19:27:39Z",
-    "updated_at": "2026-06-27T19:44:07Z"
-  },
-  {
-    "name": "Learn_DSA",
-    "description": "Data Structures & Algorithms implementations in C++ including linked lists, trees, graphs, sorting, and dynamic programming.",
-    "html_url": "https://github.com/Tunaanhgamedev/Learn_DSA",
-    "language": "C++",
-    "stargazers_count": 0,
-    "created_at": "2026-06-27T19:24:17Z",
-    "updated_at": "2026-06-27T19:26:19Z"
-  },
-  {
-    "name": "Learn_Spring_boot",
-    "description": "Spring Boot enterprise backend development covering Spring MVC, JPA/Hibernate, Security, and REST APIs.",
-    "html_url": "https://github.com/Tunaanhgamedev/Learn_Spring_boot",
-    "language": "Java",
-    "stargazers_count": 0,
-    "created_at": "2026-06-27T19:16:33Z",
-    "updated_at": "2026-06-27T19:22:55Z"
-  },
-  {
-    "name": "Baomatthongtin",
-    "description": "Information security & cryptographic algorithms repository in C++ implementing RSA, AES, and hashing techniques.",
-    "html_url": "https://github.com/Tunaanhgamedev/Baomatthongtin",
-    "language": "C++",
-    "stargazers_count": 0,
-    "created_at": "2025-04-14T14:49:46Z",
-    "updated_at": "2026-05-11T10:35:00Z"
-  },
-  {
-    "name": "Veggie",
-    "description": "Modern organic agricultural and produce landing page showcasing responsive grid design and fluid layout animations.",
-    "html_url": "https://github.com/Tunaanhgamedev/Veggie",
-    "language": "HTML",
-    "stargazers_count": 0,
-    "created_at": "2025-12-08T08:10:23Z",
-    "updated_at": "2026-07-19T07:37:53Z"
-  },
-  {
-    "name": "my-project",
-    "description": "Fullstack web application exploring UI responsiveness and modular component structures.",
-    "html_url": "https://github.com/Tunaanhgamedev/my-project",
-    "language": "HTML",
-    "stargazers_count": 0,
-    "created_at": "2025-10-13T08:51:00Z",
-    "updated_at": "2026-06-27T19:13:31Z"
-  },
-  {
-    "name": "Learn_git_github",
-    "description": "Complete guide to Git version control, branching models, merge strategies, and GitHub collaborative workflows.",
-    "html_url": "https://github.com/Tunaanhgamedev/Learn_git_github",
-    "language": "Markdown",
-    "stargazers_count": 0,
-    "created_at": "2026-07-06T09:56:39Z",
-    "updated_at": "2026-07-07T08:23:53Z"
-  },
-  {
-    "name": "Portfolio",
-    "description": "High-tech cyberpunk personal portfolio website with bilingual i18n support, particle engine, and real-time GitHub integration.",
-    "html_url": "https://github.com/Tunaanhgamedev/Portfolio",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "created_at": "2026-07-15T15:05:05Z",
-    "updated_at": "2026-08-07T13:54:14Z"
-  }
+  {"name": "Internship_Dreams_Game", "language": "CSS", "pushed_at": "2026-12-18T03:04:09Z", "stargazers_count": 0},
+  {"name": "AV_EngApp", "language": "TypeScript", "pushed_at": "2026-12-15T19:51:21Z", "stargazers_count": 1},
+  {"name": "TunaMagaRecap", "language": "TypeScript", "pushed_at": "2026-12-04T03:21:33Z", "stargazers_count": 0},
+  {"name": "Threads_Studio", "language": "TypeScript", "pushed_at": "2026-11-21T21:11:23Z", "stargazers_count": 0},
+  {"name": "SocialFlow", "language": "TypeScript", "pushed_at": "2026-11-07T16:24:51Z", "stargazers_count": 0},
+  {"name": "Multi_Launcher", "language": "JavaScript", "pushed_at": "2026-11-02T16:49:19Z", "stargazers_count": 0},
+  {"name": "SnapAI", "language": "JavaScript", "pushed_at": "2026-10-27T14:43:51Z", "stargazers_count": 0},
+  {"name": "Cinema", "language": "Java", "pushed_at": "2026-10-20T14:49:27Z", "stargazers_count": 0},
+  {"name": "DSA_LeetCode", "language": "JavaScript", "pushed_at": "2026-10-19T15:44:38Z", "stargazers_count": 0},
+  {"name": "BaiDoXe", "language": "HTML", "pushed_at": "2026-09-20T10:59:35Z", "stargazers_count": 0},
+  {"name": "Hoc_js", "language": "JavaScript", "pushed_at": "2026-09-09T03:04:19Z", "stargazers_count": 0},
+  {"name": "Drakefall", "language": "TypeScript", "pushed_at": "2026-08-17T03:48:07Z", "stargazers_count": 0},
+  {"name": "Portfolio", "language": "JavaScript", "pushed_at": "2026-08-10T12:43:35Z", "stargazers_count": 0},
+  {"name": "2D_TopDown", "language": "C#", "pushed_at": "2026-08-06T17:06:41Z", "stargazers_count": 0},
+  {"name": "Veggie", "language": "HTML", "pushed_at": "2026-07-19T07:37:37Z", "stargazers_count": 0},
+  {"name": "Learn_git_github", "language": null, "pushed_at": "2026-07-07T08:23:49Z", "stargazers_count": 0, "description": "Learning Git and Github"},
+  {"name": "UI_SQL", "language": "C#", "pushed_at": "2026-07-01T18:36:11Z", "stargazers_count": 0},
+  {"name": "Secure_Chat", "language": "Kotlin", "pushed_at": "2026-06-27T20:00:31Z", "stargazers_count": 0},
+  {"name": "Learn_Android", "language": "Kotlin", "pushed_at": "2026-06-27T19:44:03Z", "stargazers_count": 0},
+  {"name": "Learn_DSA", "language": "C++", "pushed_at": "2026-06-27T19:26:15Z", "stargazers_count": 0},
+  {"name": "Learn_Spring_boot", "language": "Java", "pushed_at": "2026-06-27T19:22:52Z", "stargazers_count": 0},
+  {"name": "my-project", "language": "HTML", "pushed_at": "2026-06-27T19:13:27Z", "stargazers_count": 0},
+  {"name": "StickWarLegacy", "language": "JavaScript", "pushed_at": "2026-06-01T14:48:33Z", "stargazers_count": 0},
+  {"name": "Block_Puzzle", "language": "TypeScript", "pushed_at": "2026-06-01T13:45:50Z", "stargazers_count": 0},
+  {"name": "Shooter2D", "language": "C#", "pushed_at": "2026-05-16T10:26:44Z", "stargazers_count": 0},
+  {"name": "TTS_offlineVoice", "language": "TypeScript", "pushed_at": "2026-05-13T19:44:26Z", "stargazers_count": 0},
+  {"name": "Baomatthongtin", "language": "C++", "pushed_at": "2026-05-11T10:34:56Z", "stargazers_count": 0},
+  {"name": "Quizz_App", "language": null, "pushed_at": "2026-05-06T14:01:47Z", "stargazers_count": 0},
+  {"name": "Tool_Media", "language": "JavaScript", "pushed_at": "2026-05-02T10:58:44Z", "stargazers_count": 0},
+  {"name": "order_smart", "language": "HTML", "pushed_at": "2026-05-01T18:43:30Z", "stargazers_count": 0},
+  {"name": "Qly_Diemsinhvien", "language": "PHP", "pushed_at": "2026-05-01T16:20:47Z", "stargazers_count": 0},
+  {"name": "Frieren", "language": "TypeScript", "pushed_at": "2026-04-30T18:14:07Z", "stargazers_count": 0},
+  {"name": "node-js-basic", "language": "JavaScript", "pushed_at": "2026-01-18T16:43:50Z", "stargazers_count": 0, "description": "node-js-basic"},
+  {"name": "Hoc_java", "language": "Java", "pushed_at": "2025-04-14T15:48:02Z", "stargazers_count": 0}
 ];
+
+const repoNotes = {
+  "Learn_git_github": { en: "Complete guide to Git version control, branching models, merge strategies, and GitHub collaborative workflows." },
+  "my-project": { en: "Fullstack web application exploring UI responsiveness and modular component structures." },
+  "Veggie": { en: "Modern organic agricultural and produce landing page showcasing responsive grid design and fluid layout animations." },
+  "Baomatthongtin": { en: "Information security & cryptographic algorithms repository in C++ implementing RSA, AES, and hashing techniques." },
+  "Learn_Spring_boot": { en: "Spring Boot enterprise backend development covering Spring MVC, JPA/Hibernate, Security, and REST APIs." },
+  "Learn_DSA": { en: "Data Structures & Algorithms implementations in C++ including linked lists, trees, graphs, sorting, and dynamic programming." },
+  "Learn_Android": { en: "Android application development with Kotlin, Jetpack components, ViewModel, and clean architecture." },
+  "Hoc_js": { en: "Comprehensive modern JavaScript ES6+ learning repository covering closures, prototypes, async/await, and DOM manipulation." },
+  "Hoc_java": { en: "Java OOP principles, design patterns, collections framework, and multi-threading foundations." },
+  "node-js-basic": { en: "Node.js core concepts, RESTful API routing, asynchronous file operations, and backend middleware practices." },
+  "BaiDoXe": { en: "Smart parking lot management web system for monitoring vehicle in/out logs, slot allocation, and fee calculation." },
+  "Quizz_App": { en: "Interactive multiple choice quiz web application with score computation, timers, and answer explanations." },
+  "Frieren": { en: "Themed anime web application built with TypeScript, modern CSS effects, and interactive character lore." },
+  "Qly_Diemsinhvien": { en: "PHP & MySQL student grade management system for tracking GPA, courses, semesters, and grade transcripts." },
+  "order_smart": { en: "Smart restaurant order management web app with real-time menu rendering and cart calculations." },
+  "Tool_Media": { en: "Web utility tools for media processing, image optimization, and content conversion." },
+  "DSA_LeetCode": { en: "Interactive web app and algorithmic solutions repository for Data Structures & LeetCode problems." },
+  "Cinema": { en: "Java-based cinema booking system managing showtimes, seating maps, tickets, and user role authentication." },
+  "Shooter2D": { en: "2D Shooter game built in Unity, focusing on shooting mechanics, pathfinding, particle effects, and wave controls." },
+  Internship_Dreams_Game: { en: "Week one of my game development internship, working with Phaser 3.", vi: "Bài thực hành phát triển game bằng Phaser 3 trong tuần đầu thực tập." },
+  Threads_Studio: { en: "Turn Threads discussions into short videos on a Windows desktop.", vi: "Chuyển các cuộc thảo luận trên Threads thành video ngắn ngay trên máy Windows." },
+  SocialFlow: { en: "Review footage, format videos for vertical screens and publish Reels across platforms.", vi: "Duyệt nội dung, chuẩn hóa video dọc 9:16 và đăng Reels trên nhiều nền tảng." },
+  Multi_Launcher: { en: "Launch multiple Windows apps and arrange their windows in a grid with Electron and React.", vi: "Mở nhiều ứng dụng Windows cùng lúc và xếp cửa sổ theo lưới bằng Electron và React." },
+  SnapAI: { en: "A web app for downloading media and upscaling images by 2× or 4×.", vi: "Ứng dụng web tải nội dung đa phương tiện và tăng độ phân giải ảnh lên 2 hoặc 4 lần." },
+  Portfolio: { en: "Source code for this bilingual portfolio and its GitHub integration.", vi: "Mã nguồn trang portfolio song ngữ này và tính năng đồng bộ GitHub." },
+};
 
 // --- INTERNATIONALIZATION (i18n) TRANSLATIONS DICTIONARY ---
 let currentLang = localStorage.getItem("portfolio_lang") || "en";
@@ -270,7 +80,7 @@ const TRANSLATIONS = {
     hero_system: "SYSTEM INITIALIZED",
     hero_greeting: "Hello, I'm",
     hero_name: "Tuan Anh",
-    hero_desc: "I am a Computer Science student with a strong passion for Game Development and Gameplay Programming. I love crafting engaging game mechanics, smooth interactive experiences, and practical web applications.",
+    hero_desc: "I study Computer Science and build games with Unity and Phaser 3. My web projects include an English learning platform and tools for editing short videos.",
     hero_btn_projects: "View Projects",
     hero_btn_resume: "View Resume",
     hero_btn_contact: "Contact Me",
@@ -324,7 +134,7 @@ const TRANSLATIONS = {
     res_edu_l3: "Memory optimization, event-driven game loops, and responsive user interaction.",
     res_comp_title: "Technical Competencies",
     res_exp_title: "Project Experience",
-    res_t1_title: "AV English App (EngBot AI)",
+    res_t1_title: "Nebula AI English",
     res_t1_role: "Fullstack Lead Developer",
     res_t1_l1: "Engineered AI-powered English learning platform with EngBot AI mentor, Speaking AI & Writing Journal.",
     res_t1_l2: "Implemented Spaced Repetition flashcards, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.",
@@ -382,7 +192,7 @@ const TRANSLATIONS = {
     hero_system: "HỆ THỐNG ĐÃ KHỞI TẠO",
     hero_greeting: "Xin chào, tôi là",
     hero_name: "Tuấn Anh",
-    hero_desc: "Tôi là một sinh viên Công nghệ Thông tin đam mê phát triển trò chơi điện tử và lập trình gameplay. Tôi thích kiến tạo các cơ chế game hấp dẫn, trải nghiệm tương tác mượt mà và các ứng dụng thực tiễn hữu ích.",
+    hero_desc: "Tôi là sinh viên Công nghệ Thông tin, phát triển game bằng Unity và Phaser 3. Tôi cũng xây dựng nền tảng học tiếng Anh và các công cụ biên tập video ngắn.",
     hero_btn_projects: "Xem Dự Án",
     hero_btn_resume: "Xem CV / Hồ Sơ",
     hero_btn_contact: "Liên Hệ",
@@ -436,7 +246,7 @@ const TRANSLATIONS = {
     res_edu_l3: "Tối ưu hóa vòng lặp Game loop, quản lý bộ nhớ và trải nghiệm tương tác mượt mà.",
     res_comp_title: "Năng Lực Kỹ Thuật",
     res_exp_title: "Kinh Nghiệm & Dự Án Thực Tế",
-    res_t1_title: "AV English App (EngBot AI)",
+    res_t1_title: "Nebula AI English",
     res_t1_role: "Trưởng nhóm Phát triển (Lead Dev)",
     res_t1_l1: "Xây dựng hệ sinh thái học tiếng Anh AI thông minh với EngBot AI Mentor, Speaking AI & Writing Journal.",
     res_t1_l2: "Tích hợp Flashcard Spaced Repetition, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.",
@@ -525,7 +335,7 @@ const FEATURED_PROJECTS = [
   },
   {
     id: "av-engapp",
-    name: "AV English App (EngBot AI)",
+    name: "Nebula AI English",
     repoName: "AV_EngApp",
     image: "project_av_engapp.jpg",
     liveUrl: "https://va-eng-tunamoi.vercel.app/",
@@ -534,8 +344,8 @@ const FEATURED_PROJECTS = [
       vi: "Nền tảng học tiếng Anh tích hợp Trí tuệ Nhân tạo (EngBot - AI English Mentor). Cung cấp Speaking AI, Writing Journal, Pronunciation Lab, 5 Tenses AI, TOEIC/IELTS Center và Spaced Repetition."
     },
     longDescription: {
-      en: "AVEngApp (EngBot) is a comprehensive AI-powered English learning ecosystem built with Next.js, React, and TypeScript. Integrated with state-of-the-art AI models to help learners master 4 core skills (Listening, Speaking, Reading, Writing), real-time grammar feedback, Spaced Repetition flashcards, TOEIC/IELTS exam centers, and an interactive Music Hub.",
-      vi: "AVEngApp (EngBot) là một hệ sinh thái học tiếng Anh thông minh toàn diện được xây dựng với Next.js, React và TypeScript. Tích hợp các mô hình AI tiên tiến trợ giúp người học rèn luyện 4 kỹ năng (Nghe, Nói, Đọc, Viết), phân tích ngữ pháp thời gian thực, học từ vựng Flashcard theo thuật toán Spaced Repetition, cùng các trung tâm luyện thi TOEIC / IELTS và Music Hub sinh động."
+      en: "Nebula AI English is a comprehensive AI-powered English learning ecosystem built with Next.js, React, and TypeScript. Integrated with state-of-the-art AI models to help learners master 4 core skills (Listening, Speaking, Reading, Writing), real-time grammar feedback, Spaced Repetition flashcards, TOEIC/IELTS exam centers, and an interactive Music Hub.",
+      vi: "Nebula AI English là một hệ sinh thái học tiếng Anh thông minh toàn diện được xây dựng với Next.js, React và TypeScript. Tích hợp các mô hình AI tiên tiến trợ giúp người học rèn luyện 4 kỹ năng (Nghe, Nói, Đọc, Viết), phân tích ngữ pháp thời gian thực, học từ vựng Flashcard theo thuật toán Spaced Repetition, cùng các trung tâm luyện thi TOEIC / IELTS và Music Hub sinh động."
     },
     features: {
       en: [
@@ -881,6 +691,7 @@ function applyLanguage(lang) {
   const activeFilterBtn = document.querySelector(".projects-filter .filter-btn.active");
   const filter = activeFilterBtn ? activeFilterBtn.dataset.filter : "all";
   renderFeaturedProjects(filter);
+  renderRepositories();
 }
 
 // --- PRELOADER FADE OUT ---
@@ -1468,50 +1279,28 @@ function getProjectCategoryIcon(cat) {
 }
 
 // --- DYNAMIC GITHUB API FETCH & RENDER ---
+let projectRepos = FALLBACK_REPOS;
+let showAllRepos = false;
+
 async function fetchAndRenderGithubRepos() {
-  const container = document.getElementById("all-repos-grid");
-  if (!container) return;
-
-  container.innerHTML = `<div style="grid-column: 1/-1; text-align: center; color: var(--text-muted); font-family: var(--font-hud); padding: 3rem 0;">
-    <i class="fas fa-spinner fa-spin" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 1rem;"></i>
-    <div>Đang kết nối GitHub Hub...</div>
-  </div>`;
-
-  let repos = [];
   try {
-    const response = await fetch("https://api.github.com/users/Tunaanhgamedev/repos?per_page=100&sort=updated");
-    if (!response.ok) throw new Error("GitHub API Limit reached");
-    
-    const rawRepos = await response.json();
-    // Filter out profile readme and only public non-forks
-    repos = rawRepos
-      .filter(repo => repo.name !== "Tunaanhgamedev" && !repo.fork)
-      .map(repo => ({
-        name: repo.name,
-        description: repo.description || (currentLang === "vi" ? "Dự án nguồn mở trên GitHub của tôi." : "My open-source project on GitHub."),
-        html_url: repo.html_url,
-        language: repo.language || "Markdown",
-        stargazers_count: repo.stargazers_count,
-        updated_at: repo.updated_at
-      }));
-
-    const statCounter = document.getElementById("stat-repos-count");
-    if (statCounter) {
-      statCounter.textContent = Math.max(30, rawRepos.length, repos.length);
-    }
+    const response = await fetch("https://api.github.com/users/Tunaanhgamedev/repos?per_page=100&sort=pushed");
+    if (!response.ok) throw new Error(response.status);
+    const repos = await response.json();
+    document.getElementById("stat-repos-count").textContent = repos.length;
+    projectRepos = repos.filter(repo => repo.name !== "Tunaanhgamedev" && !repo.fork);
+    renderRepositories();
   } catch (error) {
-    console.warn("Falling back to static repos.json data due to:", error.message);
-    repos = FALLBACK_REPOS;
-    const statCounter = document.getElementById("stat-repos-count");
-    if (statCounter) {
-      statCounter.textContent = "30+";
-    }
+    console.warn("Using the bundled GitHub snapshot", error);
   }
+}
 
-  // Remove spinner and render
-  container.innerHTML = "";
-  
-  // Slice to top 8 repos initially, with a search input or load more option
+function renderRepositories() {
+  const container = document.getElementById("all-repos-grid");
+  const footer = document.querySelector(".repos-hub-footer");
+  container.replaceChildren();
+  footer.replaceChildren();
+  const repos = projectRepos;
   const featuredNames = FEATURED_PROJECTS.map(fp => fp.repoName);
   const remainingRepos = repos.filter(r => !featuredNames.includes(r.name));
 
@@ -1521,33 +1310,22 @@ async function fetchAndRenderGithubRepos() {
     return;
   }
 
-  renderRepoGrid(remainingRepos.slice(0, 8), container);
+  renderRepoGrid(showAllRepos ? remainingRepos : remainingRepos.slice(0, 8), container);
+  if (remainingRepos.length <= 8) return;
 
-  // If there are more than 8 repos, add a Load More button
-  if (remainingRepos.length > 8) {
-    const footer = document.querySelector(".repos-hub-footer");
-    if (footer) {
-      const loadBtnText = currentLang === "vi" ? `Xem Toàn Bộ (${remainingRepos.length} Kho Lưu Trữ)` : `View All (${remainingRepos.length} Repositories)`;
-      const loadedMsg = currentLang === "vi" ? "Đã tải toàn bộ kho lưu trữ GitHub thành công" : "Successfully loaded all GitHub repositories";
-      footer.innerHTML = `
-        <button class="btn btn-secondary" id="btn-load-all-repos">
-          <span>${loadBtnText}</span>
-          <i class="fas fa-chevron-down"></i>
-        </button>
-      `;
-      
-      const btn = document.getElementById("btn-load-all-repos");
-      btn.addEventListener("click", () => {
-        container.innerHTML = "";
-        renderRepoGrid(remainingRepos, container);
-        footer.innerHTML = `
-          <div style="font-family: var(--font-hud); font-size: 0.85rem; color: var(--accent-cyan)">
-            ${loadedMsg}
-          </div>
-        `;
-      });
-    }
-  }
+  const button = document.createElement("button");
+  button.className = "btn btn-secondary";
+  button.setAttribute("aria-expanded", String(showAllRepos));
+  button.setAttribute("aria-controls", container.id);
+  button.textContent = showAllRepos
+    ? (currentLang === "vi" ? "Thu gọn" : "Show fewer")
+    : (currentLang === "vi" ? `Xem tất cả (${remainingRepos.length})` : `View all (${remainingRepos.length})`);
+  button.onclick = () => {
+    showAllRepos = !showAllRepos;
+    renderRepositories();
+    footer.firstElementChild.focus();
+  };
+  footer.appendChild(button);
 }
 
 function renderRepoGrid(list, targetElement) {
@@ -1561,29 +1339,28 @@ function renderRepoGrid(list, targetElement) {
     card.style.height = "auto";
     card.style.minHeight = "230px";
     
-    const formattedDate = new Date(repo.updated_at).toLocaleDateString(dateLocale, {
+    const formattedDate = new Date(repo.pushed_at).toLocaleDateString(dateLocale, {
       year: "numeric",
       month: "short"
     });
 
-    const langColor = getLanguageColor(repo.language);
+
 
     card.innerHTML = `
       <div class="project-content" style="padding: 1.5rem; justify-content: space-between; gap: 0.75rem;">
         <div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
             <div style="display:flex; align-items:center; gap: 0.5rem;">
-              <span class="badge badge-cyan" style="font-size: 0.6rem; padding: 0.15rem 0.4rem;">${repo.language}</span>
+              <span class="badge badge-cyan" style="font-size: 0.6rem; padding: 0.15rem 0.4rem;">${repo.language || "—"}</span>
             </div>
             <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-hud)">${updatedPrefix} ${formattedDate}</span>
           </div>
           <h4 class="project-name" style="font-size: 1.1rem; margin-bottom: 0.5rem;">${repo.name}</h4>
           <p class="project-desc" style="font-size: 0.85rem; line-height: 1.4; color: var(--text-secondary); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;">
-            ${repo.description}
           </p>
         </div>
         <div class="project-footer" style="padding-top: 0.75rem; margin-top: 0.25rem;">
-          <a href="${repo.html_url}" target="_blank" class="project-link" style="font-size: 0.8rem">
+          <a href="https://github.com/Tunaanhgamedev/${encodeURIComponent(repo.name)}" target="_blank" class="project-link" style="font-size: 0.8rem">
             <span>${sourceText}</span> <i class="fab fa-github"></i>
           </a>
           <span class="project-stars ${repo.stargazers_count > 0 ? 'has-stars' : ''}" style="font-size: 0.8rem">
@@ -1592,6 +1369,9 @@ function renderRepoGrid(list, targetElement) {
         </div>
       </div>
     `;
+    const description = card.querySelector(".project-desc");
+    description.textContent = repoNotes[repo.name]?.[currentLang] || repo.description || repoNotes[repo.name]?.en || "";
+    if (!description.textContent) description.remove();
     targetElement.appendChild(card);
   });
 }

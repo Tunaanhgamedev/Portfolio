@@ -414,6 +414,7 @@ nav a:hover::after, nav a.active::after {
 
 .hero-btns {
   display: flex;
+  flex-wrap: wrap;
   gap: 1.2rem;
   margin-top: 1rem;
 }
@@ -1780,5 +1781,14 @@ footer {
   padding-top: 1rem;
   border-top: 1px solid var(--border-glass);
   flex-wrap: wrap;
+}
+
+
+#all-repos-grid .project-name { overflow-wrap: anywhere; }
+
+@media (max-width: 540px) {
+  .about-details, .project-card, .contact-card { min-width: 0; overflow-wrap: anywhere; }
+  .about-info-grid { grid-template-columns: 1fr; }
+  .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
 }
 
