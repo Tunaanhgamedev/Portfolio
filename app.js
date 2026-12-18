@@ -77,7 +77,7 @@ const TRANSLATIONS = {
     hero_system: "SYSTEM INITIALIZED",
     hero_greeting: "Hello, I'm",
     hero_name: "Tuan Anh",
-    hero_desc: "I study Computer Science and build games with Unity and Phaser 3. My web projects include an English learning platform and tools for editing short videos.",
+    hero_desc: "I study Computer Science and build games with Unity, Godot, PixiJS and Phaser 3. I also develop web apps for language learning and video editing.",
     hero_btn_projects: "View Projects",
     hero_btn_resume: "View Resume",
     hero_btn_contact: "Contact Me",
@@ -85,7 +85,7 @@ const TRANSLATIONS = {
     about_subtitle: "System Information",
     about_title: "About Me",
     about_p1: "I am currently a 3rd-year <strong>Computer Science & Software Engineering</strong> student with a deep enthusiasm for <strong>Game Development</strong> & <strong>Gameplay Programming</strong>. My goal is to combine robust software engineering principles—clean code, design patterns, and efficient algorithms—into building high-performance games and interactive applications.",
-    about_p2: "Equipped with strong C# / Unity foundations, web technologies (React/TS/Node.js), and mobile development experience, I enjoy solving complex logical puzzles and turning creative gameplay concepts into fluid user experiences.",
+    about_p2: "I use Unity and Godot for game development and PixiJS and Phaser 3 for browser games. I also work with React, TypeScript and Node.js to build web applications.",
     about_role: "Specialization",
     about_role_val: "Game Dev / Fullstack",
     about_exp: "Experience Level",
@@ -107,7 +107,7 @@ const TRANSLATIONS = {
     projects_subtitle: "Real World Work",
     projects_title: "Featured Projects",
     filter_all: "All Projects",
-    filter_game: "Game Unity / JS",
+    filter_game: "Games",
     filter_web: "Web App",
     filter_app: "Mobile App",
     filter_tool: "Utility / Tools",
@@ -121,7 +121,7 @@ const TRANSLATIONS = {
     resume_subtitle: "Background & Timeline",
     resume_title: "Personal Resume",
     res_summary_title: "Professional Summary",
-    res_summary_text: "Computer Science student passionate about <strong>Game Development & Gameplay Programming</strong>. Aspiring Game Programmer focused on gameplay loops, Unity C# scripting, performance optimization, and clean object-oriented architecture (OOP & Design Patterns).",
+    res_summary_text: "Computer Science student focused on <strong>gameplay programming</strong>. I work with Unity, Godot, PixiJS and Phaser 3 to build gameplay systems, from character movement to enemy behavior.",
     res_edu_title: "Education & Training",
     res_edu_degree: "Bachelor of Computer Science",
     res_edu_school: "Software Engineering & Game Development Major",
@@ -189,7 +189,7 @@ const TRANSLATIONS = {
     hero_system: "HỆ THỐNG ĐÃ KHỞI TẠO",
     hero_greeting: "Xin chào, tôi là",
     hero_name: "Tuấn Anh",
-    hero_desc: "Tôi là sinh viên Công nghệ Thông tin, phát triển game bằng Unity và Phaser 3. Tôi cũng xây dựng nền tảng học tiếng Anh và các công cụ biên tập video ngắn.",
+    hero_desc: "Tôi là sinh viên Công nghệ Thông tin, phát triển game với Unity, Godot, PixiJS và Phaser 3. Tôi cũng xây dựng ứng dụng web hỗ trợ học tiếng Anh và biên tập video.",
     hero_btn_projects: "Xem Dự Án",
     hero_btn_resume: "Xem CV / Hồ Sơ",
     hero_btn_contact: "Liên Hệ",
@@ -197,7 +197,7 @@ const TRANSLATIONS = {
     about_subtitle: "Thông tin hệ thống",
     about_title: "Giới Thiệu Bản Thân",
     about_p1: "Hiện tại tôi là sinh viên năm 3 chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Mục tiêu của tôi là kết hợp các nguyên lý kỹ thuật phần mềm vững chắc—code sạch, design patterns, giải thuật tối ưu—vào việc phát triển game và ứng dụng hiệu năng cao.",
-    about_p2: "Sở hữu nền tảng C# / Unity vững vàng, công nghệ Web (React/TS/Node.js) và kinh nghiệm lập trình di động, tôi thích giải quyết các bài toán logic phức tạp và biến ý tưởng game thành trải nghiệm thực tế mượt mà.",
+    about_p2: "Tôi phát triển game bằng Unity và Godot, đồng thời sử dụng PixiJS và Phaser 3 cho game trên trình duyệt. Tôi cũng làm việc với React, TypeScript và Node.js để xây dựng ứng dụng web.",
     about_role: "Chuyên môn",
     about_role_val: "Game Dev / Fullstack",
     about_exp: "Trình độ",
@@ -219,7 +219,7 @@ const TRANSLATIONS = {
     projects_subtitle: "Sản phẩm thực tế",
     projects_title: "Dự Án Nổi Bật",
     filter_all: "Tất Cả",
-    filter_game: "Game Unity / JS",
+    filter_game: "Trò chơi",
     filter_web: "Web App",
     filter_app: "Mobile App",
     filter_tool: "Công Cụ",
@@ -233,7 +233,7 @@ const TRANSLATIONS = {
     resume_subtitle: "Lý Lịch & Kinh Nghiệm",
     resume_title: "Hồ Sơ Cá Nhân",
     res_summary_title: "Tóm Tắt Chuyên Môn",
-    res_summary_text: "Sinh viên chuyên ngành <strong>Công nghệ Thông tin</strong> đam mê mãnh liệt với <strong>Game Development & Gameplay Programming</strong>. Định hướng phát triển thành Game Programmer chuyên nghiệp, tập trung xây dựng cơ chế game (Gameplay loop), lập trình Unity C#, tối ưu hiệu năng và kiến trúc hướng đối tượng (OOP & Design Patterns).",
+    res_summary_text: "Sinh viên Công nghệ Thông tin theo hướng <strong>lập trình gameplay</strong>. Tôi sử dụng Unity, Godot, PixiJS và Phaser 3 để xây dựng các hệ thống gameplay, từ chuyển động nhân vật đến hành vi của kẻ địch.",
     res_edu_title: "Học Vấn & Đào Tạo",
     res_edu_degree: "Cử nhân Công nghệ Thông tin",
     res_edu_school: "Chuyên ngành Công nghệ Phần mềm & Game Dev",
@@ -631,10 +631,13 @@ const FEATURED_PROJECTS = [
 const TECH_DATA = {
   gamedev: [
     { name: "Unity Engine", icon: "unity" },
+    { name: "Godot", icon: "godot" },
+    { name: "PixiJS", symbol: "Px" },
+    { name: "Phaser 3", symbol: "P3" },
     { name: "C# Scripting", icon: "cs" },
-    { name: "Gameplay Math", icon: "custom-math" },
-    { name: "2D/3D Physics", icon: "custom-physics" },
-    { name: "AI Behavior Trees", icon: "custom-ai" }
+    { name: "Gameplay Math", symbol: "∑" },
+    { name: "2D/3D Physics", symbol: "⚙" },
+    { name: "AI Behavior Trees", symbol: "🧠" }
   ],
   languages: [
     { name: "C++", icon: "cpp" },
@@ -1082,11 +1085,8 @@ function initTechTabs() {
         card.className = "tech-card glass-card reveal active";
         
         let iconHtml = "";
-        // Render custom svgs or fallback to skillicons url
-        if (skill.icon.startsWith("custom-")) {
-          // Special graphic icons
-          const symbol = skill.icon === "custom-math" ? "∑" : (skill.icon === "custom-physics" ? "⚙" : "🧠");
-          iconHtml = `<div style="font-size: 2.2rem; color: var(--accent-cyan); font-weight: bold; font-family: var(--font-hud)">${symbol}</div>`;
+        if (skill.symbol) {
+          iconHtml = `<strong class="skill-symbol" aria-hidden="true">${skill.symbol}</strong>`;
         } else {
           iconHtml = `<img src="https://skillicons.dev/icons?i=${skill.icon}" alt="${skill.name}" style="width: 42px; height: 42px;" />`;
         }

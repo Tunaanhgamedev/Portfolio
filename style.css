@@ -1809,3 +1809,7 @@ footer {
 .cover-socialflow { --cover: #81ffdc; background: radial-gradient(ellipse at bottom, #145658, #081324); }
 .timeline .project-link { display: inline-flex; margin-bottom: .5rem; }
 
+
+.skill-symbol { font: bold 2.2rem var(--font-hud); color: var(--accent-cyan); }
+.game-stack { margin-bottom: 1rem; color: var(--accent-cyan); font-weight: 600; }
+
