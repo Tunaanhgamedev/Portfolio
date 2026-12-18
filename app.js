@@ -56,9 +56,6 @@ const repoNotes = {
   "DSA_LeetCode": { en: "Interactive web app and algorithmic solutions repository for Data Structures & LeetCode problems." },
   "Cinema": { en: "Java-based cinema booking system managing showtimes, seating maps, tickets, and user role authentication." },
   "Shooter2D": { en: "2D Shooter game built in Unity, focusing on shooting mechanics, pathfinding, particle effects, and wave controls." },
-  Internship_Dreams_Game: { en: "Week one of my game development internship, working with Phaser 3.", vi: "Bài thực hành phát triển game bằng Phaser 3 trong tuần đầu thực tập." },
-  Threads_Studio: { en: "Turn Threads discussions into short videos on a Windows desktop.", vi: "Chuyển các cuộc thảo luận trên Threads thành video ngắn ngay trên máy Windows." },
-  SocialFlow: { en: "Review footage, format videos for vertical screens and publish Reels across platforms.", vi: "Duyệt nội dung, chuẩn hóa video dọc 9:16 và đăng Reels trên nhiều nền tảng." },
   Multi_Launcher: { en: "Launch multiple Windows apps and arrange their windows in a grid with Electron and React.", vi: "Mở nhiều ứng dụng Windows cùng lúc và xếp cửa sổ theo lưới bằng Electron và React." },
   SnapAI: { en: "A web app for downloading media and upscaling images by 2× or 4×.", vi: "Ứng dụng web tải nội dung đa phương tiện và tăng độ phân giải ảnh lên 2 hoặc 4 lần." },
   Portfolio: { en: "Source code for this bilingual portfolio and its GitHub integration.", vi: "Mã nguồn trang portfolio song ngữ này và tính năng đồng bộ GitHub." },
@@ -296,6 +293,60 @@ const TRANSLATIONS = {
 
 // --- FEATURED PROJECTS LIST (Curated details for visually stunning cards) ---
 const FEATURED_PROJECTS = [
+  {
+    id: "phaser-shooter", repoName: "Internship_Dreams_Game", name: "Space Shooter · Phaser 3",
+    githubUrl: "https://github.com/Tunaanhgamedev/Internship_Dreams_Game",
+    category: "game", language: "TypeScript", icon: "fa-rocket",
+    customTags: ["Phaser 3", "TypeScript", "Arcade Physics"],
+    description: {
+      vi: "Game bắn tàu vũ trụ trong tuần đầu thực tập. Người chơi nâng cấp tàu và né các đợt tấn công của boss.",
+      en: "A space shooter from my first internship week. Players upgrade their ship and dodge a boss that changes attack patterns."
+    },
+    longDescription: {
+      vi: "Boss chuyển từ tuần tra sang truy đuổi, báo hiệu trước khi lao tới rồi tạm nghỉ. Khoảng nghỉ cho người chơi cơ hội phản công.",
+      en: "The boss patrols, chases the player and signals before charging. A brief recovery phase gives the player time to counterattack."
+    },
+    features: {
+      vi: ["Tái sử dụng đối tượng đạn và kẻ địch bằng object pool.", "Thiết kế năm nâng cấp cho số tia đạn, tốc độ bắn, sát thương, máu và tốc độ bay."],
+      en: ["Reused bullets and enemies through object pools.", "Designed five upgrades for shot count, fire rate, damage, health and movement speed."]
+    }
+  },
+  {
+    id: "threads-studio", repoName: "Threads_Studio", name: "Threads Content Studio",
+    githubUrl: "https://github.com/Tunaanhgamedev/Threads_Studio",
+    category: "tool", language: "TypeScript", icon: "fa-film",
+    customTags: ["Electron", "TypeScript", "FFmpeg"],
+    description: {
+      vi: "Ứng dụng Windows chuyển các cuộc thảo luận trên Threads thành video ngắn cho TikTok, Shorts và Reels.",
+      en: "A Windows app that turns Threads discussions into short videos for TikTok, Shorts and Reels."
+    },
+    longDescription: {
+      vi: "Người dùng có thể quản lý nhiều kênh trên cùng một máy và thử các phiên bản nội dung khác nhau cho từng kênh.",
+      en: "Creators can manage multiple channels on one computer and compare different versions of their content."
+    },
+    features: {
+      vi: ["Ghép các lớp video trên máy bằng FFmpeg.", "Kiểm tra công cụ xử lý video và giọng đọc trước khi dựng phim."],
+      en: ["Composited video layers locally with FFmpeg.", "Added diagnostics for video and speech tools before rendering."]
+    }
+  },
+  {
+    id: "socialflow", repoName: "SocialFlow", name: "SocialFlow",
+    githubUrl: "https://github.com/Tunaanhgamedev/SocialFlow",
+    category: "web", language: "TypeScript", icon: "fa-layer-group",
+    customTags: ["Node.js", "TypeScript", "FFmpeg"],
+    description: {
+      vi: "Quản lý video từ lúc tiếp nhận, kiểm tra quyền sử dụng đến khi xuất bản Reels trên nhiều nền tảng.",
+      en: "A workspace for reviewing incoming videos, tracking usage rights and publishing Reels across platforms."
+    },
+    longDescription: {
+      vi: "Người duyệt có thể xem trước video, kiểm tra thông tin tệp và quyền sử dụng trước khi chuẩn bị bản dọc cho Reels.",
+      en: "Reviewers can preview footage, inspect file metadata and check usage rights before preparing a vertical cut for Reels."
+    },
+    features: {
+      vi: ["Trích xuất thông tin video và tạo ảnh bìa từ giây đầu tiên.", "Chuẩn hóa video về tỷ lệ dọc 9:16 bằng FFmpeg."],
+      en: ["Extracted video metadata and generated thumbnails at the one-second mark.", "Formatted footage for vertical 9:16 playback with FFmpeg."]
+    }
+  },
   {
     id: "tuna-maga-recap",
     name: "TunaMagaRecap - Manga Studio AI Native OS",
@@ -692,6 +743,33 @@ function applyLanguage(lang) {
   const filter = activeFilterBtn ? activeFilterBtn.dataset.filter : "all";
   renderFeaturedProjects(filter);
   renderRepositories();
+  renderProjectExperience();
+}
+
+function renderProjectExperience() {
+  const timeline = document.querySelector(".timeline");
+  timeline.querySelectorAll(".recent-project").forEach(item => item.remove());
+  const selected = ["phaser-shooter", "threads-studio", "socialflow", "tuna-maga-recap"];
+  const entries = selected.map(id => {
+    const project = FEATURED_PROJECTS.find(item => item.id === id);
+    const highlights = id === "tuna-maga-recap"
+      ? (currentLang === "vi"
+        ? ["Nhận diện khung tranh và lời thoại bằng OCR.", "Tạo lời đọc tiếng Việt và xuất bản dựng sang CapCut."]
+        : ["Detected comic panels and dialogue with OCR.", "Generated Vietnamese narration and exported drafts to CapCut."])
+      : project.features[currentLang];
+    return `<div class="timeline-item recent-project">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-header">
+          <h4 class="timeline-title">${id === "tuna-maga-recap" ? "TunaMagaRecap" : project.name}</h4>
+          <span class="timeline-date">${project.customTags.slice(0, 2).join(" / ")}</span>
+        </div>
+        <a class="project-link" href="${project.githubUrl}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+        <ul class="timeline-desc">${highlights.map(text => `<li>${text}</li>`).join("")}</ul>
+      </div>
+    </div>`;
+  });
+  timeline.insertAdjacentHTML("afterbegin", entries.join(""));
 }
 
 // --- PRELOADER FADE OUT ---
@@ -1079,7 +1157,11 @@ function renderFeaturedProjects(filterCategory = "all") {
     card.className = "project-card glass-card reveal active";
     
     let mediaContent = "";
-    if (project.image) {
+    if (project.icon) {
+      mediaContent = `<div class="project-cover cover-${project.id}" aria-hidden="true">
+        <i class="fas ${project.icon}"></i><strong>${project.name}</strong>
+      </div>`;
+    } else if (project.image) {
       mediaContent = `<img src="${project.image}" alt="${project.name}" class="project-thumb-img" />`;
     } else {
       let codeGraphic = `using UnityEngine;\npublic class ${project.repoName} : MonoBehaviour {\n    void Update() { Move(); }\n}`;
