@@ -55,8 +55,24 @@
     status.textContent = '';
   }
   document.addEventListener('DOMContentLoaded', () => {
-    updateLabel();
-    document.getElementById('lang-toggle').addEventListener('click', updateLabel);
+    const toggle = document.getElementById('lang-toggle');
+    function syncPortfolioLanguage() {
+      let saved;
+      try { saved = localStorage.getItem('portfolio_lang'); } catch { /* Use the current language. */ }
+      if ((saved === 'vi' || saved === 'en') && saved !== currentLang) {
+        currentLang = saved;
+        applyLanguage(currentLang);
+      }
+      document.documentElement.lang = currentLang;
+      toggle.setAttribute('aria-label', currentLang === 'vi' ? 'Chuyển sang tiếng Anh' : 'Switch to Vietnamese');
+      updateLabel();
+    }
+    syncPortfolioLanguage();
+    toggle.addEventListener('click', syncPortfolioLanguage);
+    window.addEventListener('pageshow', syncPortfolioLanguage);
+    window.addEventListener('storage', event => {
+      if (event.key === 'portfolio_lang') syncPortfolioLanguage();
+    });
   });
   copy.onclick = async () => {
     try {

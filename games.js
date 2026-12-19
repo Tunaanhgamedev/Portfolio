@@ -3,6 +3,7 @@
 const strings = {
   en: {
     original: 'Main portfolio',
+    backPortfolio: 'Back to portfolio',
     skip: 'Skip to projects', projects: 'Projects', about: 'About', skills: 'Skills', resume: 'Résumé',
     contact: 'Contact', language: 'Language', menu: 'Toggle navigation', status: 'Open to work',
     role: 'Game Developer', summary: 'Gameplay programmer in Da Nang, Vietnam. I build 2D combat systems in Unity and browser games with Phaser and PixiJS.',
@@ -27,6 +28,7 @@ const strings = {
   },
   vi: {
     original: 'Trang chủ portfolio',
+    backPortfolio: 'Về portfolio',
     skip: 'Đến phần dự án', projects: 'Dự án', about: 'Giới thiệu', skills: 'Kỹ năng', resume: 'Hồ sơ',
     contact: 'Liên hệ', language: 'Ngôn ngữ', menu: 'Mở hoặc đóng trình đơn', status: 'Sẵn sàng làm việc',
     role: 'Lập trình viên game', summary: 'Tôi làm game tại Đà Nẵng, tập trung vào hệ thống chiến đấu 2D với Unity và game trình duyệt với Phaser, PixiJS.',
@@ -253,7 +255,22 @@ function applyLanguage() {
   renderCards();
   renderProfile();
   renderRepositories();
+  if (dialog.open) showDetails($('#detail [data-id]').dataset.id);
 }
+
+// A history restore can reuse the old DOM without running the scripts again.
+function syncGameLanguage() {
+  let saved;
+  try { saved = localStorage.getItem('portfolio_lang'); } catch { return; }
+  if ((saved === 'vi' || saved === 'en') && saved !== lang) {
+    lang = saved;
+    applyLanguage();
+  }
+}
+window.addEventListener('pageshow', syncGameLanguage);
+window.addEventListener('storage', event => {
+  if (event.key === 'portfolio_lang') syncGameLanguage();
+});
 
 $$('[data-lang]').forEach(b => {
   b.onclick = () => {

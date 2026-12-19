@@ -49,6 +49,17 @@ a:hover, button:hover, summary:hover { color: var(--accent); }
 header { position: sticky; top: 0; z-index: 10; background: #0c0d16f5; border-bottom: 1px solid #ffffff0f; }
 .bar { min-height: 76px; justify-content: space-between; gap: 20px; }
 .brand { gap: 11px; font-size: 21px; font-weight: 800; letter-spacing: -.04em; }
+.identity { display: flex; gap: 18px; align-items: center; }
+.back-portfolio {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 40px;
+  padding: 0 11px 0 7px; border: 1px solid #514075; border-radius: 9px;
+  color: #d9caff; font-size: 13px; font-weight: 750; background: #261f40;
+}
+.back-portfolio:hover { background: #38304e; color: white; }
+@media (max-width: 1070px) {
+  .identity { flex-direction: column; gap: 2px; align-items: flex-start; padding-block: 5px; }
+  .back-portfolio { min-height: 32px; padding-inline: 4px 8px; font-size: 12px; }
+}
 nav { gap: clamp(20px, 3vw, 43px); color: #c0c2d4; font-weight: 650; font-size: 14px; }
 nav a { padding: 12px 0; }
 nav a[aria-current] { color: var(--accent); }
@@ -210,7 +221,7 @@ dialog::backdrop { background: #03030bd9; }
   h1 { font-size: 56px; }
 }
 @media (max-width: 800px) {
-  :root { scroll-padding-top: 70px; }
+  :root { scroll-padding-top: 84px; }
   .wrap { width: 90%; }
   .bar { min-height: 66px; gap: 10px; }
   .brand { font-size: 19px; gap: 8px; }

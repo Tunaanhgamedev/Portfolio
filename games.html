@@ -17,15 +17,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="games.css">
+  <link rel="stylesheet" href="games.css?v=2">
   <script defer src="projects.js"></script>
-  <script defer src="games.js"></script>
+  <script defer src="games.js?v=2"></script>
 </head>
 <body id="home">
   <a class="skip" href="#projects" data-t="skip">Skip to projects</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="32" height="29">Tuấn Anh</a>
+      <div class="identity">
+        <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="32" height="29">Tuấn Anh</a>
+        <a class="back-portfolio" href="./index.html">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#left"/></svg>
+          <span data-t="backPortfolio">Back to portfolio</span>
+        </a>
+      </div>
       <nav id="main-navigation">
         <a href="#projects" data-t="projects">Projects</a>
         <a href="#about" data-t="about">About</a>
@@ -34,7 +40,7 @@
         <a href="#contact" data-t="contact">Contact</a>
       </nav>
       <div class="utilities">
-        <div class="language" role="group" data-label="language">
+        <div class="language" role="group" data-label="language" translate="no">
           <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" lang="vi" aria-label="Tiếng Việt" data-lang="vi" aria-pressed="false">VI</button>
         </div>
