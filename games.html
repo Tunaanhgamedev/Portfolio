@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuấn Anh | Game Developer &amp; Gameplay Programmer</title>
+  <meta name="description" content="Play Tuấn Anh’s browser games and explore gameplay systems built with Unity, C#, Phaser 3 and PixiJS in Da Nang, Vietnam.">
+  <meta name="author" content="Tuấn Anh">
+  <meta name="theme-color" content="#0b0c14">
+  <link rel="canonical" href="https://tunaanhgamedev.github.io/Portfolio/games.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tunaanhgamedev.github.io/Portfolio/games.html">
+  <meta property="og:title" content="Tuấn Anh | Game Developer &amp; Gameplay Programmer">
+  <meta property="og:description" content="Explore my Unity and browser games. Play Shadow Metroidvania, Astro Survivors and Neon Grid.">
+  <meta property="og:image" content="https://tunaanhgamedev.github.io/Portfolio/assets/shadow.jpg">
+  <meta property="og:image:alt" content="A dash between platforms in Shadow Metroidvania">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="games.css">
+  <script defer src="projects.js"></script>
+  <script defer src="games.js"></script>
+</head>
+<body id="home">
+  <a class="skip" href="#projects" data-t="skip">Skip to projects</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="32" height="29">Tuấn Anh</a>
+      <nav id="main-navigation">
+        <a href="#projects" data-t="projects">Projects</a>
+        <a href="#about" data-t="about">About</a>
+        <a href="#skills" data-t="skills">Skills</a>
+        <a href="#resume" data-t="resume">Résumé</a>
+        <a href="#contact" data-t="contact">Contact</a>
+      </nav>
+      <div class="utilities">
+        <div class="language" role="group" data-label="language">
+          <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" lang="vi" aria-label="Tiếng Việt" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <a class="github" href="https://github.com/Tunaanhgamedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg></a>
+        <button id="menu" aria-controls="main-navigation" aria-expanded="false" data-label="menu"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="status"><span></span><span data-t="status">Open to work</span></p>
+          <h1 id="name">Tuấn Anh<span class="dot">.</span></h1>
+          <p class="role" data-t="role">Game Developer</p>
+          <p class="summary" data-t="summary">Gameplay programmer in Da Nang, Vietnam. I build 2D combat systems in Unity and browser games with Phaser and PixiJS.</p>
+          <div class="actions">
+            <a class="btn primary" id="play" href="https://tunaanhgamedev.github.io/Internship_Dreams_Game/Phaser3_Game_Development/Week1/platformer_phaser3/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#play"/></svg><span data-t="play">Play game</span></a>
+            <a class="btn" href="#projects"><span data-t="view">View projects</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+            <a class="btn plain" href="cv.pdf" download hreflang="vi" data-label="pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span data-t="download">Download CV</span></a>
+          </div>
+        </div>
+        <div class="showcase" role="region" data-label="showcase">
+          <a id="preview" href="https://tunaanhgamedev.github.io/Internship_Dreams_Game/Phaser3_Game_Development/Week1/platformer_phaser3/" target="_blank" rel="noopener noreferrer">
+            <img width="1280" height="720" src="assets/shadow.jpg" fetchpriority="high" alt="Shadow Metroidvania">
+          </a>
+          <div class="showcase-bar">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#game"/></svg>
+            <div class="caption" aria-live="polite" aria-atomic="true"><strong>Shadow Metroidvania</strong><span>Phaser 3 · TypeScript</span></div>
+            <div class="stepper">
+              <button id="previous" data-label="prev"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#left"/></svg></button>
+              <span id="counter">01 / 03</span>
+              <button id="next" data-label="next"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <div class="section-head">
+        <h2 data-t="selected">Selected projects</h2>
+        <div class="filters" role="group" data-label="filter" aria-controls="cards">
+          <button data-filter="game" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#game"/></svg><span data-t="games">Games</span></button>
+          <button data-filter="web" aria-pressed="false" data-t="web">Web &amp; AI</button>
+          <button data-filter="tool" aria-pressed="false" data-t="tools">Apps &amp; tools</button>
+          <button data-filter="all" aria-pressed="false" data-t="all">All</button>
+        </div>
+      </div>
+      <div id="cards" class="cards"></div>
+      <noscript><p><a href="https://github.com/Tunaanhgamedev?tab=repositories">GitHub ↗</a></p></noscript>
+      <details id="stats">
+        <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span data-t="more">More on GitHub</span><span id="stats-total"></span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></summary>
+        <div class="repo-content">
+          <p id="repo-status" class="muted"></p>
+          <div id="repos"></div>
+          <button class="btn" id="expand" aria-controls="repos" aria-expanded="false"></button>
+        </div>
+      </details>
+    </section>
+
+    <section class="wrap section profile" id="about">
+      <div class="portrait">
+        <img src="avatar.jpg" alt="Tuấn Anh" width="172" height="172" loading="lazy">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Da+Nang+City,+Vietnam" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><span data-t="city">Da Nang, Vietnam</span></a>
+      </div>
+      <div>
+        <h2 data-t="bioTitle">About me</h2>
+        <p data-t="about1"></p><p data-t="about2"></p>
+      </div>
+    </section>
+    <section class="wrap section" id="skills">
+      <h2 data-t="skillsTitle">Technical skills</h2>
+      <div class="skill-grid" id="skill-grid"></div>
+    </section>
+    <section class="wrap section" id="resume">
+      <div class="section-head">
+        <h2 data-t="resume">Résumé</h2>
+        <a class="btn" href="cv.pdf" download hreflang="vi" data-label="pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span data-t="download">Download CV</span></a>
+      </div>
+      <div class="resume-grid">
+        <div>
+          <h3 data-t="education">Education</h3>
+          <p class="muted" data-t="years"></p>
+          <h4 data-t="degree"></h4><p data-t="school"></p><p>GPA 3.29/4.0</p>
+        </div>
+        <div><h3 data-t="experience">Project experience</h3><div id="timeline"></div></div>
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 data-t="sayHello">Get in touch</h2>
+        <p data-t="invitation"></p>
+        <div class="contact-line">
+          <a class="email" href="mailto:anh2005qpqb@gmail.com">anh2005qpqb@gmail.com</a>
+          <button class="icon-btn" id="copy" data-label="copy"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg></button>
+        </div>
+        <p id="feedback" role="status"></p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:anh2005qpqb@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><span data-t="email">Email me</span></a>
+          <a class="btn" href="https://github.com/Tunaanhgamedev" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg>GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="./" data-t="original">Main portfolio</a><span>© 2026 Tuấn Anh</span><a href="#home"><span data-t="top">Back to top</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a></footer>
+  <dialog id="project" aria-labelledby="detail-title">
+    <div class="dialog-inner">
+      <button class="icon-btn" id="close" autofocus data-label="close"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+      <div id="detail"></div>
+    </div>
+  </dialog>
+</body>
+</html>

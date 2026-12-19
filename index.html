@@ -1,151 +1,564 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tuấn Anh | Game Developer &amp; Gameplay Programmer</title>
-  <meta name="description" content="Play Tuấn Anh’s browser games and explore gameplay systems built with Unity, C#, Phaser 3 and PixiJS in Da Nang, Vietnam.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Tuấn Anh | Portfolio - Game Developer & Gameplay Programmer</title>
+  <meta name="description" content="Trang web portfolio giới thiệu bản thân và các dự án phát triển game, lập trình gameplay, phát triển web của Tuấn Anh (Tunaanhgamedev).">
+  <meta name="keywords" content="Tuan Anh, Tunaanhgamedev, Game Developer, Gameplay Programmer, Unity C#, Godot, PixiJS, Phaser 3, Web Developer, Portfolio">
   <meta name="author" content="Tuấn Anh">
-  <meta name="theme-color" content="#0b0c14">
-  <link rel="canonical" href="https://tunaanhgamedev.github.io/Portfolio/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tunaanhgamedev.github.io/Portfolio/">
-  <meta property="og:title" content="Tuấn Anh | Game Developer &amp; Gameplay Programmer">
-  <meta property="og:description" content="Explore my Unity and browser games. Play Shadow Metroidvania, Astro Survivors and Neon Grid.">
-  <meta property="og:image" content="https://tunaanhgamedev.github.io/Portfolio/assets/shadow.jpg">
-  <meta property="og:image:alt" content="A dash between platforms in Shadow Metroidvania">
+  
+  <!-- Social Media Meta Tags -->
+  <meta property="og:title" content="Tuấn Anh | Portfolio - Game Developer & Gameplay Programmer">
+  <meta property="og:description" content="Trang web portfolio giới thiệu bản thân và các dự án phát triển game, lập trình gameplay, phát triển web của Tuấn Anh.">
+  <meta property="og:image" content="avatar.jpg">
+  <meta property="og:url" content="https://github.com/Tunaanhgamedev">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="avatar.jpg">
+
+  <!-- Icons & Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
   <link rel="stylesheet" href="style.css">
-  <script defer src="projects.js"></script>
-  <script defer src="app.js"></script>
 </head>
-<body id="home">
-  <a class="skip" href="#projects" data-t="skip">Skip to projects</a>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">INITIALIZING PORTFOLIO...</div>
+  </div>
+
+  <!-- Particle Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Header Navigation -->
   <header>
-    <div class="wrap bar">
-      <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="32" height="29">Tuấn Anh</a>
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo" id="nav-logo">
+        TUAN<span>ANH</span>
+      </a>
+      <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+        <i class="fas fa-bars"></i>
+      </button>
       <nav id="main-navigation">
-        <a href="#projects" data-t="projects">Projects</a>
-        <a href="#about" data-t="about">About</a>
-        <a href="#skills" data-t="skills">Skills</a>
-        <a href="#resume" data-t="resume">Résumé</a>
-        <a href="#contact" data-t="contact">Contact</a>
+        <ul>
+          <li><a href="#home" class="active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+          <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+          <li><a href="#resume" data-i18n="nav_resume">Resume</a></li>
+          <li><a href="#stats" data-i18n="nav_stats">Stats</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
       </nav>
-      <div class="utilities">
-        <div class="language" role="group" data-label="language">
-          <button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" lang="vi" aria-label="Tiếng Việt" data-lang="vi" aria-pressed="false">VI</button>
-        </div>
-        <a class="github" href="https://github.com/Tunaanhgamedev" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg></a>
-        <button id="menu" aria-controls="main-navigation" aria-expanded="false" data-label="menu"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg></button>
-      </div>
+      <button id="lang-toggle" class="lang-toggle-btn" aria-label="Switch Language" title="Switch English / Tiếng Việt">
+        <i class="fas fa-globe"></i>
+        <span id="lang-code">EN</span>
+      </button>
     </div>
   </header>
+
   <main>
-    <section class="hero" aria-labelledby="name">
-      <div class="wrap hero-inner">
-        <div class="intro">
-          <p class="status"><span></span><span data-t="status">Open to work</span></p>
-          <h1 id="name">Tuấn Anh<span class="dot">.</span></h1>
-          <p class="role" data-t="role">Game Developer</p>
-          <p class="summary" data-t="summary">Gameplay programmer in Da Nang, Vietnam. I build 2D combat systems in Unity and browser games with Phaser and PixiJS.</p>
-          <div class="actions">
-            <a class="btn primary" id="play" href="https://tunaanhgamedev.github.io/Internship_Dreams_Game/Phaser3_Game_Development/Week1/platformer_phaser3/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#play"/></svg><span data-t="play">Play game</span></a>
-            <a class="btn" href="#projects"><span data-t="view">View projects</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
-            <a class="btn plain" href="cv.pdf" download hreflang="vi" data-label="pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span data-t="download">Download CV</span></a>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <i class="fas fa-terminal"></i>
+            <span data-i18n="hero_system">SYSTEM INITIALIZED</span>
+          </div>
+          <h1 class="hero-title">
+            <span data-i18n="hero_greeting">Hello, I'm</span><br>
+            <span class="gradient-text" data-i18n="hero_name">Tuan Anh</span>
+          </h1>
+          <div class="hero-typed">Game Developer //</div>
+          <p class="hero-desc" data-i18n="hero_desc">
+            I study Computer Science and build games with Unity, Godot, PixiJS and Phaser 3. I also develop web apps for language learning and video editing.
+          </p>
+          <div class="hero-btns">
+            <a href="https://github.com/Tunaanhgamedev" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero_btn_projects">View Projects</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#resume" class="btn btn-secondary">
+              <span data-i18n="hero_btn_resume">View Resume</span>
+              <i class="fas fa-file-alt"></i>
+            </a>
+            <a href="#contact" class="btn btn-cv">
+              <span data-i18n="hero_btn_contact">Contact Me</span>
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="games.html" class="btn btn-secondary">
+              <i class="fas fa-gamepad"></i>
+              <span data-i18n="game_gallery">Play games</span>
+            </a>
           </div>
         </div>
-        <div class="showcase" role="region" data-label="showcase">
-          <a id="preview" href="https://tunaanhgamedev.github.io/Internship_Dreams_Game/Phaser3_Game_Development/Week1/platformer_phaser3/" target="_blank" rel="noopener noreferrer">
-            <img width="1280" height="720" src="assets/shadow.jpg" fetchpriority="high" alt="Shadow Metroidvania">
-          </a>
-          <div class="showcase-bar">
-            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#game"/></svg>
-            <div class="caption" aria-live="polite" aria-atomic="true"><strong>Shadow Metroidvania</strong><span>Phaser 3 · TypeScript</span></div>
-            <div class="stepper">
-              <button id="previous" data-label="prev"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#left"/></svg></button>
-              <span id="counter">01 / 03</span>
-              <button id="next" data-label="next"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#right"/></svg></button>
+        
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <img src="avatar.jpg" alt="Tuan Anh Cyberpunk Avatar">
+            
+            <!-- HUD Panels for Game Developer Vibe -->
+            <div class="hud-panel hud-panel-1">
+              <span class="hud-label">ROLE</span>
+              <span class="hud-value cyan-glow-text">GAMEPLAY PROG</span>
+            </div>
+            
+            <div class="hud-panel hud-panel-2">
+              <span class="hud-label">STATUS</span>
+              <span class="hud-value purple-glow-text">READY TO WORK</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="wrap section">
-      <div class="section-head">
-        <h2 data-t="selected">Selected projects</h2>
-        <div class="filters" role="group" data-label="filter" aria-controls="cards">
-          <button data-filter="game" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#game"/></svg><span data-t="games">Games</span></button>
-          <button data-filter="web" aria-pressed="false" data-t="web">Web &amp; AI</button>
-          <button data-filter="tool" aria-pressed="false" data-t="tools">Apps &amp; tools</button>
-          <button data-filter="all" aria-pressed="false" data-t="all">All</button>
+    <!-- About Me Section -->
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="about_subtitle">System Information</span>
+          <h2 class="section-title" data-i18n="about_title">About Me</h2>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-details">
+            <p class="about-p" data-i18n="about_p1">
+              I am currently a 3rd-year <strong>Computer Science & Software Engineering</strong> student with a deep enthusiasm for <strong>Game Development</strong> & <strong>Gameplay Programming</strong>. My goal is to combine robust software engineering principles—clean code, design patterns, and efficient algorithms—into building high-performance games and interactive applications.
+            </p>
+            <p class="about-p" data-i18n="about_p2">
+              I use Unity and Godot for game development and PixiJS and Phaser 3 for browser games. I also work with React, TypeScript and Node.js to build web applications.
+            </p>
+            
+            <div class="about-info-grid">
+              <div class="info-item">
+                <span class="info-label">Email</span>
+                <span class="info-val">anh2005qpqb@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">GitHub</span>
+                <span class="info-val"><a href="https://github.com/Tunaanhgamedev" target="_blank" class="cyan-glow-text">@Tunaanhgamedev</a></span>
+              </div>
+              <div class="info-item">
+                <span class="info-label" data-i18n="about_role">Specialization</span>
+                <span class="info-val" data-i18n="about_role_val">Game Dev / Fullstack</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label" data-i18n="about_exp">Experience Level</span>
+                <span class="info-val" data-i18n="about_exp_val">Student</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-stats">
+            <div class="stat-box glass-card">
+              <span class="stat-num cyan-glow-text" id="stat-repos-count">35</span>
+              <span class="stat-lbl" data-i18n="stat_repos">Public Repositories</span>
+            </div>
+            <div class="stat-box glass-card">
+              <span class="stat-num purple-glow-text">10+</span>
+              <span class="stat-lbl">Languages & Tech</span>
+            </div>
+            <div class="stat-box glass-card">
+              <span class="stat-num purple-glow-text">100%</span>
+              <span class="stat-lbl">Self-Driven Passion</span>
+            </div>
+            <div class="stat-box glass-card">
+              <span class="stat-num cyan-glow-text">24/7</span>
+              <span class="stat-lbl">Continuous Growth</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div id="cards" class="cards"></div>
-      <noscript><p><a href="https://github.com/Tunaanhgamedev?tab=repositories">GitHub ↗</a></p></noscript>
-      <details id="stats">
-        <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span data-t="more">More on GitHub</span><span id="stats-total"></span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></summary>
-        <div class="repo-content">
-          <p id="repo-status" class="muted"></p>
-          <div id="repos"></div>
-          <button class="btn" id="expand" aria-controls="repos" aria-expanded="false"></button>
-        </div>
-      </details>
     </section>
 
-    <section class="wrap section profile" id="about">
-      <div class="portrait">
-        <img src="avatar.jpg" alt="Tuấn Anh" width="172" height="172" loading="lazy">
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Da+Nang+City,+Vietnam" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg><span data-t="city">Da Nang, Vietnam</span></a>
-      </div>
-      <div>
-        <h2 data-t="bioTitle">About me</h2>
-        <p data-t="about1"></p><p data-t="about2"></p>
-      </div>
-    </section>
-    <section class="wrap section" id="skills">
-      <h2 data-t="skillsTitle">Technical skills</h2>
-      <div class="skill-grid" id="skill-grid"></div>
-    </section>
-    <section class="wrap section" id="resume">
-      <div class="section-head">
-        <h2 data-t="resume">Résumé</h2>
-        <a class="btn" href="cv.pdf" download hreflang="vi" data-label="pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span data-t="download">Download CV</span></a>
-      </div>
-      <div class="resume-grid">
-        <div>
-          <h3 data-t="education">Education</h3>
-          <p class="muted" data-t="years"></p>
-          <h4 data-t="degree"></h4><p data-t="school"></p><p>GPA 3.29/4.0</p>
+    <!-- Tech Stack Section -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="skills_subtitle">Tech Stack Arsenal</span>
+          <h2 class="section-title" data-i18n="skills_title">Technical Skills</h2>
         </div>
-        <div><h3 data-t="experience">Project experience</h3><div id="timeline"></div></div>
-      </div>
-    </section>
-    <section class="section contact" id="contact">
-      <div class="wrap">
-        <h2 data-t="sayHello">Get in touch</h2>
-        <p data-t="invitation"></p>
-        <div class="contact-line">
-          <a class="email" href="mailto:anh2005qpqb@gmail.com">anh2005qpqb@gmail.com</a>
-          <button class="icon-btn" id="copy" data-label="copy"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg></button>
+        
+        <div class="tech-tabs">
+          <button class="tab-btn active" data-tab="gamedev" data-i18n="tab_gamedev">Game Dev</button>
+          <button class="tab-btn" data-tab="languages" data-i18n="tab_languages">Languages</button>
+          <button class="tab-btn" data-tab="frameworks" data-i18n="tab_frameworks">Web & Frameworks</button>
+          <button class="tab-btn" data-tab="tools" data-i18n="tab_tools">Tools & Databases</button>
         </div>
-        <p id="feedback" role="status"></p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:anh2005qpqb@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><span data-t="email">Email me</span></a>
-          <a class="btn" href="https://github.com/Tunaanhgamedev" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg>GitHub <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a>
+        
+        <div class="tech-grid">
+          <!-- Dynamic rendering from app.js -->
         </div>
       </div>
     </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="projects_subtitle">Real World Work</span>
+          <h2 class="section-title" data-i18n="projects_title">Featured Projects</h2>
+        </div>
+        
+        <!-- Category Filters -->
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+          <button class="filter-btn" data-filter="game" data-i18n="filter_game"><i class="fas fa-gamepad"></i> Games</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filter_web"><i class="fas fa-globe"></i> Web App</button>
+          <button class="filter-btn" data-filter="app" data-i18n="filter_app"><i class="fas fa-mobile-alt"></i> Mobile App</button>
+          <button class="filter-btn" data-filter="tool" data-i18n="filter_tool"><i class="fas fa-tools"></i> Utility / Tools</button>
+        </div>
+
+        <!-- Featured Projects Showcase -->
+        <div class="projects-grid" id="featured-projects-grid">
+          <!-- Curated projects dynamically rendered from app.js -->
+        </div>
+
+        <div class="section-header" style="margin-top: 5rem; margin-bottom: 2.5rem;">
+          <span class="section-subtitle" data-i18n="github_repos_subtitle">Full Project Hub</span>
+          <h3 class="section-title" style="font-size: 1.8rem;" data-i18n="github_repos_title">Other Repositories on GitHub</h3>
+        </div>
+
+        <!-- Full list of GitHub repos (Dynamically loaded) -->
+        <div class="projects-grid" id="all-repos-grid">
+          <!-- Loaded via API from app.js -->
+        </div>
+
+        <div class="repos-hub-footer">
+          <!-- Load more button will be placed here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Stats Section -->
+    <section id="stats" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="stats_subtitle">Live Metrics</span>
+          <h2 class="section-title" data-i18n="stats_title">GitHub Stats</h2>
+        </div>
+        
+        <div class="stats-wrapper">
+          <div class="github-card-iframe glass-card">
+            <img src="https://github-readme-stats.shion.dev/api?username=Tunaanhgamedev&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Tuấn Anh GitHub Stats">
+          </div>
+          
+          <div class="github-card-iframe glass-card">
+            <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Tunaanhgamedev&theme=tokyonight&hide_border=true&include_all_commits=true&layout=compact" alt="Tuấn Anh GitHub Top Languages">
+          </div>
+
+          <div class="github-card-iframe glass-card" style="grid-column: 1 / -1; min-height: auto;">
+            <img src="https://streak-stats.demolab.com/?user=Tunaanhgamedev&theme=tokyonight&hide_border=true" alt="Tuấn Anh GitHub Streak" style="width: 100%; max-width: 600px;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume / CV Section -->
+    <section id="resume" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="resume_subtitle">Background & Timeline</span>
+          <h2 class="section-title" data-i18n="resume_title">Personal Resume</h2>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Left Column: Summary, Education & Key Competencies -->
+          <div class="resume-col">
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-user-astronaut icon-cyan"></i>
+                <h3 data-i18n="res_summary_title">Professional Summary</h3>
+              </div>
+              <p class="resume-text" data-i18n="res_summary_text">
+                Computer Science student focused on <strong>gameplay programming</strong>. I work with Unity, Godot, PixiJS and Phaser 3 to build gameplay systems, from character movement to enemy behavior.
+              </p>
+            </div>
+
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-graduation-cap icon-purple"></i>
+                <h3 data-i18n="res_edu_title">Education & Training</h3>
+              </div>
+              <div class="resume-item">
+                <div class="resume-item-title" data-i18n="res_edu_degree">Bachelor of Computer Science</div>
+                <div class="resume-item-sub"><i class="fas fa-university"></i> <span data-i18n="res_edu_school">Software Engineering & Game Development Major</span></div>
+                <div class="resume-item-date"><i class="far fa-calendar-alt"></i> <span data-i18n="res_edu_date">2023 - Present (Expected Graduation: 2027)</span></div>
+                <ul class="resume-list">
+                  <li data-i18n="res_edu_l1">Solid foundation in Object-Oriented Programming (OOP), Data Structures & Algorithms.</li>
+                  <li data-i18n="res_edu_l2">Self-driven development of 2D/3D cross-platform games using Unity Engine & C#.</li>
+                  <li data-i18n="res_edu_l3">Memory optimization, event-driven game loops, and responsive user interaction.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-chart-line icon-cyan"></i>
+                <h3 data-i18n="res_comp_title">Technical Competencies</h3>
+              </div>
+              
+              <p class="game-stack">Unity · Godot · PixiJS · Phaser 3</p>
+              <div class="skill-progress-group">
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Unity Engine & C# Gameplay</span>
+                    <span class="skill-percent">90%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 90%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>OOP, Data Structures & Algorithms</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 88%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Web Development (TS, React, Node.js)</span>
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 85%;"></div>
+                  </div>
+                </div>
+
+                <div class="skill-progress-item">
+                  <div class="skill-info">
+                    <span>Game Architecture (FSM, Design Patterns)</span>
+                    <span class="skill-percent">82%</span>
+                  </div>
+                  <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 82%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Project Experience Timeline -->
+          <div class="resume-col">
+            <div class="resume-card glass-card">
+              <div class="resume-card-header">
+                <i class="fas fa-briefcase icon-purple"></i>
+                <h3 data-i18n="res_exp_title">Project Experience</h3>
+              </div>
+
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title" data-i18n="res_t1_title">Nebula AI English</h4>
+                      <a class="project-link" href="https://github.com/Tunaanhgamedev/AV_EngApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                      <span class="timeline-date">Next.js / TypeScript</span>
+                    </div>
+                    <p class="timeline-role"><i class="fas fa-code"></i> <span data-i18n="res_t1_role">Fullstack Lead Developer</span></p>
+                    <ul class="timeline-desc">
+                      <li data-i18n="res_t1_l1">Engineered AI-powered English learning platform with EngBot AI mentor, Speaking AI & Writing Journal.</li>
+                      <li data-i18n="res_t1_l2">Implemented Spaced Repetition flashcards, TOEIC/IELTS Center, Pronunciation Lab & Music Hub.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title" data-i18n="res_t2_title">Stick War Legacy Game Clone</h4>
+                      <a class="project-link" href="https://github.com/Tunaanhgamedev/StickWarLegacy" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                      <span class="timeline-date">JavaScript / Canvas</span>
+                    </div>
+                    <p class="timeline-role"><i class="fas fa-gamepad"></i> <span data-i18n="res_t2_role">Game Developer</span></p>
+                    <ul class="timeline-desc">
+                      <li data-i18n="res_t2_l1">Recreated classic strategy game using Vanilla JS on HTML5 Canvas.</li>
+                      <li data-i18n="res_t2_l2">Programmed AI army movement, pathfinding, target selection & resource mining loop.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title" data-i18n="res_t3_title">2D TopDown RPG Engine</h4>
+                      <a class="project-link" href="https://github.com/Tunaanhgamedev/2D_TopDown" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                      <span class="timeline-date">Unity / C#</span>
+                    </div>
+                    <p class="timeline-role"><i class="fab fa-unity"></i> <span data-i18n="res_t3_role">Gameplay Programmer</span></p>
+                    <ul class="timeline-desc">
+                      <li data-i18n="res_t3_l1">Architected 8-way movement, Inventory system, Combat collision & FSM Enemy AI.</li>
+                      <li data-i18n="res_t3_l2">Utilized ScriptableObjects for modular item data and character stats balancing.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title" data-i18n="res_t4_title">Block Puzzle Web Game</h4>
+                      <a class="project-link" href="https://github.com/Tunaanhgamedev/Block_Puzzle" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+                      <span class="timeline-date">JavaScript / Canvas</span>
+                    </div>
+                    <p class="timeline-role"><i class="fas fa-cubes"></i> <span data-i18n="res_t4_role">Game Developer</span></p>
+                    <ul class="timeline-desc">
+                      <li data-i18n="res_t4_l1">Developed classic block puzzle game using HTML5 Canvas & JavaScript with intuitive drag-and-drop mechanics.</li>
+                      <li data-i18n="res_t4_l2">Implemented grid collision detection, line clearing animations, score combo system & online web deployment.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-download-box">
+                <p data-i18n="res_pdf_desc">Want to save or print a PDF version of my CV?</p>
+                <a href="cv.pdf" target="_blank" class="btn btn-primary" download>
+                  <i class="fas fa-file-pdf"></i> <span data-i18n="res_pdf_btn">Download PDF Resume</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="contact_subtitle">Get In Touch</span>
+          <h2 class="section-title" data-i18n="contact_title">Contact Me</h2>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card glass-card">
+              <h3 class="contact-card-title cyan-glow-text" data-i18n="contact_card_title">Contact Info</h3>
+              <ul class="contact-list">
+                <li class="contact-list-item">
+                  <div class="contact-list-icon"><i class="fas fa-envelope"></i></div>
+                  <div class="contact-list-details">
+                    <span class="contact-list-label" data-i18n="contact_desc">Direct Email</span>
+                    <span class="contact-list-val"><a href="mailto:anh2005qpqb@gmail.com">anh2005qpqb@gmail.com</a></span>
+                  </div>
+                </li>
+                <li class="contact-list-item">
+                  <div class="contact-list-icon"><i class="fas fa-map-marker-alt"></i></div>
+                  <div class="contact-list-details">
+                    <span class="contact-list-label" data-i18n="contact_location">Location</span>
+                    <span class="contact-list-val">
+                      <a href="https://www.google.com/maps/search/?api=1&query=Da+Nang+City,+Vietnam" target="_blank" class="location-link" title="Open Da Nang City on Google Maps">
+                        <span data-i18n="contact_location_val">Da Nang City, Vietnam</span>
+                        <i class="fas fa-external-link-alt" style="font-size: 0.75rem; margin-left: 0.35rem; color: var(--accent-cyan);"></i>
+                      </a>
+                    </span>
+                  </div>
+                </li>
+                <li class="contact-list-item">
+                  <div class="contact-list-icon"><i class="fab fa-github"></i></div>
+                  <div class="contact-list-details">
+                    <span class="contact-list-label">GitHub</span>
+                    <span class="contact-list-val"><a href="https://github.com/Tunaanhgamedev" target="_blank">github.com/Tunaanhgamedev</a></span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="social-links">
+              <button type="button" id="copy-email" class="social-icon-btn" aria-label="Copy email">
+                <i class="fas fa-copy" aria-hidden="true"></i>
+              </button>
+              <a href="https://github.com/Tunaanhgamedev" target="_blank" class="social-icon-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="mailto:anh2005qpqb@gmail.com" class="social-icon-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          
+          <form class="contact-form glass-card" id="contact-form">
+            <p data-i18n="form_info">The original form simulates sending. Use the email draft button below to contact me.</p>
+            <h3 class="contact-card-title purple-glow-text" style="border:none; padding:0;" data-i18n="contact_form_title">Send a Message</h3>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name" class="form-label" data-i18n="form_name_label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name..." required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label" data-i18n="form_email_label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email..." required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject" class="form-label" data-i18n="form_subject_label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject of message..." required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message" class="form-label" data-i18n="form_msg_label">Message Content</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Type your message here..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+              <span data-i18n="form_btn_send">Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <button type="button" id="draft-email" class="btn btn-secondary" data-i18n="draft_email">Open email draft</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
   </main>
-  <footer class="wrap"><span>© 2026 Tuấn Anh</span><a href="#home"><span data-t="top">Back to top</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a></footer>
-  <dialog id="project" aria-labelledby="detail-title">
-    <div class="dialog-inner">
-      <button class="icon-btn" id="close" autofocus data-label="close"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
-      <div id="detail"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-wrapper">
+      <div class="footer-text">
+        &copy; 2026 <span>Tuan Anh (Tunaanhgamedev)</span>. <span data-i18n="footer_rights">All rights reserved.</span>
+      </div>
+      <div class="footer-text" style="font-family: var(--font-hud)">
+        BUILD WITH PASSION & CODING
+      </div>
     </div>
-  </dialog>
+  </footer>
+
+  <!-- Scroll Top Button -->
+  <a href="#home" id="scroll-top" class="scroll-top-btn" aria-label="Cuộn lên đầu trang">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <!-- Project Detail Modal Popup -->
+  <div id="project-modal" class="modal-overlay">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">&times;</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Filled dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js" defer></script>
+  <script src="projects.js" defer></script>
+  <script src="additions.js" defer></script>
 </body>
 </html>
