@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x2=".7" y2="1"><stop stop-color="#081c2e"/><stop offset="1" stop-color="#185467"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#48bec7" opacity=".26"/></pattern>
+    <g id="enemy" fill="#ff735b">
+      <path d="M-14-18h28v6h6v10h7v12h-6V5h-6v12H8v-7H-8v7h-7V5h-6v5h-6V-2h7v-10h6z"/>
+      <path fill="#360e36" d="M-13-6h8v8h-8zm18 0h8v8H5z"/>
+    </g>
+    <path id="shot" d="M0 0h48" stroke="#fbec96" stroke-width="6" stroke-dasharray="13 7"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h640v360H0z"/><path fill="url(#grid)" d="M0 0h640v360H0z"/>
+  <g stroke="#4bc9bc" fill="none"><circle cx="320" cy="180" r="100"/><circle cx="320" cy="180" r="153" stroke-dasharray="6 10"/><path d="M320 18v52m0 220v52M158 180h52m220 0h52"/></g>
+  <g transform="translate(320 180) rotate(-35)">
+    <path fill="#193446" stroke="#7fffea" stroke-width="6" d="M-39-7h10v-20H4v10h15v34H4v10h-33V7h-10z"/>
+    <path fill="#a5ffee" d="M-11-11h50v22h-50z"/><path fill="#fde69b" d="M47-6h18V6H47z"/>
+    <use href="#shot" x="78"/><use href="#shot" x="146"/>
+  </g>
+  <use href="#enemy" x="128" y="223"/><use href="#enemy" x="212" y="80"/><use href="#enemy" x="511" y="55"/><use href="#enemy" x="396" y="299"/><use href="#enemy" x="565" y="229"/>
+  <path d="M98 73h24m-12-12v24m99 196h24m-12-12v24m257-78h24m-12-12v24" stroke="#a5ffe7" stroke-width="7"/>
+</svg>
